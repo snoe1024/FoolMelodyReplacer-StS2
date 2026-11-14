@@ -1,0 +1,8 @@
+{
+  "WAH_MELODY.title": "Melodía {MelodyWaText}",
+  "WAH_MELODY.description": "Se activa si jugaste una carta “{MelodyWa}” en este turno.",
+  "CHO_MELODY.title": "Melodía {MelodyChoText}",
+  "CHO_MELODY.description": "Se activa si jugaste una carta “{MelodyCho}” en este turno.",
+  "KI_MELODY.title": "Melodía {MelodyKiText}",
+  "KI_MELODY.description": "Se activa si jugaste una carta “{MelodyKi}” en este turno."
+}

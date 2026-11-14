@@ -1,0 +1,10 @@
+{
+  "KI_VERSE_POWER.description": "La prochaine carte {MelodyWa}, {MelodyCho} ou {MelodyKi} que vous jouez ce tour est jouée une fois de plus.",
+  "KI_VERSE_POWER.smartDescription": "{Amount:plural:La prochaine carte|Les [blue]{}[/blue] prochaines cartes} {MelodyWa}, {MelodyCho} ou {MelodyKi} que vous jouez ce tour {Amount:plural:est jouée|sont jouées} une fois de plus.",
+  "SONG_PATH_POWER.description": "Lorsque vous gagnez une [gold]Mélodie {MelodyCho}[/gold], gagnez [blue]5[/blue] d'[gold]Armure[/gold].",
+  "SONG_PATH_POWER.smartDescription": "Lorsque vous gagnez une [gold]Mélodie {MelodyCho}[/gold], gagnez [blue]{Amount}[/blue] d'[gold]Armure[/gold].",
+  "TUNE_POWER.description": "À la fin de votre tour, si vous avez une [gold]Mélodie {MelodyKi}[/gold], la prochaine carte que vous jouez coûte 0 d'énergie.",
+  "TUNE_POWER.smartDescription": "À la fin de votre tour, si vous avez une [gold]Mélodie {MelodyKi}[/gold], {Amount:plural:la prochaine carte|les [blue]{}[/blue] prochaines cartes} que vous jouez {Amount:plural:coûte|coûtent} [blue]0[/blue] {energyPrefix:energyIcons(1)}.",
+  "VIOLENT_CHORD_POWER.description": "Lorsque vous gagnez une [gold]Mélodie {MelodyWa}[/gold], infligez [blue]9[/blue] dégâts à TOUS les ennemis.",
+  "VIOLENT_CHORD_POWER.smartDescription": "Lorsque vous gagnez une [gold]Mélodie {MelodyWa}[/gold], infligez [blue]{Amount}[/blue] dégâts à TOUS les ennemis."
+}

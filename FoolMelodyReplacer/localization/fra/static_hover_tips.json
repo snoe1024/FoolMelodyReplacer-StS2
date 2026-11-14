@@ -1,0 +1,8 @@
+{
+  "WAH_MELODY.title": "Mélodie {MelodyWaText}",
+  "WAH_MELODY.description": "S'active si vous avez joué une carte {MelodyWa} pendant ce tour.",
+  "CHO_MELODY.title": "Mélodie {MelodyChoText}",
+  "CHO_MELODY.description": "S'active si vous avez joué une carte {MelodyCho} pendant ce tour.",
+  "KI_MELODY.title": "Mélodie {MelodyKiText}",
+  "KI_MELODY.description": "S'active si vous avez joué une carte {MelodyKi} pendant ce tour."
+}

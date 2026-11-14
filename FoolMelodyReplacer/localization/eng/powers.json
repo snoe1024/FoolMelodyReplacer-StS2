@@ -1,0 +1,10 @@
+{
+  "KI_VERSE_POWER.description": "The next “{MelodyWa}”, “{MelodyCho}”, or “{MelodyKi}” card you play this turn is played an additional time.",
+  "KI_VERSE_POWER.smartDescription": "The next{Amount:plural:| [blue]{}[/blue]} “{MelodyWa}”, “{MelodyCho}”, or “{MelodyKi}” {Amount:plural:card|cards} you play this turn {Amount:plural:is|are} played an additional time.",
+  "SONG_PATH_POWER.description": "Whenever you gain a [gold]{MelodyCho} Melody[/gold], gain [blue]5[/blue] [gold]Block[/gold].",
+  "SONG_PATH_POWER.smartDescription": "Whenever you gain a [gold]{MelodyCho} Melody[/gold], gain [blue]{Amount}[/blue] [gold]Block[/gold].",
+  "TUNE_POWER.description": "At the end of your turn, if you have a [gold]{MelodyKi} Melody[/gold], the next card you play costs 0 energy.",
+  "TUNE_POWER.smartDescription": "At the end of your turn, if you have a [gold]{MelodyKi} Melody[/gold], the next {Amount:plural:card|[blue]{}[/blue] cards} you play {Amount:plural:costs|cost} [blue]0[/blue] {energyPrefix:energyIcons(1)}.",
+  "VIOLENT_CHORD_POWER.description": "Whenever you gain a [gold]{MelodyWa} Melody[/gold], deal [blue]9[/blue] damage to ALL enemies.",
+  "VIOLENT_CHORD_POWER.smartDescription": "Whenever you gain a [gold]{MelodyWa} Melody[/gold], deal [blue]{Amount}[/blue] damage to ALL enemies."
+}

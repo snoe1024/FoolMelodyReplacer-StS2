@@ -1,0 +1,8 @@
+{
+  "WAH_MELODY.title": "{MelodyWaText}旋律",
+  "WAH_MELODY.description": "若你本回合打出過「{MelodyWa}」牌，則會啟動。",
+  "CHO_MELODY.title": "{MelodyChoText}旋律",
+  "CHO_MELODY.description": "若你本回合打出過「{MelodyCho}」牌，則會啟動。",
+  "KI_MELODY.title": "{MelodyKiText}旋律",
+  "KI_MELODY.description": "若你本回合打出過「{MelodyKi}」牌，則會啟動。"
+}

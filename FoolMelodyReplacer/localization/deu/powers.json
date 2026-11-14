@@ -1,0 +1,10 @@
+{
+  "KI_VERSE_POWER.description": "Die nächste „{MelodyWa}“-, „{MelodyCho}“- oder „{MelodyKi}“-Karte, die du in diesem Zug spielst, wird einmal mehr gespielt.",
+  "KI_VERSE_POWER.smartDescription": "Die {Amount:plural:nächste |nächsten [blue]{}[/blue] }„{MelodyWa}“-, „{MelodyCho}“- oder „{MelodyKi}“-{Amount:plural:Karte|Karten}, die du in diesem Zug spielst, {Amount:plural:wird|werden} ein weiteres Mal gespielt.",
+  "SONG_PATH_POWER.description": "Immer wenn du eine [gold]{MelodyCho}-Melodie[/gold] erhältst, erhalte [blue]5[/blue] [gold]Block[/gold].",
+  "SONG_PATH_POWER.smartDescription": "Immer wenn du eine [gold]{MelodyCho}-Melodie[/gold] erhältst, erhalte [blue]{Amount}[/blue] [gold]Block[/gold].",
+  "TUNE_POWER.description": "Falls du am Ende deines Zuges eine [gold]{MelodyKi}-Melodie[/gold] hast, kostet die nächste Karte, die du spielst, 0 Energie.",
+  "TUNE_POWER.smartDescription": "Falls du am Ende deines Zuges eine [gold]{MelodyKi}-Melodie[/gold] hast, {Amount:plural:kostet die nächste Karte|kosten die nächsten [blue]{}[/blue] Karten}, die du spielst, [blue]0[/blue] {energyPrefix:energyIcons(1)}.",
+  "VIOLENT_CHORD_POWER.description": "Immer wenn du eine [gold]{MelodyWa}-Melodie[/gold] erhältst, füge ALLEN Gegnern [blue]9[/blue] Schaden zu.",
+  "VIOLENT_CHORD_POWER.smartDescription": "Immer wenn du eine [gold]{MelodyWa}-Melodie[/gold] erhältst, füge ALLEN Gegnern [blue]{Amount}[/blue] Schaden zu."
+}

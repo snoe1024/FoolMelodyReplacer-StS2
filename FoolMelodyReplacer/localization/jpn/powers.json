@@ -1,0 +1,10 @@
+{
+  "KI_VERSE_POWER.description": "このターン、次にプレイする「{MelodyWa}」「{MelodyCho}」「{MelodyKi}」のカードは、追加で1回プレイされる。",
+  "KI_VERSE_POWER.smartDescription": "このターン、次にプレイする「{MelodyWa}」「{MelodyCho}」「{MelodyKi}」のカード[blue]{Amount}[/blue]枚は、追加で1回プレイされる。",
+  "SONG_PATH_POWER.description": "[gold]{MelodyCho}の旋律[/gold]を得るたび、[blue]5[/blue][gold]ブロック[/gold]を得る。",
+  "SONG_PATH_POWER.smartDescription": "[gold]{MelodyCho}の旋律[/gold]を得るたび、[blue]{Amount}[/blue][gold]ブロック[/gold]を得る。",
+  "TUNE_POWER.description": "ターン終了時、[gold]{MelodyKi}の旋律[/gold]を持っている場合、次にプレイするカードのコストが0エナジーになる。",
+  "TUNE_POWER.smartDescription": "ターン終了時、[gold]{MelodyKi}の旋律[/gold]を持っている場合、次にプレイする[blue]{Amount}[/blue]枚のカードのコストが[blue]0[/blue]{energyPrefix:energyIcons(1)}になる。",
+  "VIOLENT_CHORD_POWER.description": "[gold]{MelodyWa}の旋律[/gold]を得るたび、すべての敵に[blue]9[/blue]ダメージを与える。",
+  "VIOLENT_CHORD_POWER.smartDescription": "[gold]{MelodyWa}の旋律[/gold]を得るたび、すべての敵に[blue]{Amount}[/blue]ダメージを与える。"
+}

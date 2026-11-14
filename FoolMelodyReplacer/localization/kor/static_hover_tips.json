@@ -1,0 +1,8 @@
+{
+  "WAH_MELODY.title": "{MelodyWaText} 선율",
+  "WAH_MELODY.description": "이번 턴에 \"{MelodyWa}\" 카드를 냈을 시 활성화됩니다.",
+  "CHO_MELODY.title": "{MelodyChoText} 선율",
+  "CHO_MELODY.description": "이번 턴에 \"{MelodyCho}\" 카드를 냈을 시 활성화됩니다.",
+  "KI_MELODY.title": "{MelodyKiText} 선율",
+  "KI_MELODY.description": "이번 턴에 \"{MelodyKi}\" 카드를 냈을 시 활성화됩니다."
+}

@@ -1,0 +1,10 @@
+{
+  "KI_VERSE_POWER.description": "本回合你打出的下一張「{MelodyWa}」、「{MelodyCho}」或「{MelodyKi}」牌會額外打出一次。",
+  "KI_VERSE_POWER.smartDescription": "本回合你接下來打出的 {Amount:choose:1|[blue]{}[/blue]} 張「{MelodyWa}」、「{MelodyCho}」或「{MelodyKi}」牌會額外打出一次。",
+  "SONG_PATH_POWER.description": "當你獲得[gold]{MelodyCho}旋律[/gold]時，獲得 [blue]5[/blue] 點[gold]格擋[/gold]。",
+  "SONG_PATH_POWER.smartDescription": "當你獲得[gold]{MelodyCho}旋律[/gold]時，獲得 [blue]{Amount}[/blue] 點[gold]格擋[/gold]。",
+  "TUNE_POWER.description": "在你的回合結束時，若你擁有[gold]{MelodyKi}旋律[/gold]，則你打出的下一張牌耗能為 0 點。",
+  "TUNE_POWER.smartDescription": "在你的回合結束時，若你擁有[gold]{MelodyKi}旋律[/gold]，則你接下來打出的 {Amount:choose:1|[blue]{}[/blue]} 張牌耗能為 [blue]0[/blue] {energyPrefix:energyIcons(1)}。",
+  "VIOLENT_CHORD_POWER.description": "當你獲得[gold]{MelodyWa}旋律[/gold]時，對所有敵人造成 [blue]9[/blue] 點傷害。",
+  "VIOLENT_CHORD_POWER.smartDescription": "當你獲得[gold]{MelodyWa}旋律[/gold]時，對所有敵人造成 [blue]{Amount}[/blue] 點傷害。"
+}

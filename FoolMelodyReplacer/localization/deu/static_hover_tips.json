@@ -1,0 +1,8 @@
+{
+  "WAH_MELODY.title": "{MelodyWaText}-Melodie",
+  "WAH_MELODY.description": "Aktiviert sich, wenn du in diesem Zug eine „{MelodyWa}“-Karte gespielt hast.",
+  "CHO_MELODY.title": "{MelodyChoText}-Melodie",
+  "CHO_MELODY.description": "Aktiviert sich, wenn du in diesem Zug eine „{MelodyCho}“-Karte gespielt hast.",
+  "KI_MELODY.title": "{MelodyKiText}-Melodie",
+  "KI_MELODY.description": "Aktiviert sich, falls du in diesem Zug eine „{MelodyKi}“-Karte gespielt hast."
+}

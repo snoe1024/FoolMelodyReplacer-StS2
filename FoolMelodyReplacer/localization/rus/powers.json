@@ -1,0 +1,10 @@
+{
+  "KI_VERSE_POWER.description": "Следующая карта «{MelodyWa}», «{MelodyCho}» или «{MelodyKi}», разыгранная в этом ходу, разыгрывается еще раз.",
+  "KI_VERSE_POWER.smartDescription": "{Amount:plural(ru):Следующая карта|[blue]{}[/blue] следующие карты|[blue]{}[/blue] следующих карт} «{MelodyWa}», «{MelodyCho}» или «{MelodyKi}», {Amount:plural(ru):разыгранная в этом ходу, разыгрывается|разыгранные в этом ходу, разыгрываются|разыгранные в этом ходу, разыгрываются} еще раз.",
+  "SONG_PATH_POWER.description": "Дает [blue]5[/blue] [gold]защиты[/gold], когда вы получаете [gold]мелодию {MelodyCho}[/gold].",
+  "SONG_PATH_POWER.smartDescription": "Дает [blue]{Amount}[/blue] [gold]защиты[/gold], когда вы получаете [gold]мелодию {MelodyCho}[/gold].",
+  "TUNE_POWER.description": "Если в конце хода у вас есть [gold]мелодия {MelodyKi}[/gold], следующая разыгранная карта стоит 0.",
+  "TUNE_POWER.smartDescription": "Если в конце вашего хода у вас есть [gold]мелодия {MelodyKi}[/gold], {Amount:plural(ru):следующая разыгранная карта стоит|[blue]{}[/blue] следующие разыгранные карты стоят|[blue]{}[/blue] следующих разыгранных карт стоят} [blue]0[/blue] {energyPrefix:energyIcons(1)}.",
+  "VIOLENT_CHORD_POWER.description": "Наносит [blue]9[/blue] урона ВСЕМ врагам, когда вы получаете [gold]мелодию {MelodyWa}[/gold].",
+  "VIOLENT_CHORD_POWER.smartDescription": "Наносит [blue]{Amount}[/blue] урона ВСЕМ врагам, когда вы получаете [gold]мелодию {MelodyWa}[/gold]."
+}

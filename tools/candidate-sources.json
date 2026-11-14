@@ -1,0 +1,35 @@
+{
+  "lucide": {
+    "commit": "55782beff3a0133df79c417eb68f96e8f19e2404",
+    "url": "https://github.com/lucide-icons/lucide/tree/55782beff3a0133df79c417eb68f96e8f19e2404",
+    "license": "ISC and MIT (Feather-derived icons)",
+    "modifications": "currentColor to white; crop transparent margins; fit ink to 480px; rasterize SVG at 1024px to white 512px PNG"
+  },
+  "noto": {
+    "commit": "f8d157532fbfaeda587e826d4cd5b21a49186f7c",
+    "license": "SIL OFL 1.1",
+    "modifications": "Rasterized 12 labels at 1024px font size to 512px PNG; font binaries not bundled in PCK"
+  },
+  "fonts": [
+    {
+      "file": "NotoSansSC-Bold.otf",
+      "sha256": "C6CB5A93ABAA9EDC8EE7463B7EBB7F42D618D40E6ED2F7A5371C97B0B64767C0",
+      "url": "https://raw.githubusercontent.com/notofonts/noto-cjk/f8d157532fbfaeda587e826d4cd5b21a49186f7c/Sans/SubsetOTF/SC/NotoSansSC-Bold.otf"
+    },
+    {
+      "file": "NotoSansTC-Bold.otf",
+      "sha256": "55420B259EB119BF5F2A0AADBA10CF9D736C12D64AB93E78546D69EF5F43558B",
+      "url": "https://raw.githubusercontent.com/notofonts/noto-cjk/f8d157532fbfaeda587e826d4cd5b21a49186f7c/Sans/SubsetOTF/TC/NotoSansTC-Bold.otf"
+    },
+    {
+      "file": "NotoSansKR-Bold.otf",
+      "sha256": "5A6CEB287ED2FC6CFC6213144EBEA68CBD94B20FC9EB873D8486493BF02D9BDA",
+      "url": "https://raw.githubusercontent.com/notofonts/noto-cjk/f8d157532fbfaeda587e826d4cd5b21a49186f7c/Sans/SubsetOTF/KR/NotoSansKR-Bold.otf"
+    },
+    {
+      "file": "NotoSansJP-Bold.otf",
+      "sha256": "1B0EDFB500B73A4FA8A4FCAAE1BBBD403994E08E73E3E0DA37E70D3853F42C5F",
+      "url": "https://raw.githubusercontent.com/notofonts/noto-cjk/f8d157532fbfaeda587e826d4cd5b21a49186f7c/Sans/SubsetOTF/JP/NotoSansJP-Bold.otf"
+    }
+  ]
+}

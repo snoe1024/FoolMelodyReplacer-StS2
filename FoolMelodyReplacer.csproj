@@ -21,11 +21,15 @@
     <ItemGroup Condition="Exists('$(Sts2DataDir)')">
         <Reference Include="0Harmony">
             <HintPath>$(Sts2DataDir)/0Harmony.dll</HintPath>
-            <Private>false</Private>
+            <Private>true</Private>
         </Reference>
         <Reference Include="sts2">
             <HintPath>$(Sts2DataDir)/sts2.dll</HintPath>
-            <Private>false</Private>
+            <Private>true</Private>
+        </Reference>
+        <Reference Include="SmartFormat">
+            <HintPath>$(Sts2DataDir)/SmartFormat.dll</HintPath>
+            <Private>true</Private>
         </Reference>
     </ItemGroup>
 
@@ -47,6 +51,7 @@
         <Compile Remove="materials/**"/>
         <Compile Remove="shaders/**"/>
         <Compile Remove="images/**"/>
+        <Compile Remove=".local/**;tools/**;docs/**"/>
         <EmbeddedResource Remove="FoolMelodyReplacer/**"/>
         <EmbeddedResource Remove="materials/**"/>
         <EmbeddedResource Remove="shaders/**"/>
@@ -65,6 +70,15 @@
         <Error
                 Text=" Slay the Spire 2 data not found at path '$(Sts2DataDir)'"
                 Condition="'$(Sts2DataDir)' == '' or !Exists('$(Sts2DataDir)')"/>
+    </Target>
+
+    <ItemGroup>
+        <MelodyAssetInput Include="FoolMelodyReplacer/images/source/**/*.png;FoolMelodyReplacer/images/catalog.json;FoolMelodyReplacer/images/palette.json;tools/build-assets.ps1;tools/ValidateMelodySources.cs;tools/BuildPreviewAtlas.cs"/>
+    </ItemGroup>
+    <Target Name="ValidateMelodyAssets" BeforeTargets="BeforeBuild" Condition="'$(IsInnerGodotExport)' != 'true'"
+            Inputs="@(MelodyAssetInput)" Outputs="$(BaseIntermediateOutputPath)melody-assets-validated.stamp;$(MSBuildProjectDirectory)/FoolMelodyReplacer/images/previews/atlas.json">
+        <Exec Command="powershell.exe -NoProfile -ExecutionPolicy Bypass -File &quot;$(MSBuildProjectDirectory)/tools/build-assets.ps1&quot; -BuildPreviews"/>
+        <Touch Files="$(BaseIntermediateOutputPath)melody-assets-validated.stamp" AlwaysCreate="true"/>
     </Target>
 
     <Target Name="UpdateDependencyVersions" BeforeTargets="BeforeBuild" Condition="Exists('.godot/mono/temp/obj/project.assets.json')">
@@ -111,8 +125,9 @@
 
     <Target Name="GodotPublish" AfterTargets="Publish" Condition="'$(GodotPath)' != '' and Exists('$(GodotPath)') and '$(IsInnerGodotExport)' != 'true'">
         <Message Text="Exporting Godot .pck to mods folder" Importance="high"/>
+        <Exec Command="&quot;$(GodotPath)&quot; --headless --editor --import --path &quot;$(MSBuildProjectDirectory)&quot;"
+              EnvironmentVariables="IsInnerGodotExport=true;ModsPath=$(ModsPath);Sts2Path=$(Sts2Path);AutoSteamPath=$(AutoSteamPath);MSBUILDDISABLENODEREUSE=1"/>
         <Exec Command="&quot;$(GodotPath)&quot; --headless --export-pack &quot;BasicExport&quot; &quot;$(ModsPath)$(MSBuildProjectName)/$(MSBuildProjectName).pck&quot;"
-              EnvironmentVariables="IsInnerGodotExport=true;MSBUILDDISABLENODEREUSE=1"
-              ContinueOnError="WarnAndContinue"/>
+              EnvironmentVariables="IsInnerGodotExport=true;ModsPath=$(ModsPath);Sts2Path=$(Sts2Path);AutoSteamPath=$(AutoSteamPath);MSBUILDDISABLENODEREUSE=1"/>
     </Target>
 </Project>

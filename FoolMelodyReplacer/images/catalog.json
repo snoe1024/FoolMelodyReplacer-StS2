@@ -1,0 +1,3927 @@
+[
+  {
+    "id": "original-wah",
+    "label": "wah",
+    "category": "Original",
+    "source": "original-wah.png",
+    "logicalSize": 64
+  },
+  {
+    "id": "original-cho",
+    "label": "cho",
+    "category": "Original",
+    "source": "original-cho.png",
+    "logicalSize": 64
+  },
+  {
+    "id": "original-ki",
+    "label": "ki",
+    "category": "Original",
+    "source": "original-ki.png",
+    "logicalSize": 64
+  },
+  {
+    "id": "letter-a",
+    "label": "A",
+    "category": "Alphabet / RocknRoll One (Bold)",
+    "source": "letter-a.png",
+    "inlineFit": "canvas",
+    "logicalSize": 64
+  },
+  {
+    "id": "letter-b",
+    "label": "B",
+    "category": "Alphabet / RocknRoll One (Bold)",
+    "source": "letter-b.png",
+    "inlineFit": "canvas",
+    "logicalSize": 64
+  },
+  {
+    "id": "letter-c",
+    "label": "C",
+    "category": "Alphabet / RocknRoll One (Bold)",
+    "source": "letter-c.png",
+    "inlineFit": "canvas",
+    "logicalSize": 64
+  },
+  {
+    "id": "letter-d",
+    "label": "D",
+    "category": "Alphabet / RocknRoll One (Bold)",
+    "source": "letter-d.png",
+    "inlineFit": "canvas",
+    "logicalSize": 64
+  },
+  {
+    "id": "letter-e",
+    "label": "E",
+    "category": "Alphabet / RocknRoll One (Bold)",
+    "source": "letter-e.png",
+    "inlineFit": "canvas",
+    "logicalSize": 64
+  },
+  {
+    "id": "letter-f",
+    "label": "F",
+    "category": "Alphabet / RocknRoll One (Bold)",
+    "source": "letter-f.png",
+    "inlineFit": "canvas",
+    "logicalSize": 64
+  },
+  {
+    "id": "letter-g",
+    "label": "G",
+    "category": "Alphabet / RocknRoll One (Bold)",
+    "source": "letter-g.png",
+    "inlineFit": "canvas",
+    "logicalSize": 64
+  },
+  {
+    "id": "letter-h",
+    "label": "H",
+    "category": "Alphabet / RocknRoll One (Bold)",
+    "source": "letter-h.png",
+    "inlineFit": "canvas",
+    "logicalSize": 64
+  },
+  {
+    "id": "letter-i",
+    "label": "I",
+    "category": "Alphabet / RocknRoll One (Bold)",
+    "source": "letter-i.png",
+    "inlineFit": "canvas",
+    "logicalSize": 64
+  },
+  {
+    "id": "letter-j",
+    "label": "J",
+    "category": "Alphabet / RocknRoll One (Bold)",
+    "source": "letter-j.png",
+    "inlineFit": "canvas",
+    "logicalSize": 64
+  },
+  {
+    "id": "letter-k",
+    "label": "K",
+    "category": "Alphabet / RocknRoll One (Bold)",
+    "source": "letter-k.png",
+    "inlineFit": "canvas",
+    "logicalSize": 64
+  },
+  {
+    "id": "letter-l",
+    "label": "L",
+    "category": "Alphabet / RocknRoll One (Bold)",
+    "source": "letter-l.png",
+    "inlineFit": "canvas",
+    "logicalSize": 64
+  },
+  {
+    "id": "letter-m",
+    "label": "M",
+    "category": "Alphabet / RocknRoll One (Bold)",
+    "source": "letter-m.png",
+    "inlineFit": "canvas",
+    "logicalSize": 64
+  },
+  {
+    "id": "letter-n",
+    "label": "N",
+    "category": "Alphabet / RocknRoll One (Bold)",
+    "source": "letter-n.png",
+    "inlineFit": "canvas",
+    "logicalSize": 64
+  },
+  {
+    "id": "letter-o",
+    "label": "O",
+    "category": "Alphabet / RocknRoll One (Bold)",
+    "source": "letter-o.png",
+    "inlineFit": "canvas",
+    "logicalSize": 64
+  },
+  {
+    "id": "letter-p",
+    "label": "P",
+    "category": "Alphabet / RocknRoll One (Bold)",
+    "source": "letter-p.png",
+    "inlineFit": "canvas",
+    "logicalSize": 64
+  },
+  {
+    "id": "letter-q",
+    "label": "Q",
+    "category": "Alphabet / RocknRoll One (Bold)",
+    "source": "letter-q.png",
+    "inlineFit": "canvas",
+    "logicalSize": 64
+  },
+  {
+    "id": "letter-r",
+    "label": "R",
+    "category": "Alphabet / RocknRoll One (Bold)",
+    "source": "letter-r.png",
+    "inlineFit": "canvas",
+    "logicalSize": 64
+  },
+  {
+    "id": "letter-s",
+    "label": "S",
+    "category": "Alphabet / RocknRoll One (Bold)",
+    "source": "letter-s.png",
+    "inlineFit": "canvas",
+    "logicalSize": 64
+  },
+  {
+    "id": "letter-t",
+    "label": "T",
+    "category": "Alphabet / RocknRoll One (Bold)",
+    "source": "letter-t.png",
+    "inlineFit": "canvas",
+    "logicalSize": 64
+  },
+  {
+    "id": "letter-u",
+    "label": "U",
+    "category": "Alphabet / RocknRoll One (Bold)",
+    "source": "letter-u.png",
+    "inlineFit": "canvas",
+    "logicalSize": 64
+  },
+  {
+    "id": "letter-v",
+    "label": "V",
+    "category": "Alphabet / RocknRoll One (Bold)",
+    "source": "letter-v.png",
+    "inlineFit": "canvas",
+    "logicalSize": 64
+  },
+  {
+    "id": "letter-w",
+    "label": "W",
+    "category": "Alphabet / RocknRoll One (Bold)",
+    "source": "letter-w.png",
+    "inlineFit": "canvas",
+    "logicalSize": 64
+  },
+  {
+    "id": "letter-x",
+    "label": "X",
+    "category": "Alphabet / RocknRoll One (Bold)",
+    "source": "letter-x.png",
+    "inlineFit": "canvas",
+    "logicalSize": 64
+  },
+  {
+    "id": "letter-y",
+    "label": "Y",
+    "category": "Alphabet / RocknRoll One (Bold)",
+    "source": "letter-y.png",
+    "inlineFit": "canvas",
+    "logicalSize": 64
+  },
+  {
+    "id": "letter-z",
+    "label": "Z",
+    "category": "Alphabet / RocknRoll One (Bold)",
+    "source": "letter-z.png",
+    "inlineFit": "canvas",
+    "logicalSize": 64
+  },
+  {
+    "id": "glyph-sc-wah",
+    "label": "哇",
+    "category": "Text / SC",
+    "tags": [
+      "letters",
+      "zh-hans"
+    ],
+    "source": "candidates/glyph-sc-wah.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "glyph-sc-cho",
+    "label": "啾",
+    "category": "Text / SC",
+    "tags": [
+      "letters",
+      "zh-hans"
+    ],
+    "source": "candidates/glyph-sc-cho.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "glyph-sc-ki",
+    "label": "叽",
+    "category": "Text / SC",
+    "tags": [
+      "letters",
+      "zh-hans"
+    ],
+    "source": "candidates/glyph-sc-ki.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "glyph-tc-wah",
+    "label": "哇",
+    "category": "Text / TC",
+    "tags": [
+      "letters",
+      "zh-hant"
+    ],
+    "source": "candidates/glyph-tc-wah.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "glyph-tc-cho",
+    "label": "啾",
+    "category": "Text / TC",
+    "tags": [
+      "letters",
+      "zh-hant"
+    ],
+    "source": "candidates/glyph-tc-cho.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "glyph-tc-ki",
+    "label": "嘰",
+    "category": "Text / TC",
+    "tags": [
+      "letters",
+      "zh-hant"
+    ],
+    "source": "candidates/glyph-tc-ki.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "glyph-kr-wah",
+    "label": "와",
+    "category": "Text / KR",
+    "tags": [
+      "letters",
+      "ko"
+    ],
+    "source": "candidates/glyph-kr-wah.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "glyph-kr-cho",
+    "label": "초",
+    "category": "Text / KR",
+    "tags": [
+      "letters",
+      "ko"
+    ],
+    "source": "candidates/glyph-kr-cho.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "glyph-kr-ki",
+    "label": "키",
+    "category": "Text / KR",
+    "tags": [
+      "letters",
+      "ko"
+    ],
+    "source": "candidates/glyph-kr-ki.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "glyph-jp-wah",
+    "label": "ワー",
+    "category": "Text / JP",
+    "tags": [
+      "letters",
+      "ja"
+    ],
+    "source": "candidates/glyph-jp-wah.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "glyph-jp-cho",
+    "label": "チョ",
+    "category": "Text / JP",
+    "tags": [
+      "letters",
+      "ja"
+    ],
+    "source": "candidates/glyph-jp-cho.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "glyph-jp-ki",
+    "label": "キ",
+    "category": "Text / JP",
+    "tags": [
+      "letters",
+      "ja"
+    ],
+    "source": "candidates/glyph-jp-ki.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-circle",
+    "label": "circle",
+    "category": "geometry",
+    "tags": [
+      "marks",
+      "geometry"
+    ],
+    "source": "candidates/mark-circle.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-square",
+    "label": "square",
+    "category": "geometry",
+    "tags": [
+      "marks",
+      "geometry"
+    ],
+    "source": "candidates/mark-square.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-triangle",
+    "label": "triangle",
+    "category": "geometry",
+    "tags": [
+      "marks",
+      "geometry"
+    ],
+    "source": "candidates/mark-triangle.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-diamond",
+    "label": "diamond",
+    "category": "geometry",
+    "tags": [
+      "marks",
+      "geometry"
+    ],
+    "source": "candidates/mark-diamond.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-pentagon",
+    "label": "pentagon",
+    "category": "geometry",
+    "tags": [
+      "marks",
+      "geometry"
+    ],
+    "source": "candidates/mark-pentagon.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-hexagon",
+    "label": "hexagon",
+    "category": "geometry",
+    "tags": [
+      "marks",
+      "geometry"
+    ],
+    "source": "candidates/mark-hexagon.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-octagon",
+    "label": "octagon",
+    "category": "geometry",
+    "tags": [
+      "marks",
+      "geometry"
+    ],
+    "source": "candidates/mark-octagon.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-star",
+    "label": "star",
+    "category": "geometry",
+    "tags": [
+      "marks",
+      "geometry"
+    ],
+    "source": "candidates/mark-star.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-asterisk",
+    "label": "asterisk",
+    "category": "geometry",
+    "tags": [
+      "marks",
+      "geometry"
+    ],
+    "source": "candidates/mark-asterisk.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-circle-dot",
+    "label": "circle-dot",
+    "category": "geometry",
+    "tags": [
+      "marks",
+      "geometry"
+    ],
+    "source": "candidates/mark-circle-dot.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-circle-dashed",
+    "label": "circle-dashed",
+    "category": "geometry",
+    "tags": [
+      "marks",
+      "geometry"
+    ],
+    "source": "candidates/mark-circle-dashed.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-square-dashed",
+    "label": "square-dashed",
+    "category": "geometry",
+    "tags": [
+      "marks",
+      "geometry"
+    ],
+    "source": "candidates/mark-square-dashed.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-square-dot",
+    "label": "square-dot",
+    "category": "geometry",
+    "tags": [
+      "marks",
+      "geometry"
+    ],
+    "source": "candidates/mark-square-dot.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-triangle-right",
+    "label": "triangle-right",
+    "category": "geometry",
+    "tags": [
+      "marks",
+      "geometry"
+    ],
+    "source": "candidates/mark-triangle-right.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-rectangle-horizontal",
+    "label": "rectangle-horizontal",
+    "category": "geometry",
+    "tags": [
+      "marks",
+      "geometry"
+    ],
+    "source": "candidates/mark-rectangle-horizontal.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-rectangle-vertical",
+    "label": "rectangle-vertical",
+    "category": "geometry",
+    "tags": [
+      "marks",
+      "geometry"
+    ],
+    "source": "candidates/mark-rectangle-vertical.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-diamond-minus",
+    "label": "diamond-minus",
+    "category": "geometry",
+    "tags": [
+      "marks",
+      "geometry"
+    ],
+    "source": "candidates/mark-diamond-minus.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-diamond-plus",
+    "label": "diamond-plus",
+    "category": "geometry",
+    "tags": [
+      "marks",
+      "geometry"
+    ],
+    "source": "candidates/mark-diamond-plus.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-shapes",
+    "label": "shapes",
+    "category": "geometry",
+    "tags": [
+      "marks",
+      "geometry"
+    ],
+    "source": "candidates/mark-shapes.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-circle-small",
+    "label": "circle-small",
+    "category": "geometry",
+    "tags": [
+      "marks",
+      "geometry"
+    ],
+    "source": "candidates/mark-circle-small.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-squircle",
+    "label": "squircle",
+    "category": "geometry",
+    "tags": [
+      "marks",
+      "geometry"
+    ],
+    "source": "candidates/mark-squircle.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-face-slightly-smiling",
+    "label": "face-slightly-smiling",
+    "category": "faces",
+    "tags": [
+      "marks",
+      "faces"
+    ],
+    "source": "candidates/mark-face-slightly-smiling.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-face-slightly-smiling-plus",
+    "label": "face-slightly-smiling-plus",
+    "category": "faces",
+    "tags": [
+      "marks",
+      "faces"
+    ],
+    "source": "candidates/mark-face-slightly-smiling-plus.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-face-grinning",
+    "label": "face-grinning",
+    "category": "faces",
+    "tags": [
+      "marks",
+      "faces"
+    ],
+    "source": "candidates/mark-face-grinning.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-face-slightly-frowning",
+    "label": "face-slightly-frowning",
+    "category": "faces",
+    "tags": [
+      "marks",
+      "faces"
+    ],
+    "source": "candidates/mark-face-slightly-frowning.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-face-neutral",
+    "label": "face-neutral",
+    "category": "faces",
+    "tags": [
+      "marks",
+      "faces"
+    ],
+    "source": "candidates/mark-face-neutral.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-face-angry",
+    "label": "face-angry",
+    "category": "faces",
+    "tags": [
+      "marks",
+      "faces"
+    ],
+    "source": "candidates/mark-face-angry.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-face-expressionless",
+    "label": "face-expressionless",
+    "category": "faces",
+    "tags": [
+      "marks",
+      "faces"
+    ],
+    "source": "candidates/mark-face-expressionless.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-baby",
+    "label": "baby",
+    "category": "faces",
+    "tags": [
+      "marks",
+      "faces"
+    ],
+    "source": "candidates/mark-baby.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-ghost",
+    "label": "ghost",
+    "category": "faces",
+    "tags": [
+      "marks",
+      "faces"
+    ],
+    "source": "candidates/mark-ghost.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-skull",
+    "label": "skull",
+    "category": "faces",
+    "tags": [
+      "marks",
+      "faces"
+    ],
+    "source": "candidates/mark-skull.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-bot",
+    "label": "bot",
+    "category": "faces",
+    "tags": [
+      "marks",
+      "faces"
+    ],
+    "source": "candidates/mark-bot.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-drama",
+    "label": "drama",
+    "category": "faces",
+    "tags": [
+      "marks",
+      "faces"
+    ],
+    "source": "candidates/mark-drama.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-heart-handshake",
+    "label": "heart-handshake",
+    "category": "faces",
+    "tags": [
+      "marks",
+      "faces"
+    ],
+    "source": "candidates/mark-heart-handshake.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-hand-metal",
+    "label": "hand-metal",
+    "category": "faces",
+    "tags": [
+      "marks",
+      "faces"
+    ],
+    "source": "candidates/mark-hand-metal.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-sun",
+    "label": "sun",
+    "category": "nature",
+    "tags": [
+      "marks",
+      "nature"
+    ],
+    "source": "candidates/mark-sun.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-moon",
+    "label": "moon",
+    "category": "nature",
+    "tags": [
+      "marks",
+      "nature"
+    ],
+    "source": "candidates/mark-moon.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-cloud",
+    "label": "cloud",
+    "category": "nature",
+    "tags": [
+      "marks",
+      "nature"
+    ],
+    "source": "candidates/mark-cloud.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-cloud-rain",
+    "label": "cloud-rain",
+    "category": "nature",
+    "tags": [
+      "marks",
+      "nature"
+    ],
+    "source": "candidates/mark-cloud-rain.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-cloud-snow",
+    "label": "cloud-snow",
+    "category": "nature",
+    "tags": [
+      "marks",
+      "nature"
+    ],
+    "source": "candidates/mark-cloud-snow.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-cloud-lightning",
+    "label": "cloud-lightning",
+    "category": "nature",
+    "tags": [
+      "marks",
+      "nature"
+    ],
+    "source": "candidates/mark-cloud-lightning.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-cloud-sun",
+    "label": "cloud-sun",
+    "category": "nature",
+    "tags": [
+      "marks",
+      "nature"
+    ],
+    "source": "candidates/mark-cloud-sun.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-cloud-moon",
+    "label": "cloud-moon",
+    "category": "nature",
+    "tags": [
+      "marks",
+      "nature"
+    ],
+    "source": "candidates/mark-cloud-moon.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-snowflake",
+    "label": "snowflake",
+    "category": "nature",
+    "tags": [
+      "marks",
+      "nature"
+    ],
+    "source": "candidates/mark-snowflake.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-wind",
+    "label": "wind",
+    "category": "nature",
+    "tags": [
+      "marks",
+      "nature"
+    ],
+    "source": "candidates/mark-wind.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-tornado",
+    "label": "tornado",
+    "category": "nature",
+    "tags": [
+      "marks",
+      "nature"
+    ],
+    "source": "candidates/mark-tornado.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-rainbow",
+    "label": "rainbow",
+    "category": "nature",
+    "tags": [
+      "marks",
+      "nature"
+    ],
+    "source": "candidates/mark-rainbow.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-umbrella",
+    "label": "umbrella",
+    "category": "nature",
+    "tags": [
+      "marks",
+      "nature"
+    ],
+    "source": "candidates/mark-umbrella.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-droplet",
+    "label": "droplet",
+    "category": "nature",
+    "tags": [
+      "marks",
+      "nature"
+    ],
+    "source": "candidates/mark-droplet.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-droplets",
+    "label": "droplets",
+    "category": "nature",
+    "tags": [
+      "marks",
+      "nature"
+    ],
+    "source": "candidates/mark-droplets.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-flame",
+    "label": "flame",
+    "category": "nature",
+    "tags": [
+      "marks",
+      "nature"
+    ],
+    "source": "candidates/mark-flame.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-leaf",
+    "label": "leaf",
+    "category": "nature",
+    "tags": [
+      "marks",
+      "nature"
+    ],
+    "source": "candidates/mark-leaf.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-trees",
+    "label": "trees",
+    "category": "nature",
+    "tags": [
+      "marks",
+      "nature"
+    ],
+    "source": "candidates/mark-trees.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-tree-pine",
+    "label": "tree-pine",
+    "category": "nature",
+    "tags": [
+      "marks",
+      "nature"
+    ],
+    "source": "candidates/mark-tree-pine.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-tree-deciduous",
+    "label": "tree-deciduous",
+    "category": "nature",
+    "tags": [
+      "marks",
+      "nature"
+    ],
+    "source": "candidates/mark-tree-deciduous.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-flower",
+    "label": "flower",
+    "category": "nature",
+    "tags": [
+      "marks",
+      "nature"
+    ],
+    "source": "candidates/mark-flower.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-flower-2",
+    "label": "flower-2",
+    "category": "nature",
+    "tags": [
+      "marks",
+      "nature"
+    ],
+    "source": "candidates/mark-flower-2.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-clover",
+    "label": "clover",
+    "category": "nature",
+    "tags": [
+      "marks",
+      "nature"
+    ],
+    "source": "candidates/mark-clover.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-sprout",
+    "label": "sprout",
+    "category": "nature",
+    "tags": [
+      "marks",
+      "nature"
+    ],
+    "source": "candidates/mark-sprout.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-mountain",
+    "label": "mountain",
+    "category": "nature",
+    "tags": [
+      "marks",
+      "nature"
+    ],
+    "source": "candidates/mark-mountain.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-mountain-snow",
+    "label": "mountain-snow",
+    "category": "nature",
+    "tags": [
+      "marks",
+      "nature"
+    ],
+    "source": "candidates/mark-mountain-snow.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-shell",
+    "label": "shell",
+    "category": "nature",
+    "tags": [
+      "marks",
+      "nature"
+    ],
+    "source": "candidates/mark-shell.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-eclipse",
+    "label": "eclipse",
+    "category": "nature",
+    "tags": [
+      "marks",
+      "nature"
+    ],
+    "source": "candidates/mark-eclipse.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-sun-moon",
+    "label": "sun-moon",
+    "category": "nature",
+    "tags": [
+      "marks",
+      "nature"
+    ],
+    "source": "candidates/mark-sun-moon.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-orbit",
+    "label": "orbit",
+    "category": "nature",
+    "tags": [
+      "marks",
+      "nature"
+    ],
+    "source": "candidates/mark-orbit.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-cat",
+    "label": "cat",
+    "category": "animals",
+    "tags": [
+      "marks",
+      "animals"
+    ],
+    "source": "candidates/mark-cat.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-dog",
+    "label": "dog",
+    "category": "animals",
+    "tags": [
+      "marks",
+      "animals"
+    ],
+    "source": "candidates/mark-dog.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-bird",
+    "label": "bird",
+    "category": "animals",
+    "tags": [
+      "marks",
+      "animals"
+    ],
+    "source": "candidates/mark-bird.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-fish",
+    "label": "fish",
+    "category": "animals",
+    "tags": [
+      "marks",
+      "animals"
+    ],
+    "source": "candidates/mark-fish.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-rabbit",
+    "label": "rabbit",
+    "category": "animals",
+    "tags": [
+      "marks",
+      "animals"
+    ],
+    "source": "candidates/mark-rabbit.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-squirrel",
+    "label": "squirrel",
+    "category": "animals",
+    "tags": [
+      "marks",
+      "animals"
+    ],
+    "source": "candidates/mark-squirrel.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-turtle",
+    "label": "turtle",
+    "category": "animals",
+    "tags": [
+      "marks",
+      "animals"
+    ],
+    "source": "candidates/mark-turtle.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-snail",
+    "label": "snail",
+    "category": "animals",
+    "tags": [
+      "marks",
+      "animals"
+    ],
+    "source": "candidates/mark-snail.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-bug",
+    "label": "bug",
+    "category": "animals",
+    "tags": [
+      "marks",
+      "animals"
+    ],
+    "source": "candidates/mark-bug.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-worm",
+    "label": "worm",
+    "category": "animals",
+    "tags": [
+      "marks",
+      "animals"
+    ],
+    "source": "candidates/mark-worm.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-fish-symbol",
+    "label": "fish-symbol",
+    "category": "animals",
+    "tags": [
+      "marks",
+      "animals"
+    ],
+    "source": "candidates/mark-fish-symbol.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-paw-print",
+    "label": "paw-print",
+    "category": "animals",
+    "tags": [
+      "marks",
+      "animals"
+    ],
+    "source": "candidates/mark-paw-print.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-birdhouse",
+    "label": "birdhouse",
+    "category": "animals",
+    "tags": [
+      "marks",
+      "animals"
+    ],
+    "source": "candidates/mark-birdhouse.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-rat",
+    "label": "rat",
+    "category": "animals",
+    "tags": [
+      "marks",
+      "animals"
+    ],
+    "source": "candidates/mark-rat.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-panda",
+    "label": "panda",
+    "category": "animals",
+    "tags": [
+      "marks",
+      "animals"
+    ],
+    "source": "candidates/mark-panda.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-apple",
+    "label": "apple",
+    "category": "food",
+    "tags": [
+      "marks",
+      "food"
+    ],
+    "source": "candidates/mark-apple.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-cherry",
+    "label": "cherry",
+    "category": "food",
+    "tags": [
+      "marks",
+      "food"
+    ],
+    "source": "candidates/mark-cherry.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-banana",
+    "label": "banana",
+    "category": "food",
+    "tags": [
+      "marks",
+      "food"
+    ],
+    "source": "candidates/mark-banana.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-citrus",
+    "label": "citrus",
+    "category": "food",
+    "tags": [
+      "marks",
+      "food"
+    ],
+    "source": "candidates/mark-citrus.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-grape",
+    "label": "grape",
+    "category": "food",
+    "tags": [
+      "marks",
+      "food"
+    ],
+    "source": "candidates/mark-grape.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-carrot",
+    "label": "carrot",
+    "category": "food",
+    "tags": [
+      "marks",
+      "food"
+    ],
+    "source": "candidates/mark-carrot.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-egg",
+    "label": "egg",
+    "category": "food",
+    "tags": [
+      "marks",
+      "food"
+    ],
+    "source": "candidates/mark-egg.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-egg-fried",
+    "label": "egg-fried",
+    "category": "food",
+    "tags": [
+      "marks",
+      "food"
+    ],
+    "source": "candidates/mark-egg-fried.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-bean",
+    "label": "bean",
+    "category": "food",
+    "tags": [
+      "marks",
+      "food"
+    ],
+    "source": "candidates/mark-bean.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-nut",
+    "label": "nut",
+    "category": "food",
+    "tags": [
+      "marks",
+      "food"
+    ],
+    "source": "candidates/mark-nut.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-cookie",
+    "label": "cookie",
+    "category": "food",
+    "tags": [
+      "marks",
+      "food"
+    ],
+    "source": "candidates/mark-cookie.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-candy",
+    "label": "candy",
+    "category": "food",
+    "tags": [
+      "marks",
+      "food"
+    ],
+    "source": "candidates/mark-candy.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-candy-cane",
+    "label": "candy-cane",
+    "category": "food",
+    "tags": [
+      "marks",
+      "food"
+    ],
+    "source": "candidates/mark-candy-cane.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-lollipop",
+    "label": "lollipop",
+    "category": "food",
+    "tags": [
+      "marks",
+      "food"
+    ],
+    "source": "candidates/mark-lollipop.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-ice-cream-cone",
+    "label": "ice-cream-cone",
+    "category": "food",
+    "tags": [
+      "marks",
+      "food"
+    ],
+    "source": "candidates/mark-ice-cream-cone.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-cake",
+    "label": "cake",
+    "category": "food",
+    "tags": [
+      "marks",
+      "food"
+    ],
+    "source": "candidates/mark-cake.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-pizza",
+    "label": "pizza",
+    "category": "food",
+    "tags": [
+      "marks",
+      "food"
+    ],
+    "source": "candidates/mark-pizza.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-sandwich",
+    "label": "sandwich",
+    "category": "food",
+    "tags": [
+      "marks",
+      "food"
+    ],
+    "source": "candidates/mark-sandwich.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-hamburger",
+    "label": "hamburger",
+    "category": "food",
+    "tags": [
+      "marks",
+      "food"
+    ],
+    "source": "candidates/mark-hamburger.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-croissant",
+    "label": "croissant",
+    "category": "food",
+    "tags": [
+      "marks",
+      "food"
+    ],
+    "source": "candidates/mark-croissant.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-popcorn",
+    "label": "popcorn",
+    "category": "food",
+    "tags": [
+      "marks",
+      "food"
+    ],
+    "source": "candidates/mark-popcorn.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-coffee",
+    "label": "coffee",
+    "category": "food",
+    "tags": [
+      "marks",
+      "food"
+    ],
+    "source": "candidates/mark-coffee.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-cup-soda",
+    "label": "cup-soda",
+    "category": "food",
+    "tags": [
+      "marks",
+      "food"
+    ],
+    "source": "candidates/mark-cup-soda.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-milk",
+    "label": "milk",
+    "category": "food",
+    "tags": [
+      "marks",
+      "food"
+    ],
+    "source": "candidates/mark-milk.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-beer",
+    "label": "beer",
+    "category": "food",
+    "tags": [
+      "marks",
+      "food"
+    ],
+    "source": "candidates/mark-beer.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-wine",
+    "label": "wine",
+    "category": "food",
+    "tags": [
+      "marks",
+      "food"
+    ],
+    "source": "candidates/mark-wine.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-utensils",
+    "label": "utensils",
+    "category": "food",
+    "tags": [
+      "marks",
+      "food"
+    ],
+    "source": "candidates/mark-utensils.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-soup",
+    "label": "soup",
+    "category": "food",
+    "tags": [
+      "marks",
+      "food"
+    ],
+    "source": "candidates/mark-soup.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-drumstick",
+    "label": "drumstick",
+    "category": "food",
+    "tags": [
+      "marks",
+      "food"
+    ],
+    "source": "candidates/mark-drumstick.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-beef",
+    "label": "beef",
+    "category": "food",
+    "tags": [
+      "marks",
+      "food"
+    ],
+    "source": "candidates/mark-beef.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-audio-lines",
+    "label": "audio-lines",
+    "category": "music-games",
+    "tags": [
+      "marks",
+      "music-games"
+    ],
+    "source": "candidates/mark-audio-lines.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-audio-waveform",
+    "label": "audio-waveform",
+    "category": "music-games",
+    "tags": [
+      "marks",
+      "music-games"
+    ],
+    "source": "candidates/mark-audio-waveform.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-headphones",
+    "label": "headphones",
+    "category": "music-games",
+    "tags": [
+      "marks",
+      "music-games"
+    ],
+    "source": "candidates/mark-headphones.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-mic",
+    "label": "mic",
+    "category": "music-games",
+    "tags": [
+      "marks",
+      "music-games"
+    ],
+    "source": "candidates/mark-mic.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-volume-2",
+    "label": "volume-2",
+    "category": "music-games",
+    "tags": [
+      "marks",
+      "music-games"
+    ],
+    "source": "candidates/mark-volume-2.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-bell",
+    "label": "bell",
+    "category": "music-games",
+    "tags": [
+      "marks",
+      "music-games"
+    ],
+    "source": "candidates/mark-bell.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-drum",
+    "label": "drum",
+    "category": "music-games",
+    "tags": [
+      "marks",
+      "music-games"
+    ],
+    "source": "candidates/mark-drum.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-guitar",
+    "label": "guitar",
+    "category": "music-games",
+    "tags": [
+      "marks",
+      "music-games"
+    ],
+    "source": "candidates/mark-guitar.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-piano",
+    "label": "piano",
+    "category": "music-games",
+    "tags": [
+      "marks",
+      "music-games"
+    ],
+    "source": "candidates/mark-piano.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-radio",
+    "label": "radio",
+    "category": "music-games",
+    "tags": [
+      "marks",
+      "music-games"
+    ],
+    "source": "candidates/mark-radio.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-disc",
+    "label": "disc",
+    "category": "music-games",
+    "tags": [
+      "marks",
+      "music-games"
+    ],
+    "source": "candidates/mark-disc.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-disc-2",
+    "label": "disc-2",
+    "category": "music-games",
+    "tags": [
+      "marks",
+      "music-games"
+    ],
+    "source": "candidates/mark-disc-2.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-cassette-tape",
+    "label": "cassette-tape",
+    "category": "music-games",
+    "tags": [
+      "marks",
+      "music-games"
+    ],
+    "source": "candidates/mark-cassette-tape.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-gamepad-2",
+    "label": "gamepad-2",
+    "category": "music-games",
+    "tags": [
+      "marks",
+      "music-games"
+    ],
+    "source": "candidates/mark-gamepad-2.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-dice-1",
+    "label": "dice-1",
+    "category": "music-games",
+    "tags": [
+      "marks",
+      "music-games"
+    ],
+    "source": "candidates/mark-dice-1.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-dice-2",
+    "label": "dice-2",
+    "category": "music-games",
+    "tags": [
+      "marks",
+      "music-games"
+    ],
+    "source": "candidates/mark-dice-2.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-dice-3",
+    "label": "dice-3",
+    "category": "music-games",
+    "tags": [
+      "marks",
+      "music-games"
+    ],
+    "source": "candidates/mark-dice-3.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-dice-4",
+    "label": "dice-4",
+    "category": "music-games",
+    "tags": [
+      "marks",
+      "music-games"
+    ],
+    "source": "candidates/mark-dice-4.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-dice-5",
+    "label": "dice-5",
+    "category": "music-games",
+    "tags": [
+      "marks",
+      "music-games"
+    ],
+    "source": "candidates/mark-dice-5.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-dice-6",
+    "label": "dice-6",
+    "category": "music-games",
+    "tags": [
+      "marks",
+      "music-games"
+    ],
+    "source": "candidates/mark-dice-6.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-puzzle",
+    "label": "puzzle",
+    "category": "music-games",
+    "tags": [
+      "marks",
+      "music-games"
+    ],
+    "source": "candidates/mark-puzzle.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-spade",
+    "label": "spade",
+    "category": "music-games",
+    "tags": [
+      "marks",
+      "music-games"
+    ],
+    "source": "candidates/mark-spade.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-club",
+    "label": "club",
+    "category": "music-games",
+    "tags": [
+      "marks",
+      "music-games"
+    ],
+    "source": "candidates/mark-club.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-heart",
+    "label": "heart",
+    "category": "music-games",
+    "tags": [
+      "marks",
+      "music-games"
+    ],
+    "source": "candidates/mark-heart.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-trophy",
+    "label": "trophy",
+    "category": "music-games",
+    "tags": [
+      "marks",
+      "music-games"
+    ],
+    "source": "candidates/mark-trophy.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-medal",
+    "label": "medal",
+    "category": "music-games",
+    "tags": [
+      "marks",
+      "music-games"
+    ],
+    "source": "candidates/mark-medal.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-target",
+    "label": "target",
+    "category": "music-games",
+    "tags": [
+      "marks",
+      "music-games"
+    ],
+    "source": "candidates/mark-target.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-swords",
+    "label": "swords",
+    "category": "music-games",
+    "tags": [
+      "marks",
+      "music-games"
+    ],
+    "source": "candidates/mark-swords.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-sword",
+    "label": "sword",
+    "category": "music-games",
+    "tags": [
+      "marks",
+      "music-games"
+    ],
+    "source": "candidates/mark-sword.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-shield",
+    "label": "shield",
+    "category": "music-games",
+    "tags": [
+      "marks",
+      "music-games"
+    ],
+    "source": "candidates/mark-shield.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-axe",
+    "label": "axe",
+    "category": "music-games",
+    "tags": [
+      "marks",
+      "music-games"
+    ],
+    "source": "candidates/mark-axe.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-wand-sparkles",
+    "label": "wand-sparkles",
+    "category": "music-games",
+    "tags": [
+      "marks",
+      "music-games"
+    ],
+    "source": "candidates/mark-wand-sparkles.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-sparkles",
+    "label": "sparkles",
+    "category": "music-games",
+    "tags": [
+      "marks",
+      "music-games"
+    ],
+    "source": "candidates/mark-sparkles.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-rocket",
+    "label": "rocket",
+    "category": "music-games",
+    "tags": [
+      "marks",
+      "music-games"
+    ],
+    "source": "candidates/mark-rocket.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-joystick",
+    "label": "joystick",
+    "category": "music-games",
+    "tags": [
+      "marks",
+      "music-games"
+    ],
+    "source": "candidates/mark-joystick.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-ticket",
+    "label": "ticket",
+    "category": "music-games",
+    "tags": [
+      "marks",
+      "music-games"
+    ],
+    "source": "candidates/mark-ticket.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-key",
+    "label": "key",
+    "category": "objects",
+    "tags": [
+      "marks",
+      "objects"
+    ],
+    "source": "candidates/mark-key.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-lock",
+    "label": "lock",
+    "category": "objects",
+    "tags": [
+      "marks",
+      "objects"
+    ],
+    "source": "candidates/mark-lock.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-lock-open",
+    "label": "lock-open",
+    "category": "objects",
+    "tags": [
+      "marks",
+      "objects"
+    ],
+    "source": "candidates/mark-lock-open.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-anchor",
+    "label": "anchor",
+    "category": "objects",
+    "tags": [
+      "marks",
+      "objects"
+    ],
+    "source": "candidates/mark-anchor.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-anvil",
+    "label": "anvil",
+    "category": "objects",
+    "tags": [
+      "marks",
+      "objects"
+    ],
+    "source": "candidates/mark-anvil.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-hammer",
+    "label": "hammer",
+    "category": "objects",
+    "tags": [
+      "marks",
+      "objects"
+    ],
+    "source": "candidates/mark-hammer.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-wrench",
+    "label": "wrench",
+    "category": "objects",
+    "tags": [
+      "marks",
+      "objects"
+    ],
+    "source": "candidates/mark-wrench.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-pickaxe",
+    "label": "pickaxe",
+    "category": "objects",
+    "tags": [
+      "marks",
+      "objects"
+    ],
+    "source": "candidates/mark-pickaxe.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-shovel",
+    "label": "shovel",
+    "category": "objects",
+    "tags": [
+      "marks",
+      "objects"
+    ],
+    "source": "candidates/mark-shovel.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-paintbrush",
+    "label": "paintbrush",
+    "category": "objects",
+    "tags": [
+      "marks",
+      "objects"
+    ],
+    "source": "candidates/mark-paintbrush.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-paint-roller",
+    "label": "paint-roller",
+    "category": "objects",
+    "tags": [
+      "marks",
+      "objects"
+    ],
+    "source": "candidates/mark-paint-roller.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-scissors",
+    "label": "scissors",
+    "category": "objects",
+    "tags": [
+      "marks",
+      "objects"
+    ],
+    "source": "candidates/mark-scissors.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-pencil",
+    "label": "pencil",
+    "category": "objects",
+    "tags": [
+      "marks",
+      "objects"
+    ],
+    "source": "candidates/mark-pencil.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-pen-tool",
+    "label": "pen-tool",
+    "category": "objects",
+    "tags": [
+      "marks",
+      "objects"
+    ],
+    "source": "candidates/mark-pen-tool.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-ruler",
+    "label": "ruler",
+    "category": "objects",
+    "tags": [
+      "marks",
+      "objects"
+    ],
+    "source": "candidates/mark-ruler.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-compass",
+    "label": "compass",
+    "category": "objects",
+    "tags": [
+      "marks",
+      "objects"
+    ],
+    "source": "candidates/mark-compass.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-magnet",
+    "label": "magnet",
+    "category": "objects",
+    "tags": [
+      "marks",
+      "objects"
+    ],
+    "source": "candidates/mark-magnet.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-lightbulb",
+    "label": "lightbulb",
+    "category": "objects",
+    "tags": [
+      "marks",
+      "objects"
+    ],
+    "source": "candidates/mark-lightbulb.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-flashlight",
+    "label": "flashlight",
+    "category": "objects",
+    "tags": [
+      "marks",
+      "objects"
+    ],
+    "source": "candidates/mark-flashlight.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-watch",
+    "label": "watch",
+    "category": "objects",
+    "tags": [
+      "marks",
+      "objects"
+    ],
+    "source": "candidates/mark-watch.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-alarm-clock",
+    "label": "alarm-clock",
+    "category": "objects",
+    "tags": [
+      "marks",
+      "objects"
+    ],
+    "source": "candidates/mark-alarm-clock.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-hourglass",
+    "label": "hourglass",
+    "category": "objects",
+    "tags": [
+      "marks",
+      "objects"
+    ],
+    "source": "candidates/mark-hourglass.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-timer",
+    "label": "timer",
+    "category": "objects",
+    "tags": [
+      "marks",
+      "objects"
+    ],
+    "source": "candidates/mark-timer.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-battery",
+    "label": "battery",
+    "category": "objects",
+    "tags": [
+      "marks",
+      "objects"
+    ],
+    "source": "candidates/mark-battery.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-battery-charging",
+    "label": "battery-charging",
+    "category": "objects",
+    "tags": [
+      "marks",
+      "objects"
+    ],
+    "source": "candidates/mark-battery-charging.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-plug",
+    "label": "plug",
+    "category": "objects",
+    "tags": [
+      "marks",
+      "objects"
+    ],
+    "source": "candidates/mark-plug.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-cable",
+    "label": "cable",
+    "category": "objects",
+    "tags": [
+      "marks",
+      "objects"
+    ],
+    "source": "candidates/mark-cable.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-cog",
+    "label": "cog",
+    "category": "objects",
+    "tags": [
+      "marks",
+      "objects"
+    ],
+    "source": "candidates/mark-cog.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-settings",
+    "label": "settings",
+    "category": "objects",
+    "tags": [
+      "marks",
+      "objects"
+    ],
+    "source": "candidates/mark-settings.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-glasses",
+    "label": "glasses",
+    "category": "objects",
+    "tags": [
+      "marks",
+      "objects"
+    ],
+    "source": "candidates/mark-glasses.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-binoculars",
+    "label": "binoculars",
+    "category": "objects",
+    "tags": [
+      "marks",
+      "objects"
+    ],
+    "source": "candidates/mark-binoculars.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-telescope",
+    "label": "telescope",
+    "category": "objects",
+    "tags": [
+      "marks",
+      "objects"
+    ],
+    "source": "candidates/mark-telescope.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-microscope",
+    "label": "microscope",
+    "category": "objects",
+    "tags": [
+      "marks",
+      "objects"
+    ],
+    "source": "candidates/mark-microscope.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-test-tube",
+    "label": "test-tube",
+    "category": "objects",
+    "tags": [
+      "marks",
+      "objects"
+    ],
+    "source": "candidates/mark-test-tube.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-flask-conical",
+    "label": "flask-conical",
+    "category": "objects",
+    "tags": [
+      "marks",
+      "objects"
+    ],
+    "source": "candidates/mark-flask-conical.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-atom",
+    "label": "atom",
+    "category": "objects",
+    "tags": [
+      "marks",
+      "objects"
+    ],
+    "source": "candidates/mark-atom.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-dna",
+    "label": "dna",
+    "category": "objects",
+    "tags": [
+      "marks",
+      "objects"
+    ],
+    "source": "candidates/mark-dna.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-eye",
+    "label": "eye",
+    "category": "objects",
+    "tags": [
+      "marks",
+      "objects"
+    ],
+    "source": "candidates/mark-eye.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-ear",
+    "label": "ear",
+    "category": "objects",
+    "tags": [
+      "marks",
+      "objects"
+    ],
+    "source": "candidates/mark-ear.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-hand",
+    "label": "hand",
+    "category": "objects",
+    "tags": [
+      "marks",
+      "objects"
+    ],
+    "source": "candidates/mark-hand.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-bone",
+    "label": "bone",
+    "category": "objects",
+    "tags": [
+      "marks",
+      "objects"
+    ],
+    "source": "candidates/mark-bone.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-feather",
+    "label": "feather",
+    "category": "objects",
+    "tags": [
+      "marks",
+      "objects"
+    ],
+    "source": "candidates/mark-feather.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-car",
+    "label": "car",
+    "category": "travel",
+    "tags": [
+      "marks",
+      "travel"
+    ],
+    "source": "candidates/mark-car.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-bike",
+    "label": "bike",
+    "category": "travel",
+    "tags": [
+      "marks",
+      "travel"
+    ],
+    "source": "candidates/mark-bike.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-bus",
+    "label": "bus",
+    "category": "travel",
+    "tags": [
+      "marks",
+      "travel"
+    ],
+    "source": "candidates/mark-bus.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-truck",
+    "label": "truck",
+    "category": "travel",
+    "tags": [
+      "marks",
+      "travel"
+    ],
+    "source": "candidates/mark-truck.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-train-front",
+    "label": "train-front",
+    "category": "travel",
+    "tags": [
+      "marks",
+      "travel"
+    ],
+    "source": "candidates/mark-train-front.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-tram-front",
+    "label": "tram-front",
+    "category": "travel",
+    "tags": [
+      "marks",
+      "travel"
+    ],
+    "source": "candidates/mark-tram-front.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-plane",
+    "label": "plane",
+    "category": "travel",
+    "tags": [
+      "marks",
+      "travel"
+    ],
+    "source": "candidates/mark-plane.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-sailboat",
+    "label": "sailboat",
+    "category": "travel",
+    "tags": [
+      "marks",
+      "travel"
+    ],
+    "source": "candidates/mark-sailboat.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-ship",
+    "label": "ship",
+    "category": "travel",
+    "tags": [
+      "marks",
+      "travel"
+    ],
+    "source": "candidates/mark-ship.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-train-track",
+    "label": "train-track",
+    "category": "travel",
+    "tags": [
+      "marks",
+      "travel"
+    ],
+    "source": "candidates/mark-train-track.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-map-pin",
+    "label": "map-pin",
+    "category": "travel",
+    "tags": [
+      "marks",
+      "travel"
+    ],
+    "source": "candidates/mark-map-pin.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-tent",
+    "label": "tent",
+    "category": "travel",
+    "tags": [
+      "marks",
+      "travel"
+    ],
+    "source": "candidates/mark-tent.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-backpack",
+    "label": "backpack",
+    "category": "travel",
+    "tags": [
+      "marks",
+      "travel"
+    ],
+    "source": "candidates/mark-backpack.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-luggage",
+    "label": "luggage",
+    "category": "travel",
+    "tags": [
+      "marks",
+      "travel"
+    ],
+    "source": "candidates/mark-luggage.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-signpost",
+    "label": "signpost",
+    "category": "travel",
+    "tags": [
+      "marks",
+      "travel"
+    ],
+    "source": "candidates/mark-signpost.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-traffic-cone",
+    "label": "traffic-cone",
+    "category": "travel",
+    "tags": [
+      "marks",
+      "travel"
+    ],
+    "source": "candidates/mark-traffic-cone.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-ferris-wheel",
+    "label": "ferris-wheel",
+    "category": "travel",
+    "tags": [
+      "marks",
+      "travel"
+    ],
+    "source": "candidates/mark-ferris-wheel.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-roller-coaster",
+    "label": "roller-coaster",
+    "category": "travel",
+    "tags": [
+      "marks",
+      "travel"
+    ],
+    "source": "candidates/mark-roller-coaster.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-cable-car",
+    "label": "cable-car",
+    "category": "travel",
+    "tags": [
+      "marks",
+      "travel"
+    ],
+    "source": "candidates/mark-cable-car.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-forklift",
+    "label": "forklift",
+    "category": "travel",
+    "tags": [
+      "marks",
+      "travel"
+    ],
+    "source": "candidates/mark-forklift.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-house",
+    "label": "house",
+    "category": "everyday",
+    "tags": [
+      "marks",
+      "everyday"
+    ],
+    "source": "candidates/mark-house.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-castle",
+    "label": "castle",
+    "category": "everyday",
+    "tags": [
+      "marks",
+      "everyday"
+    ],
+    "source": "candidates/mark-castle.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-school",
+    "label": "school",
+    "category": "everyday",
+    "tags": [
+      "marks",
+      "everyday"
+    ],
+    "source": "candidates/mark-school.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-store",
+    "label": "store",
+    "category": "everyday",
+    "tags": [
+      "marks",
+      "everyday"
+    ],
+    "source": "candidates/mark-store.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-factory",
+    "label": "factory",
+    "category": "everyday",
+    "tags": [
+      "marks",
+      "everyday"
+    ],
+    "source": "candidates/mark-factory.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-building",
+    "label": "building",
+    "category": "everyday",
+    "tags": [
+      "marks",
+      "everyday"
+    ],
+    "source": "candidates/mark-building.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-university",
+    "label": "university",
+    "category": "everyday",
+    "tags": [
+      "marks",
+      "everyday"
+    ],
+    "source": "candidates/mark-university.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-lamp-desk",
+    "label": "lamp-desk",
+    "category": "everyday",
+    "tags": [
+      "marks",
+      "everyday"
+    ],
+    "source": "candidates/mark-lamp-desk.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-armchair",
+    "label": "armchair",
+    "category": "everyday",
+    "tags": [
+      "marks",
+      "everyday"
+    ],
+    "source": "candidates/mark-armchair.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-bed",
+    "label": "bed",
+    "category": "everyday",
+    "tags": [
+      "marks",
+      "everyday"
+    ],
+    "source": "candidates/mark-bed.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-bath",
+    "label": "bath",
+    "category": "everyday",
+    "tags": [
+      "marks",
+      "everyday"
+    ],
+    "source": "candidates/mark-bath.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-shower-head",
+    "label": "shower-head",
+    "category": "everyday",
+    "tags": [
+      "marks",
+      "everyday"
+    ],
+    "source": "candidates/mark-shower-head.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-sofa",
+    "label": "sofa",
+    "category": "everyday",
+    "tags": [
+      "marks",
+      "everyday"
+    ],
+    "source": "candidates/mark-sofa.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-door-open",
+    "label": "door-open",
+    "category": "everyday",
+    "tags": [
+      "marks",
+      "everyday"
+    ],
+    "source": "candidates/mark-door-open.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-bell-ring",
+    "label": "bell-ring",
+    "category": "everyday",
+    "tags": [
+      "marks",
+      "everyday"
+    ],
+    "source": "candidates/mark-bell-ring.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-book",
+    "label": "book",
+    "category": "everyday",
+    "tags": [
+      "marks",
+      "everyday"
+    ],
+    "source": "candidates/mark-book.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-book-open",
+    "label": "book-open",
+    "category": "everyday",
+    "tags": [
+      "marks",
+      "everyday"
+    ],
+    "source": "candidates/mark-book-open.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-bookmark",
+    "label": "bookmark",
+    "category": "everyday",
+    "tags": [
+      "marks",
+      "everyday"
+    ],
+    "source": "candidates/mark-bookmark.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-notebook",
+    "label": "notebook",
+    "category": "everyday",
+    "tags": [
+      "marks",
+      "everyday"
+    ],
+    "source": "candidates/mark-notebook.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-graduation-cap",
+    "label": "graduation-cap",
+    "category": "everyday",
+    "tags": [
+      "marks",
+      "everyday"
+    ],
+    "source": "candidates/mark-graduation-cap.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-briefcase",
+    "label": "briefcase",
+    "category": "everyday",
+    "tags": [
+      "marks",
+      "everyday"
+    ],
+    "source": "candidates/mark-briefcase.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-shopping-bag",
+    "label": "shopping-bag",
+    "category": "everyday",
+    "tags": [
+      "marks",
+      "everyday"
+    ],
+    "source": "candidates/mark-shopping-bag.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-shopping-cart",
+    "label": "shopping-cart",
+    "category": "everyday",
+    "tags": [
+      "marks",
+      "everyday"
+    ],
+    "source": "candidates/mark-shopping-cart.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-gift",
+    "label": "gift",
+    "category": "everyday",
+    "tags": [
+      "marks",
+      "everyday"
+    ],
+    "source": "candidates/mark-gift.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-package",
+    "label": "package",
+    "category": "everyday",
+    "tags": [
+      "marks",
+      "everyday"
+    ],
+    "source": "candidates/mark-package.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-box",
+    "label": "box",
+    "category": "everyday",
+    "tags": [
+      "marks",
+      "everyday"
+    ],
+    "source": "candidates/mark-box.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-boxes",
+    "label": "boxes",
+    "category": "everyday",
+    "tags": [
+      "marks",
+      "everyday"
+    ],
+    "source": "candidates/mark-boxes.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-mail",
+    "label": "mail",
+    "category": "everyday",
+    "tags": [
+      "marks",
+      "everyday"
+    ],
+    "source": "candidates/mark-mail.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-send",
+    "label": "send",
+    "category": "everyday",
+    "tags": [
+      "marks",
+      "everyday"
+    ],
+    "source": "candidates/mark-send.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-inbox",
+    "label": "inbox",
+    "category": "everyday",
+    "tags": [
+      "marks",
+      "everyday"
+    ],
+    "source": "candidates/mark-inbox.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-paperclip",
+    "label": "paperclip",
+    "category": "everyday",
+    "tags": [
+      "marks",
+      "everyday"
+    ],
+    "source": "candidates/mark-paperclip.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-pin",
+    "label": "pin",
+    "category": "everyday",
+    "tags": [
+      "marks",
+      "everyday"
+    ],
+    "source": "candidates/mark-pin.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-tag",
+    "label": "tag",
+    "category": "everyday",
+    "tags": [
+      "marks",
+      "everyday"
+    ],
+    "source": "candidates/mark-tag.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-tags",
+    "label": "tags",
+    "category": "everyday",
+    "tags": [
+      "marks",
+      "everyday"
+    ],
+    "source": "candidates/mark-tags.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-crown",
+    "label": "crown",
+    "category": "everyday",
+    "tags": [
+      "marks",
+      "everyday"
+    ],
+    "source": "candidates/mark-crown.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-gem",
+    "label": "gem",
+    "category": "everyday",
+    "tags": [
+      "marks",
+      "everyday"
+    ],
+    "source": "candidates/mark-gem.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-donut",
+    "label": "donut",
+    "category": "everyday",
+    "tags": [
+      "marks",
+      "everyday"
+    ],
+    "source": "candidates/mark-donut.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-camera",
+    "label": "camera",
+    "category": "everyday",
+    "tags": [
+      "marks",
+      "everyday"
+    ],
+    "source": "candidates/mark-camera.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-image",
+    "label": "image",
+    "category": "everyday",
+    "tags": [
+      "marks",
+      "everyday"
+    ],
+    "source": "candidates/mark-image.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-film",
+    "label": "film",
+    "category": "everyday",
+    "tags": [
+      "marks",
+      "everyday"
+    ],
+    "source": "candidates/mark-film.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-video",
+    "label": "video",
+    "category": "everyday",
+    "tags": [
+      "marks",
+      "everyday"
+    ],
+    "source": "candidates/mark-video.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-clapperboard",
+    "label": "clapperboard",
+    "category": "everyday",
+    "tags": [
+      "marks",
+      "everyday"
+    ],
+    "source": "candidates/mark-clapperboard.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-monitor",
+    "label": "monitor",
+    "category": "everyday",
+    "tags": [
+      "marks",
+      "everyday"
+    ],
+    "source": "candidates/mark-monitor.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-smartphone",
+    "label": "smartphone",
+    "category": "everyday",
+    "tags": [
+      "marks",
+      "everyday"
+    ],
+    "source": "candidates/mark-smartphone.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-tablet",
+    "label": "tablet",
+    "category": "everyday",
+    "tags": [
+      "marks",
+      "everyday"
+    ],
+    "source": "candidates/mark-tablet.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-laptop",
+    "label": "laptop",
+    "category": "everyday",
+    "tags": [
+      "marks",
+      "everyday"
+    ],
+    "source": "candidates/mark-laptop.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-printer",
+    "label": "printer",
+    "category": "everyday",
+    "tags": [
+      "marks",
+      "everyday"
+    ],
+    "source": "candidates/mark-printer.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-keyboard",
+    "label": "keyboard",
+    "category": "everyday",
+    "tags": [
+      "marks",
+      "everyday"
+    ],
+    "source": "candidates/mark-keyboard.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-mouse",
+    "label": "mouse",
+    "category": "everyday",
+    "tags": [
+      "marks",
+      "everyday"
+    ],
+    "source": "candidates/mark-mouse.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-satellite",
+    "label": "satellite",
+    "category": "everyday",
+    "tags": [
+      "marks",
+      "everyday"
+    ],
+    "source": "candidates/mark-satellite.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-wifi",
+    "label": "wifi",
+    "category": "everyday",
+    "tags": [
+      "marks",
+      "everyday"
+    ],
+    "source": "candidates/mark-wifi.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-bluetooth",
+    "label": "bluetooth",
+    "category": "everyday",
+    "tags": [
+      "marks",
+      "everyday"
+    ],
+    "source": "candidates/mark-bluetooth.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-qr-code",
+    "label": "qr-code",
+    "category": "everyday",
+    "tags": [
+      "marks",
+      "everyday"
+    ],
+    "source": "candidates/mark-qr-code.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-scan",
+    "label": "scan",
+    "category": "everyday",
+    "tags": [
+      "marks",
+      "everyday"
+    ],
+    "source": "candidates/mark-scan.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-barcode",
+    "label": "barcode",
+    "category": "everyday",
+    "tags": [
+      "marks",
+      "everyday"
+    ],
+    "source": "candidates/mark-barcode.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-cctv",
+    "label": "cctv",
+    "category": "everyday",
+    "tags": [
+      "marks",
+      "everyday"
+    ],
+    "source": "candidates/mark-cctv.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-vault",
+    "label": "vault",
+    "category": "everyday",
+    "tags": [
+      "marks",
+      "everyday"
+    ],
+    "source": "candidates/mark-vault.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-fan",
+    "label": "fan",
+    "category": "everyday",
+    "tags": [
+      "marks",
+      "everyday"
+    ],
+    "source": "candidates/mark-fan.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-washing-machine",
+    "label": "washing-machine",
+    "category": "everyday",
+    "tags": [
+      "marks",
+      "everyday"
+    ],
+    "source": "candidates/mark-washing-machine.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-refrigerator",
+    "label": "refrigerator",
+    "category": "everyday",
+    "tags": [
+      "marks",
+      "everyday"
+    ],
+    "source": "candidates/mark-refrigerator.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-arrow-up",
+    "label": "arrow-up",
+    "category": "arrows",
+    "tags": [
+      "marks",
+      "arrows"
+    ],
+    "source": "candidates/mark-arrow-up.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-arrow-down",
+    "label": "arrow-down",
+    "category": "arrows",
+    "tags": [
+      "marks",
+      "arrows"
+    ],
+    "source": "candidates/mark-arrow-down.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-arrow-left",
+    "label": "arrow-left",
+    "category": "arrows",
+    "tags": [
+      "marks",
+      "arrows"
+    ],
+    "source": "candidates/mark-arrow-left.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-arrow-right",
+    "label": "arrow-right",
+    "category": "arrows",
+    "tags": [
+      "marks",
+      "arrows"
+    ],
+    "source": "candidates/mark-arrow-right.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-arrow-up-left",
+    "label": "arrow-up-left",
+    "category": "arrows",
+    "tags": [
+      "marks",
+      "arrows"
+    ],
+    "source": "candidates/mark-arrow-up-left.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-arrow-up-right",
+    "label": "arrow-up-right",
+    "category": "arrows",
+    "tags": [
+      "marks",
+      "arrows"
+    ],
+    "source": "candidates/mark-arrow-up-right.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-arrow-down-left",
+    "label": "arrow-down-left",
+    "category": "arrows",
+    "tags": [
+      "marks",
+      "arrows"
+    ],
+    "source": "candidates/mark-arrow-down-left.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-arrow-down-right",
+    "label": "arrow-down-right",
+    "category": "arrows",
+    "tags": [
+      "marks",
+      "arrows"
+    ],
+    "source": "candidates/mark-arrow-down-right.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-move",
+    "label": "move",
+    "category": "arrows",
+    "tags": [
+      "marks",
+      "arrows"
+    ],
+    "source": "candidates/mark-move.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-move-horizontal",
+    "label": "move-horizontal",
+    "category": "arrows",
+    "tags": [
+      "marks",
+      "arrows"
+    ],
+    "source": "candidates/mark-move-horizontal.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-move-vertical",
+    "label": "move-vertical",
+    "category": "arrows",
+    "tags": [
+      "marks",
+      "arrows"
+    ],
+    "source": "candidates/mark-move-vertical.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-chevron-up",
+    "label": "chevron-up",
+    "category": "arrows",
+    "tags": [
+      "marks",
+      "arrows"
+    ],
+    "source": "candidates/mark-chevron-up.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-chevron-down",
+    "label": "chevron-down",
+    "category": "arrows",
+    "tags": [
+      "marks",
+      "arrows"
+    ],
+    "source": "candidates/mark-chevron-down.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-chevron-left",
+    "label": "chevron-left",
+    "category": "arrows",
+    "tags": [
+      "marks",
+      "arrows"
+    ],
+    "source": "candidates/mark-chevron-left.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-chevron-right",
+    "label": "chevron-right",
+    "category": "arrows",
+    "tags": [
+      "marks",
+      "arrows"
+    ],
+    "source": "candidates/mark-chevron-right.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-chevrons-up",
+    "label": "chevrons-up",
+    "category": "arrows",
+    "tags": [
+      "marks",
+      "arrows"
+    ],
+    "source": "candidates/mark-chevrons-up.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-chevrons-down",
+    "label": "chevrons-down",
+    "category": "arrows",
+    "tags": [
+      "marks",
+      "arrows"
+    ],
+    "source": "candidates/mark-chevrons-down.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-chevrons-left",
+    "label": "chevrons-left",
+    "category": "arrows",
+    "tags": [
+      "marks",
+      "arrows"
+    ],
+    "source": "candidates/mark-chevrons-left.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-chevrons-right",
+    "label": "chevrons-right",
+    "category": "arrows",
+    "tags": [
+      "marks",
+      "arrows"
+    ],
+    "source": "candidates/mark-chevrons-right.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-rotate-cw",
+    "label": "rotate-cw",
+    "category": "arrows",
+    "tags": [
+      "marks",
+      "arrows"
+    ],
+    "source": "candidates/mark-rotate-cw.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-rotate-ccw",
+    "label": "rotate-ccw",
+    "category": "arrows",
+    "tags": [
+      "marks",
+      "arrows"
+    ],
+    "source": "candidates/mark-rotate-ccw.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-refresh-cw",
+    "label": "refresh-cw",
+    "category": "arrows",
+    "tags": [
+      "marks",
+      "arrows"
+    ],
+    "source": "candidates/mark-refresh-cw.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-repeat",
+    "label": "repeat",
+    "category": "arrows",
+    "tags": [
+      "marks",
+      "arrows"
+    ],
+    "source": "candidates/mark-repeat.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-shuffle",
+    "label": "shuffle",
+    "category": "arrows",
+    "tags": [
+      "marks",
+      "arrows"
+    ],
+    "source": "candidates/mark-shuffle.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-corner-down-right",
+    "label": "corner-down-right",
+    "category": "arrows",
+    "tags": [
+      "marks",
+      "arrows"
+    ],
+    "source": "candidates/mark-corner-down-right.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-corner-up-left",
+    "label": "corner-up-left",
+    "category": "arrows",
+    "tags": [
+      "marks",
+      "arrows"
+    ],
+    "source": "candidates/mark-corner-up-left.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-undo-2",
+    "label": "undo-2",
+    "category": "arrows",
+    "tags": [
+      "marks",
+      "arrows"
+    ],
+    "source": "candidates/mark-undo-2.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  },
+  {
+    "id": "mark-redo-2",
+    "label": "redo-2",
+    "category": "arrows",
+    "tags": [
+      "marks",
+      "arrows"
+    ],
+    "source": "candidates/mark-redo-2.png",
+    "inlineFit": "ink",
+    "logicalSize": 64
+  }
+]

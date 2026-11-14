@@ -1,0 +1,3094 @@
+[
+  {
+    "id": "glyph-sc-wah",
+    "label": "哇",
+    "category": "Text / SC",
+    "tags": [
+      "letters",
+      "zh-hans"
+    ],
+    "text": "哇",
+    "font": "NotoSansSC-Bold.otf"
+  },
+  {
+    "id": "glyph-sc-cho",
+    "label": "啾",
+    "category": "Text / SC",
+    "tags": [
+      "letters",
+      "zh-hans"
+    ],
+    "text": "啾",
+    "font": "NotoSansSC-Bold.otf"
+  },
+  {
+    "id": "glyph-sc-ki",
+    "label": "叽",
+    "category": "Text / SC",
+    "tags": [
+      "letters",
+      "zh-hans"
+    ],
+    "text": "叽",
+    "font": "NotoSansSC-Bold.otf"
+  },
+  {
+    "id": "glyph-tc-wah",
+    "label": "哇",
+    "category": "Text / TC",
+    "tags": [
+      "letters",
+      "zh-hant"
+    ],
+    "text": "哇",
+    "font": "NotoSansTC-Bold.otf"
+  },
+  {
+    "id": "glyph-tc-cho",
+    "label": "啾",
+    "category": "Text / TC",
+    "tags": [
+      "letters",
+      "zh-hant"
+    ],
+    "text": "啾",
+    "font": "NotoSansTC-Bold.otf"
+  },
+  {
+    "id": "glyph-tc-ki",
+    "label": "嘰",
+    "category": "Text / TC",
+    "tags": [
+      "letters",
+      "zh-hant"
+    ],
+    "text": "嘰",
+    "font": "NotoSansTC-Bold.otf"
+  },
+  {
+    "id": "glyph-kr-wah",
+    "label": "와",
+    "category": "Text / KR",
+    "tags": [
+      "letters",
+      "ko"
+    ],
+    "text": "와",
+    "font": "NotoSansKR-Bold.otf"
+  },
+  {
+    "id": "glyph-kr-cho",
+    "label": "초",
+    "category": "Text / KR",
+    "tags": [
+      "letters",
+      "ko"
+    ],
+    "text": "초",
+    "font": "NotoSansKR-Bold.otf"
+  },
+  {
+    "id": "glyph-kr-ki",
+    "label": "키",
+    "category": "Text / KR",
+    "tags": [
+      "letters",
+      "ko"
+    ],
+    "text": "키",
+    "font": "NotoSansKR-Bold.otf"
+  },
+  {
+    "id": "glyph-jp-wah",
+    "label": "ワー",
+    "category": "Text / JP",
+    "tags": [
+      "letters",
+      "ja"
+    ],
+    "text": "ワー",
+    "font": "NotoSansJP-Bold.otf"
+  },
+  {
+    "id": "glyph-jp-cho",
+    "label": "チョ",
+    "category": "Text / JP",
+    "tags": [
+      "letters",
+      "ja"
+    ],
+    "text": "チョ",
+    "font": "NotoSansJP-Bold.otf"
+  },
+  {
+    "id": "glyph-jp-ki",
+    "label": "キ",
+    "category": "Text / JP",
+    "tags": [
+      "letters",
+      "ja"
+    ],
+    "text": "キ",
+    "font": "NotoSansJP-Bold.otf"
+  },
+  {
+    "id": "mark-circle",
+    "label": "circle",
+    "category": "geometry",
+    "tags": [
+      "marks",
+      "geometry"
+    ],
+    "svg": "circle.svg"
+  },
+  {
+    "id": "mark-square",
+    "label": "square",
+    "category": "geometry",
+    "tags": [
+      "marks",
+      "geometry"
+    ],
+    "svg": "square.svg"
+  },
+  {
+    "id": "mark-triangle",
+    "label": "triangle",
+    "category": "geometry",
+    "tags": [
+      "marks",
+      "geometry"
+    ],
+    "svg": "triangle.svg"
+  },
+  {
+    "id": "mark-diamond",
+    "label": "diamond",
+    "category": "geometry",
+    "tags": [
+      "marks",
+      "geometry"
+    ],
+    "svg": "diamond.svg"
+  },
+  {
+    "id": "mark-pentagon",
+    "label": "pentagon",
+    "category": "geometry",
+    "tags": [
+      "marks",
+      "geometry"
+    ],
+    "svg": "pentagon.svg"
+  },
+  {
+    "id": "mark-hexagon",
+    "label": "hexagon",
+    "category": "geometry",
+    "tags": [
+      "marks",
+      "geometry"
+    ],
+    "svg": "hexagon.svg"
+  },
+  {
+    "id": "mark-octagon",
+    "label": "octagon",
+    "category": "geometry",
+    "tags": [
+      "marks",
+      "geometry"
+    ],
+    "svg": "octagon.svg"
+  },
+  {
+    "id": "mark-star",
+    "label": "star",
+    "category": "geometry",
+    "tags": [
+      "marks",
+      "geometry"
+    ],
+    "svg": "star.svg"
+  },
+  {
+    "id": "mark-asterisk",
+    "label": "asterisk",
+    "category": "geometry",
+    "tags": [
+      "marks",
+      "geometry"
+    ],
+    "svg": "asterisk.svg"
+  },
+  {
+    "id": "mark-circle-dot",
+    "label": "circle-dot",
+    "category": "geometry",
+    "tags": [
+      "marks",
+      "geometry"
+    ],
+    "svg": "circle-dot.svg"
+  },
+  {
+    "id": "mark-circle-dashed",
+    "label": "circle-dashed",
+    "category": "geometry",
+    "tags": [
+      "marks",
+      "geometry"
+    ],
+    "svg": "circle-dashed.svg"
+  },
+  {
+    "id": "mark-square-dashed",
+    "label": "square-dashed",
+    "category": "geometry",
+    "tags": [
+      "marks",
+      "geometry"
+    ],
+    "svg": "square-dashed.svg"
+  },
+  {
+    "id": "mark-square-dot",
+    "label": "square-dot",
+    "category": "geometry",
+    "tags": [
+      "marks",
+      "geometry"
+    ],
+    "svg": "square-dot.svg"
+  },
+  {
+    "id": "mark-triangle-right",
+    "label": "triangle-right",
+    "category": "geometry",
+    "tags": [
+      "marks",
+      "geometry"
+    ],
+    "svg": "triangle-right.svg"
+  },
+  {
+    "id": "mark-rectangle-horizontal",
+    "label": "rectangle-horizontal",
+    "category": "geometry",
+    "tags": [
+      "marks",
+      "geometry"
+    ],
+    "svg": "rectangle-horizontal.svg"
+  },
+  {
+    "id": "mark-rectangle-vertical",
+    "label": "rectangle-vertical",
+    "category": "geometry",
+    "tags": [
+      "marks",
+      "geometry"
+    ],
+    "svg": "rectangle-vertical.svg"
+  },
+  {
+    "id": "mark-diamond-minus",
+    "label": "diamond-minus",
+    "category": "geometry",
+    "tags": [
+      "marks",
+      "geometry"
+    ],
+    "svg": "diamond-minus.svg"
+  },
+  {
+    "id": "mark-diamond-plus",
+    "label": "diamond-plus",
+    "category": "geometry",
+    "tags": [
+      "marks",
+      "geometry"
+    ],
+    "svg": "diamond-plus.svg"
+  },
+  {
+    "id": "mark-shapes",
+    "label": "shapes",
+    "category": "geometry",
+    "tags": [
+      "marks",
+      "geometry"
+    ],
+    "svg": "shapes.svg"
+  },
+  {
+    "id": "mark-circle-small",
+    "label": "circle-small",
+    "category": "geometry",
+    "tags": [
+      "marks",
+      "geometry"
+    ],
+    "svg": "circle-small.svg"
+  },
+  {
+    "id": "mark-squircle",
+    "label": "squircle",
+    "category": "geometry",
+    "tags": [
+      "marks",
+      "geometry"
+    ],
+    "svg": "squircle.svg"
+  },
+  {
+    "id": "mark-face-slightly-smiling",
+    "label": "face-slightly-smiling",
+    "category": "faces",
+    "tags": [
+      "marks",
+      "faces"
+    ],
+    "svg": "face-slightly-smiling.svg"
+  },
+  {
+    "id": "mark-face-slightly-smiling-plus",
+    "label": "face-slightly-smiling-plus",
+    "category": "faces",
+    "tags": [
+      "marks",
+      "faces"
+    ],
+    "svg": "face-slightly-smiling-plus.svg"
+  },
+  {
+    "id": "mark-face-grinning",
+    "label": "face-grinning",
+    "category": "faces",
+    "tags": [
+      "marks",
+      "faces"
+    ],
+    "svg": "face-grinning.svg"
+  },
+  {
+    "id": "mark-face-slightly-frowning",
+    "label": "face-slightly-frowning",
+    "category": "faces",
+    "tags": [
+      "marks",
+      "faces"
+    ],
+    "svg": "face-slightly-frowning.svg"
+  },
+  {
+    "id": "mark-face-neutral",
+    "label": "face-neutral",
+    "category": "faces",
+    "tags": [
+      "marks",
+      "faces"
+    ],
+    "svg": "face-neutral.svg"
+  },
+  {
+    "id": "mark-face-angry",
+    "label": "face-angry",
+    "category": "faces",
+    "tags": [
+      "marks",
+      "faces"
+    ],
+    "svg": "face-angry.svg"
+  },
+  {
+    "id": "mark-face-expressionless",
+    "label": "face-expressionless",
+    "category": "faces",
+    "tags": [
+      "marks",
+      "faces"
+    ],
+    "svg": "face-expressionless.svg"
+  },
+  {
+    "id": "mark-baby",
+    "label": "baby",
+    "category": "faces",
+    "tags": [
+      "marks",
+      "faces"
+    ],
+    "svg": "baby.svg"
+  },
+  {
+    "id": "mark-ghost",
+    "label": "ghost",
+    "category": "faces",
+    "tags": [
+      "marks",
+      "faces"
+    ],
+    "svg": "ghost.svg"
+  },
+  {
+    "id": "mark-skull",
+    "label": "skull",
+    "category": "faces",
+    "tags": [
+      "marks",
+      "faces"
+    ],
+    "svg": "skull.svg"
+  },
+  {
+    "id": "mark-bot",
+    "label": "bot",
+    "category": "faces",
+    "tags": [
+      "marks",
+      "faces"
+    ],
+    "svg": "bot.svg"
+  },
+  {
+    "id": "mark-drama",
+    "label": "drama",
+    "category": "faces",
+    "tags": [
+      "marks",
+      "faces"
+    ],
+    "svg": "drama.svg"
+  },
+  {
+    "id": "mark-heart-handshake",
+    "label": "heart-handshake",
+    "category": "faces",
+    "tags": [
+      "marks",
+      "faces"
+    ],
+    "svg": "heart-handshake.svg"
+  },
+  {
+    "id": "mark-hand-metal",
+    "label": "hand-metal",
+    "category": "faces",
+    "tags": [
+      "marks",
+      "faces"
+    ],
+    "svg": "hand-metal.svg"
+  },
+  {
+    "id": "mark-sun",
+    "label": "sun",
+    "category": "nature",
+    "tags": [
+      "marks",
+      "nature"
+    ],
+    "svg": "sun.svg"
+  },
+  {
+    "id": "mark-moon",
+    "label": "moon",
+    "category": "nature",
+    "tags": [
+      "marks",
+      "nature"
+    ],
+    "svg": "moon.svg"
+  },
+  {
+    "id": "mark-cloud",
+    "label": "cloud",
+    "category": "nature",
+    "tags": [
+      "marks",
+      "nature"
+    ],
+    "svg": "cloud.svg"
+  },
+  {
+    "id": "mark-cloud-rain",
+    "label": "cloud-rain",
+    "category": "nature",
+    "tags": [
+      "marks",
+      "nature"
+    ],
+    "svg": "cloud-rain.svg"
+  },
+  {
+    "id": "mark-cloud-snow",
+    "label": "cloud-snow",
+    "category": "nature",
+    "tags": [
+      "marks",
+      "nature"
+    ],
+    "svg": "cloud-snow.svg"
+  },
+  {
+    "id": "mark-cloud-lightning",
+    "label": "cloud-lightning",
+    "category": "nature",
+    "tags": [
+      "marks",
+      "nature"
+    ],
+    "svg": "cloud-lightning.svg"
+  },
+  {
+    "id": "mark-cloud-sun",
+    "label": "cloud-sun",
+    "category": "nature",
+    "tags": [
+      "marks",
+      "nature"
+    ],
+    "svg": "cloud-sun.svg"
+  },
+  {
+    "id": "mark-cloud-moon",
+    "label": "cloud-moon",
+    "category": "nature",
+    "tags": [
+      "marks",
+      "nature"
+    ],
+    "svg": "cloud-moon.svg"
+  },
+  {
+    "id": "mark-snowflake",
+    "label": "snowflake",
+    "category": "nature",
+    "tags": [
+      "marks",
+      "nature"
+    ],
+    "svg": "snowflake.svg"
+  },
+  {
+    "id": "mark-wind",
+    "label": "wind",
+    "category": "nature",
+    "tags": [
+      "marks",
+      "nature"
+    ],
+    "svg": "wind.svg"
+  },
+  {
+    "id": "mark-tornado",
+    "label": "tornado",
+    "category": "nature",
+    "tags": [
+      "marks",
+      "nature"
+    ],
+    "svg": "tornado.svg"
+  },
+  {
+    "id": "mark-rainbow",
+    "label": "rainbow",
+    "category": "nature",
+    "tags": [
+      "marks",
+      "nature"
+    ],
+    "svg": "rainbow.svg"
+  },
+  {
+    "id": "mark-umbrella",
+    "label": "umbrella",
+    "category": "nature",
+    "tags": [
+      "marks",
+      "nature"
+    ],
+    "svg": "umbrella.svg"
+  },
+  {
+    "id": "mark-droplet",
+    "label": "droplet",
+    "category": "nature",
+    "tags": [
+      "marks",
+      "nature"
+    ],
+    "svg": "droplet.svg"
+  },
+  {
+    "id": "mark-droplets",
+    "label": "droplets",
+    "category": "nature",
+    "tags": [
+      "marks",
+      "nature"
+    ],
+    "svg": "droplets.svg"
+  },
+  {
+    "id": "mark-flame",
+    "label": "flame",
+    "category": "nature",
+    "tags": [
+      "marks",
+      "nature"
+    ],
+    "svg": "flame.svg"
+  },
+  {
+    "id": "mark-leaf",
+    "label": "leaf",
+    "category": "nature",
+    "tags": [
+      "marks",
+      "nature"
+    ],
+    "svg": "leaf.svg"
+  },
+  {
+    "id": "mark-trees",
+    "label": "trees",
+    "category": "nature",
+    "tags": [
+      "marks",
+      "nature"
+    ],
+    "svg": "trees.svg"
+  },
+  {
+    "id": "mark-tree-pine",
+    "label": "tree-pine",
+    "category": "nature",
+    "tags": [
+      "marks",
+      "nature"
+    ],
+    "svg": "tree-pine.svg"
+  },
+  {
+    "id": "mark-tree-deciduous",
+    "label": "tree-deciduous",
+    "category": "nature",
+    "tags": [
+      "marks",
+      "nature"
+    ],
+    "svg": "tree-deciduous.svg"
+  },
+  {
+    "id": "mark-flower",
+    "label": "flower",
+    "category": "nature",
+    "tags": [
+      "marks",
+      "nature"
+    ],
+    "svg": "flower.svg"
+  },
+  {
+    "id": "mark-flower-2",
+    "label": "flower-2",
+    "category": "nature",
+    "tags": [
+      "marks",
+      "nature"
+    ],
+    "svg": "flower-2.svg"
+  },
+  {
+    "id": "mark-clover",
+    "label": "clover",
+    "category": "nature",
+    "tags": [
+      "marks",
+      "nature"
+    ],
+    "svg": "clover.svg"
+  },
+  {
+    "id": "mark-sprout",
+    "label": "sprout",
+    "category": "nature",
+    "tags": [
+      "marks",
+      "nature"
+    ],
+    "svg": "sprout.svg"
+  },
+  {
+    "id": "mark-mountain",
+    "label": "mountain",
+    "category": "nature",
+    "tags": [
+      "marks",
+      "nature"
+    ],
+    "svg": "mountain.svg"
+  },
+  {
+    "id": "mark-mountain-snow",
+    "label": "mountain-snow",
+    "category": "nature",
+    "tags": [
+      "marks",
+      "nature"
+    ],
+    "svg": "mountain-snow.svg"
+  },
+  {
+    "id": "mark-shell",
+    "label": "shell",
+    "category": "nature",
+    "tags": [
+      "marks",
+      "nature"
+    ],
+    "svg": "shell.svg"
+  },
+  {
+    "id": "mark-eclipse",
+    "label": "eclipse",
+    "category": "nature",
+    "tags": [
+      "marks",
+      "nature"
+    ],
+    "svg": "eclipse.svg"
+  },
+  {
+    "id": "mark-sun-moon",
+    "label": "sun-moon",
+    "category": "nature",
+    "tags": [
+      "marks",
+      "nature"
+    ],
+    "svg": "sun-moon.svg"
+  },
+  {
+    "id": "mark-orbit",
+    "label": "orbit",
+    "category": "nature",
+    "tags": [
+      "marks",
+      "nature"
+    ],
+    "svg": "orbit.svg"
+  },
+  {
+    "id": "mark-cat",
+    "label": "cat",
+    "category": "animals",
+    "tags": [
+      "marks",
+      "animals"
+    ],
+    "svg": "cat.svg"
+  },
+  {
+    "id": "mark-dog",
+    "label": "dog",
+    "category": "animals",
+    "tags": [
+      "marks",
+      "animals"
+    ],
+    "svg": "dog.svg"
+  },
+  {
+    "id": "mark-bird",
+    "label": "bird",
+    "category": "animals",
+    "tags": [
+      "marks",
+      "animals"
+    ],
+    "svg": "bird.svg"
+  },
+  {
+    "id": "mark-fish",
+    "label": "fish",
+    "category": "animals",
+    "tags": [
+      "marks",
+      "animals"
+    ],
+    "svg": "fish.svg"
+  },
+  {
+    "id": "mark-rabbit",
+    "label": "rabbit",
+    "category": "animals",
+    "tags": [
+      "marks",
+      "animals"
+    ],
+    "svg": "rabbit.svg"
+  },
+  {
+    "id": "mark-squirrel",
+    "label": "squirrel",
+    "category": "animals",
+    "tags": [
+      "marks",
+      "animals"
+    ],
+    "svg": "squirrel.svg"
+  },
+  {
+    "id": "mark-turtle",
+    "label": "turtle",
+    "category": "animals",
+    "tags": [
+      "marks",
+      "animals"
+    ],
+    "svg": "turtle.svg"
+  },
+  {
+    "id": "mark-snail",
+    "label": "snail",
+    "category": "animals",
+    "tags": [
+      "marks",
+      "animals"
+    ],
+    "svg": "snail.svg"
+  },
+  {
+    "id": "mark-bug",
+    "label": "bug",
+    "category": "animals",
+    "tags": [
+      "marks",
+      "animals"
+    ],
+    "svg": "bug.svg"
+  },
+  {
+    "id": "mark-worm",
+    "label": "worm",
+    "category": "animals",
+    "tags": [
+      "marks",
+      "animals"
+    ],
+    "svg": "worm.svg"
+  },
+  {
+    "id": "mark-fish-symbol",
+    "label": "fish-symbol",
+    "category": "animals",
+    "tags": [
+      "marks",
+      "animals"
+    ],
+    "svg": "fish-symbol.svg"
+  },
+  {
+    "id": "mark-paw-print",
+    "label": "paw-print",
+    "category": "animals",
+    "tags": [
+      "marks",
+      "animals"
+    ],
+    "svg": "paw-print.svg"
+  },
+  {
+    "id": "mark-birdhouse",
+    "label": "birdhouse",
+    "category": "animals",
+    "tags": [
+      "marks",
+      "animals"
+    ],
+    "svg": "birdhouse.svg"
+  },
+  {
+    "id": "mark-rat",
+    "label": "rat",
+    "category": "animals",
+    "tags": [
+      "marks",
+      "animals"
+    ],
+    "svg": "rat.svg"
+  },
+  {
+    "id": "mark-panda",
+    "label": "panda",
+    "category": "animals",
+    "tags": [
+      "marks",
+      "animals"
+    ],
+    "svg": "panda.svg"
+  },
+  {
+    "id": "mark-apple",
+    "label": "apple",
+    "category": "food",
+    "tags": [
+      "marks",
+      "food"
+    ],
+    "svg": "apple.svg"
+  },
+  {
+    "id": "mark-cherry",
+    "label": "cherry",
+    "category": "food",
+    "tags": [
+      "marks",
+      "food"
+    ],
+    "svg": "cherry.svg"
+  },
+  {
+    "id": "mark-banana",
+    "label": "banana",
+    "category": "food",
+    "tags": [
+      "marks",
+      "food"
+    ],
+    "svg": "banana.svg"
+  },
+  {
+    "id": "mark-citrus",
+    "label": "citrus",
+    "category": "food",
+    "tags": [
+      "marks",
+      "food"
+    ],
+    "svg": "citrus.svg"
+  },
+  {
+    "id": "mark-grape",
+    "label": "grape",
+    "category": "food",
+    "tags": [
+      "marks",
+      "food"
+    ],
+    "svg": "grape.svg"
+  },
+  {
+    "id": "mark-carrot",
+    "label": "carrot",
+    "category": "food",
+    "tags": [
+      "marks",
+      "food"
+    ],
+    "svg": "carrot.svg"
+  },
+  {
+    "id": "mark-egg",
+    "label": "egg",
+    "category": "food",
+    "tags": [
+      "marks",
+      "food"
+    ],
+    "svg": "egg.svg"
+  },
+  {
+    "id": "mark-egg-fried",
+    "label": "egg-fried",
+    "category": "food",
+    "tags": [
+      "marks",
+      "food"
+    ],
+    "svg": "egg-fried.svg"
+  },
+  {
+    "id": "mark-bean",
+    "label": "bean",
+    "category": "food",
+    "tags": [
+      "marks",
+      "food"
+    ],
+    "svg": "bean.svg"
+  },
+  {
+    "id": "mark-nut",
+    "label": "nut",
+    "category": "food",
+    "tags": [
+      "marks",
+      "food"
+    ],
+    "svg": "nut.svg"
+  },
+  {
+    "id": "mark-cookie",
+    "label": "cookie",
+    "category": "food",
+    "tags": [
+      "marks",
+      "food"
+    ],
+    "svg": "cookie.svg"
+  },
+  {
+    "id": "mark-candy",
+    "label": "candy",
+    "category": "food",
+    "tags": [
+      "marks",
+      "food"
+    ],
+    "svg": "candy.svg"
+  },
+  {
+    "id": "mark-candy-cane",
+    "label": "candy-cane",
+    "category": "food",
+    "tags": [
+      "marks",
+      "food"
+    ],
+    "svg": "candy-cane.svg"
+  },
+  {
+    "id": "mark-lollipop",
+    "label": "lollipop",
+    "category": "food",
+    "tags": [
+      "marks",
+      "food"
+    ],
+    "svg": "lollipop.svg"
+  },
+  {
+    "id": "mark-ice-cream-cone",
+    "label": "ice-cream-cone",
+    "category": "food",
+    "tags": [
+      "marks",
+      "food"
+    ],
+    "svg": "ice-cream-cone.svg"
+  },
+  {
+    "id": "mark-cake",
+    "label": "cake",
+    "category": "food",
+    "tags": [
+      "marks",
+      "food"
+    ],
+    "svg": "cake.svg"
+  },
+  {
+    "id": "mark-pizza",
+    "label": "pizza",
+    "category": "food",
+    "tags": [
+      "marks",
+      "food"
+    ],
+    "svg": "pizza.svg"
+  },
+  {
+    "id": "mark-sandwich",
+    "label": "sandwich",
+    "category": "food",
+    "tags": [
+      "marks",
+      "food"
+    ],
+    "svg": "sandwich.svg"
+  },
+  {
+    "id": "mark-hamburger",
+    "label": "hamburger",
+    "category": "food",
+    "tags": [
+      "marks",
+      "food"
+    ],
+    "svg": "hamburger.svg"
+  },
+  {
+    "id": "mark-croissant",
+    "label": "croissant",
+    "category": "food",
+    "tags": [
+      "marks",
+      "food"
+    ],
+    "svg": "croissant.svg"
+  },
+  {
+    "id": "mark-popcorn",
+    "label": "popcorn",
+    "category": "food",
+    "tags": [
+      "marks",
+      "food"
+    ],
+    "svg": "popcorn.svg"
+  },
+  {
+    "id": "mark-coffee",
+    "label": "coffee",
+    "category": "food",
+    "tags": [
+      "marks",
+      "food"
+    ],
+    "svg": "coffee.svg"
+  },
+  {
+    "id": "mark-cup-soda",
+    "label": "cup-soda",
+    "category": "food",
+    "tags": [
+      "marks",
+      "food"
+    ],
+    "svg": "cup-soda.svg"
+  },
+  {
+    "id": "mark-milk",
+    "label": "milk",
+    "category": "food",
+    "tags": [
+      "marks",
+      "food"
+    ],
+    "svg": "milk.svg"
+  },
+  {
+    "id": "mark-beer",
+    "label": "beer",
+    "category": "food",
+    "tags": [
+      "marks",
+      "food"
+    ],
+    "svg": "beer.svg"
+  },
+  {
+    "id": "mark-wine",
+    "label": "wine",
+    "category": "food",
+    "tags": [
+      "marks",
+      "food"
+    ],
+    "svg": "wine.svg"
+  },
+  {
+    "id": "mark-utensils",
+    "label": "utensils",
+    "category": "food",
+    "tags": [
+      "marks",
+      "food"
+    ],
+    "svg": "utensils.svg"
+  },
+  {
+    "id": "mark-soup",
+    "label": "soup",
+    "category": "food",
+    "tags": [
+      "marks",
+      "food"
+    ],
+    "svg": "soup.svg"
+  },
+  {
+    "id": "mark-drumstick",
+    "label": "drumstick",
+    "category": "food",
+    "tags": [
+      "marks",
+      "food"
+    ],
+    "svg": "drumstick.svg"
+  },
+  {
+    "id": "mark-beef",
+    "label": "beef",
+    "category": "food",
+    "tags": [
+      "marks",
+      "food"
+    ],
+    "svg": "beef.svg"
+  },
+  {
+    "id": "mark-audio-lines",
+    "label": "audio-lines",
+    "category": "music-games",
+    "tags": [
+      "marks",
+      "music-games"
+    ],
+    "svg": "audio-lines.svg"
+  },
+  {
+    "id": "mark-audio-waveform",
+    "label": "audio-waveform",
+    "category": "music-games",
+    "tags": [
+      "marks",
+      "music-games"
+    ],
+    "svg": "audio-waveform.svg"
+  },
+  {
+    "id": "mark-headphones",
+    "label": "headphones",
+    "category": "music-games",
+    "tags": [
+      "marks",
+      "music-games"
+    ],
+    "svg": "headphones.svg"
+  },
+  {
+    "id": "mark-mic",
+    "label": "mic",
+    "category": "music-games",
+    "tags": [
+      "marks",
+      "music-games"
+    ],
+    "svg": "mic.svg"
+  },
+  {
+    "id": "mark-volume-2",
+    "label": "volume-2",
+    "category": "music-games",
+    "tags": [
+      "marks",
+      "music-games"
+    ],
+    "svg": "volume-2.svg"
+  },
+  {
+    "id": "mark-bell",
+    "label": "bell",
+    "category": "music-games",
+    "tags": [
+      "marks",
+      "music-games"
+    ],
+    "svg": "bell.svg"
+  },
+  {
+    "id": "mark-drum",
+    "label": "drum",
+    "category": "music-games",
+    "tags": [
+      "marks",
+      "music-games"
+    ],
+    "svg": "drum.svg"
+  },
+  {
+    "id": "mark-guitar",
+    "label": "guitar",
+    "category": "music-games",
+    "tags": [
+      "marks",
+      "music-games"
+    ],
+    "svg": "guitar.svg"
+  },
+  {
+    "id": "mark-piano",
+    "label": "piano",
+    "category": "music-games",
+    "tags": [
+      "marks",
+      "music-games"
+    ],
+    "svg": "piano.svg"
+  },
+  {
+    "id": "mark-radio",
+    "label": "radio",
+    "category": "music-games",
+    "tags": [
+      "marks",
+      "music-games"
+    ],
+    "svg": "radio.svg"
+  },
+  {
+    "id": "mark-disc",
+    "label": "disc",
+    "category": "music-games",
+    "tags": [
+      "marks",
+      "music-games"
+    ],
+    "svg": "disc.svg"
+  },
+  {
+    "id": "mark-disc-2",
+    "label": "disc-2",
+    "category": "music-games",
+    "tags": [
+      "marks",
+      "music-games"
+    ],
+    "svg": "disc-2.svg"
+  },
+  {
+    "id": "mark-cassette-tape",
+    "label": "cassette-tape",
+    "category": "music-games",
+    "tags": [
+      "marks",
+      "music-games"
+    ],
+    "svg": "cassette-tape.svg"
+  },
+  {
+    "id": "mark-gamepad-2",
+    "label": "gamepad-2",
+    "category": "music-games",
+    "tags": [
+      "marks",
+      "music-games"
+    ],
+    "svg": "gamepad-2.svg"
+  },
+  {
+    "id": "mark-dice-1",
+    "label": "dice-1",
+    "category": "music-games",
+    "tags": [
+      "marks",
+      "music-games"
+    ],
+    "svg": "dice-1.svg"
+  },
+  {
+    "id": "mark-dice-2",
+    "label": "dice-2",
+    "category": "music-games",
+    "tags": [
+      "marks",
+      "music-games"
+    ],
+    "svg": "dice-2.svg"
+  },
+  {
+    "id": "mark-dice-3",
+    "label": "dice-3",
+    "category": "music-games",
+    "tags": [
+      "marks",
+      "music-games"
+    ],
+    "svg": "dice-3.svg"
+  },
+  {
+    "id": "mark-dice-4",
+    "label": "dice-4",
+    "category": "music-games",
+    "tags": [
+      "marks",
+      "music-games"
+    ],
+    "svg": "dice-4.svg"
+  },
+  {
+    "id": "mark-dice-5",
+    "label": "dice-5",
+    "category": "music-games",
+    "tags": [
+      "marks",
+      "music-games"
+    ],
+    "svg": "dice-5.svg"
+  },
+  {
+    "id": "mark-dice-6",
+    "label": "dice-6",
+    "category": "music-games",
+    "tags": [
+      "marks",
+      "music-games"
+    ],
+    "svg": "dice-6.svg"
+  },
+  {
+    "id": "mark-puzzle",
+    "label": "puzzle",
+    "category": "music-games",
+    "tags": [
+      "marks",
+      "music-games"
+    ],
+    "svg": "puzzle.svg"
+  },
+  {
+    "id": "mark-spade",
+    "label": "spade",
+    "category": "music-games",
+    "tags": [
+      "marks",
+      "music-games"
+    ],
+    "svg": "spade.svg"
+  },
+  {
+    "id": "mark-club",
+    "label": "club",
+    "category": "music-games",
+    "tags": [
+      "marks",
+      "music-games"
+    ],
+    "svg": "club.svg"
+  },
+  {
+    "id": "mark-heart",
+    "label": "heart",
+    "category": "music-games",
+    "tags": [
+      "marks",
+      "music-games"
+    ],
+    "svg": "heart.svg"
+  },
+  {
+    "id": "mark-trophy",
+    "label": "trophy",
+    "category": "music-games",
+    "tags": [
+      "marks",
+      "music-games"
+    ],
+    "svg": "trophy.svg"
+  },
+  {
+    "id": "mark-medal",
+    "label": "medal",
+    "category": "music-games",
+    "tags": [
+      "marks",
+      "music-games"
+    ],
+    "svg": "medal.svg"
+  },
+  {
+    "id": "mark-target",
+    "label": "target",
+    "category": "music-games",
+    "tags": [
+      "marks",
+      "music-games"
+    ],
+    "svg": "target.svg"
+  },
+  {
+    "id": "mark-swords",
+    "label": "swords",
+    "category": "music-games",
+    "tags": [
+      "marks",
+      "music-games"
+    ],
+    "svg": "swords.svg"
+  },
+  {
+    "id": "mark-sword",
+    "label": "sword",
+    "category": "music-games",
+    "tags": [
+      "marks",
+      "music-games"
+    ],
+    "svg": "sword.svg"
+  },
+  {
+    "id": "mark-shield",
+    "label": "shield",
+    "category": "music-games",
+    "tags": [
+      "marks",
+      "music-games"
+    ],
+    "svg": "shield.svg"
+  },
+  {
+    "id": "mark-axe",
+    "label": "axe",
+    "category": "music-games",
+    "tags": [
+      "marks",
+      "music-games"
+    ],
+    "svg": "axe.svg"
+  },
+  {
+    "id": "mark-wand-sparkles",
+    "label": "wand-sparkles",
+    "category": "music-games",
+    "tags": [
+      "marks",
+      "music-games"
+    ],
+    "svg": "wand-sparkles.svg"
+  },
+  {
+    "id": "mark-sparkles",
+    "label": "sparkles",
+    "category": "music-games",
+    "tags": [
+      "marks",
+      "music-games"
+    ],
+    "svg": "sparkles.svg"
+  },
+  {
+    "id": "mark-rocket",
+    "label": "rocket",
+    "category": "music-games",
+    "tags": [
+      "marks",
+      "music-games"
+    ],
+    "svg": "rocket.svg"
+  },
+  {
+    "id": "mark-joystick",
+    "label": "joystick",
+    "category": "music-games",
+    "tags": [
+      "marks",
+      "music-games"
+    ],
+    "svg": "joystick.svg"
+  },
+  {
+    "id": "mark-ticket",
+    "label": "ticket",
+    "category": "music-games",
+    "tags": [
+      "marks",
+      "music-games"
+    ],
+    "svg": "ticket.svg"
+  },
+  {
+    "id": "mark-key",
+    "label": "key",
+    "category": "objects",
+    "tags": [
+      "marks",
+      "objects"
+    ],
+    "svg": "key.svg"
+  },
+  {
+    "id": "mark-lock",
+    "label": "lock",
+    "category": "objects",
+    "tags": [
+      "marks",
+      "objects"
+    ],
+    "svg": "lock.svg"
+  },
+  {
+    "id": "mark-lock-open",
+    "label": "lock-open",
+    "category": "objects",
+    "tags": [
+      "marks",
+      "objects"
+    ],
+    "svg": "lock-open.svg"
+  },
+  {
+    "id": "mark-anchor",
+    "label": "anchor",
+    "category": "objects",
+    "tags": [
+      "marks",
+      "objects"
+    ],
+    "svg": "anchor.svg"
+  },
+  {
+    "id": "mark-anvil",
+    "label": "anvil",
+    "category": "objects",
+    "tags": [
+      "marks",
+      "objects"
+    ],
+    "svg": "anvil.svg"
+  },
+  {
+    "id": "mark-hammer",
+    "label": "hammer",
+    "category": "objects",
+    "tags": [
+      "marks",
+      "objects"
+    ],
+    "svg": "hammer.svg"
+  },
+  {
+    "id": "mark-wrench",
+    "label": "wrench",
+    "category": "objects",
+    "tags": [
+      "marks",
+      "objects"
+    ],
+    "svg": "wrench.svg"
+  },
+  {
+    "id": "mark-pickaxe",
+    "label": "pickaxe",
+    "category": "objects",
+    "tags": [
+      "marks",
+      "objects"
+    ],
+    "svg": "pickaxe.svg"
+  },
+  {
+    "id": "mark-shovel",
+    "label": "shovel",
+    "category": "objects",
+    "tags": [
+      "marks",
+      "objects"
+    ],
+    "svg": "shovel.svg"
+  },
+  {
+    "id": "mark-paintbrush",
+    "label": "paintbrush",
+    "category": "objects",
+    "tags": [
+      "marks",
+      "objects"
+    ],
+    "svg": "paintbrush.svg"
+  },
+  {
+    "id": "mark-paint-roller",
+    "label": "paint-roller",
+    "category": "objects",
+    "tags": [
+      "marks",
+      "objects"
+    ],
+    "svg": "paint-roller.svg"
+  },
+  {
+    "id": "mark-scissors",
+    "label": "scissors",
+    "category": "objects",
+    "tags": [
+      "marks",
+      "objects"
+    ],
+    "svg": "scissors.svg"
+  },
+  {
+    "id": "mark-pencil",
+    "label": "pencil",
+    "category": "objects",
+    "tags": [
+      "marks",
+      "objects"
+    ],
+    "svg": "pencil.svg"
+  },
+  {
+    "id": "mark-pen-tool",
+    "label": "pen-tool",
+    "category": "objects",
+    "tags": [
+      "marks",
+      "objects"
+    ],
+    "svg": "pen-tool.svg"
+  },
+  {
+    "id": "mark-ruler",
+    "label": "ruler",
+    "category": "objects",
+    "tags": [
+      "marks",
+      "objects"
+    ],
+    "svg": "ruler.svg"
+  },
+  {
+    "id": "mark-compass",
+    "label": "compass",
+    "category": "objects",
+    "tags": [
+      "marks",
+      "objects"
+    ],
+    "svg": "compass.svg"
+  },
+  {
+    "id": "mark-magnet",
+    "label": "magnet",
+    "category": "objects",
+    "tags": [
+      "marks",
+      "objects"
+    ],
+    "svg": "magnet.svg"
+  },
+  {
+    "id": "mark-lightbulb",
+    "label": "lightbulb",
+    "category": "objects",
+    "tags": [
+      "marks",
+      "objects"
+    ],
+    "svg": "lightbulb.svg"
+  },
+  {
+    "id": "mark-flashlight",
+    "label": "flashlight",
+    "category": "objects",
+    "tags": [
+      "marks",
+      "objects"
+    ],
+    "svg": "flashlight.svg"
+  },
+  {
+    "id": "mark-watch",
+    "label": "watch",
+    "category": "objects",
+    "tags": [
+      "marks",
+      "objects"
+    ],
+    "svg": "watch.svg"
+  },
+  {
+    "id": "mark-alarm-clock",
+    "label": "alarm-clock",
+    "category": "objects",
+    "tags": [
+      "marks",
+      "objects"
+    ],
+    "svg": "alarm-clock.svg"
+  },
+  {
+    "id": "mark-hourglass",
+    "label": "hourglass",
+    "category": "objects",
+    "tags": [
+      "marks",
+      "objects"
+    ],
+    "svg": "hourglass.svg"
+  },
+  {
+    "id": "mark-timer",
+    "label": "timer",
+    "category": "objects",
+    "tags": [
+      "marks",
+      "objects"
+    ],
+    "svg": "timer.svg"
+  },
+  {
+    "id": "mark-battery",
+    "label": "battery",
+    "category": "objects",
+    "tags": [
+      "marks",
+      "objects"
+    ],
+    "svg": "battery.svg"
+  },
+  {
+    "id": "mark-battery-charging",
+    "label": "battery-charging",
+    "category": "objects",
+    "tags": [
+      "marks",
+      "objects"
+    ],
+    "svg": "battery-charging.svg"
+  },
+  {
+    "id": "mark-plug",
+    "label": "plug",
+    "category": "objects",
+    "tags": [
+      "marks",
+      "objects"
+    ],
+    "svg": "plug.svg"
+  },
+  {
+    "id": "mark-cable",
+    "label": "cable",
+    "category": "objects",
+    "tags": [
+      "marks",
+      "objects"
+    ],
+    "svg": "cable.svg"
+  },
+  {
+    "id": "mark-cog",
+    "label": "cog",
+    "category": "objects",
+    "tags": [
+      "marks",
+      "objects"
+    ],
+    "svg": "cog.svg"
+  },
+  {
+    "id": "mark-settings",
+    "label": "settings",
+    "category": "objects",
+    "tags": [
+      "marks",
+      "objects"
+    ],
+    "svg": "settings.svg"
+  },
+  {
+    "id": "mark-glasses",
+    "label": "glasses",
+    "category": "objects",
+    "tags": [
+      "marks",
+      "objects"
+    ],
+    "svg": "glasses.svg"
+  },
+  {
+    "id": "mark-binoculars",
+    "label": "binoculars",
+    "category": "objects",
+    "tags": [
+      "marks",
+      "objects"
+    ],
+    "svg": "binoculars.svg"
+  },
+  {
+    "id": "mark-telescope",
+    "label": "telescope",
+    "category": "objects",
+    "tags": [
+      "marks",
+      "objects"
+    ],
+    "svg": "telescope.svg"
+  },
+  {
+    "id": "mark-microscope",
+    "label": "microscope",
+    "category": "objects",
+    "tags": [
+      "marks",
+      "objects"
+    ],
+    "svg": "microscope.svg"
+  },
+  {
+    "id": "mark-test-tube",
+    "label": "test-tube",
+    "category": "objects",
+    "tags": [
+      "marks",
+      "objects"
+    ],
+    "svg": "test-tube.svg"
+  },
+  {
+    "id": "mark-flask-conical",
+    "label": "flask-conical",
+    "category": "objects",
+    "tags": [
+      "marks",
+      "objects"
+    ],
+    "svg": "flask-conical.svg"
+  },
+  {
+    "id": "mark-atom",
+    "label": "atom",
+    "category": "objects",
+    "tags": [
+      "marks",
+      "objects"
+    ],
+    "svg": "atom.svg"
+  },
+  {
+    "id": "mark-dna",
+    "label": "dna",
+    "category": "objects",
+    "tags": [
+      "marks",
+      "objects"
+    ],
+    "svg": "dna.svg"
+  },
+  {
+    "id": "mark-eye",
+    "label": "eye",
+    "category": "objects",
+    "tags": [
+      "marks",
+      "objects"
+    ],
+    "svg": "eye.svg"
+  },
+  {
+    "id": "mark-ear",
+    "label": "ear",
+    "category": "objects",
+    "tags": [
+      "marks",
+      "objects"
+    ],
+    "svg": "ear.svg"
+  },
+  {
+    "id": "mark-hand",
+    "label": "hand",
+    "category": "objects",
+    "tags": [
+      "marks",
+      "objects"
+    ],
+    "svg": "hand.svg"
+  },
+  {
+    "id": "mark-bone",
+    "label": "bone",
+    "category": "objects",
+    "tags": [
+      "marks",
+      "objects"
+    ],
+    "svg": "bone.svg"
+  },
+  {
+    "id": "mark-feather",
+    "label": "feather",
+    "category": "objects",
+    "tags": [
+      "marks",
+      "objects"
+    ],
+    "svg": "feather.svg"
+  },
+  {
+    "id": "mark-car",
+    "label": "car",
+    "category": "travel",
+    "tags": [
+      "marks",
+      "travel"
+    ],
+    "svg": "car.svg"
+  },
+  {
+    "id": "mark-bike",
+    "label": "bike",
+    "category": "travel",
+    "tags": [
+      "marks",
+      "travel"
+    ],
+    "svg": "bike.svg"
+  },
+  {
+    "id": "mark-bus",
+    "label": "bus",
+    "category": "travel",
+    "tags": [
+      "marks",
+      "travel"
+    ],
+    "svg": "bus.svg"
+  },
+  {
+    "id": "mark-truck",
+    "label": "truck",
+    "category": "travel",
+    "tags": [
+      "marks",
+      "travel"
+    ],
+    "svg": "truck.svg"
+  },
+  {
+    "id": "mark-train-front",
+    "label": "train-front",
+    "category": "travel",
+    "tags": [
+      "marks",
+      "travel"
+    ],
+    "svg": "train-front.svg"
+  },
+  {
+    "id": "mark-tram-front",
+    "label": "tram-front",
+    "category": "travel",
+    "tags": [
+      "marks",
+      "travel"
+    ],
+    "svg": "tram-front.svg"
+  },
+  {
+    "id": "mark-plane",
+    "label": "plane",
+    "category": "travel",
+    "tags": [
+      "marks",
+      "travel"
+    ],
+    "svg": "plane.svg"
+  },
+  {
+    "id": "mark-sailboat",
+    "label": "sailboat",
+    "category": "travel",
+    "tags": [
+      "marks",
+      "travel"
+    ],
+    "svg": "sailboat.svg"
+  },
+  {
+    "id": "mark-ship",
+    "label": "ship",
+    "category": "travel",
+    "tags": [
+      "marks",
+      "travel"
+    ],
+    "svg": "ship.svg"
+  },
+  {
+    "id": "mark-train-track",
+    "label": "train-track",
+    "category": "travel",
+    "tags": [
+      "marks",
+      "travel"
+    ],
+    "svg": "train-track.svg"
+  },
+  {
+    "id": "mark-map-pin",
+    "label": "map-pin",
+    "category": "travel",
+    "tags": [
+      "marks",
+      "travel"
+    ],
+    "svg": "map-pin.svg"
+  },
+  {
+    "id": "mark-tent",
+    "label": "tent",
+    "category": "travel",
+    "tags": [
+      "marks",
+      "travel"
+    ],
+    "svg": "tent.svg"
+  },
+  {
+    "id": "mark-backpack",
+    "label": "backpack",
+    "category": "travel",
+    "tags": [
+      "marks",
+      "travel"
+    ],
+    "svg": "backpack.svg"
+  },
+  {
+    "id": "mark-luggage",
+    "label": "luggage",
+    "category": "travel",
+    "tags": [
+      "marks",
+      "travel"
+    ],
+    "svg": "luggage.svg"
+  },
+  {
+    "id": "mark-signpost",
+    "label": "signpost",
+    "category": "travel",
+    "tags": [
+      "marks",
+      "travel"
+    ],
+    "svg": "signpost.svg"
+  },
+  {
+    "id": "mark-traffic-cone",
+    "label": "traffic-cone",
+    "category": "travel",
+    "tags": [
+      "marks",
+      "travel"
+    ],
+    "svg": "traffic-cone.svg"
+  },
+  {
+    "id": "mark-ferris-wheel",
+    "label": "ferris-wheel",
+    "category": "travel",
+    "tags": [
+      "marks",
+      "travel"
+    ],
+    "svg": "ferris-wheel.svg"
+  },
+  {
+    "id": "mark-roller-coaster",
+    "label": "roller-coaster",
+    "category": "travel",
+    "tags": [
+      "marks",
+      "travel"
+    ],
+    "svg": "roller-coaster.svg"
+  },
+  {
+    "id": "mark-cable-car",
+    "label": "cable-car",
+    "category": "travel",
+    "tags": [
+      "marks",
+      "travel"
+    ],
+    "svg": "cable-car.svg"
+  },
+  {
+    "id": "mark-forklift",
+    "label": "forklift",
+    "category": "travel",
+    "tags": [
+      "marks",
+      "travel"
+    ],
+    "svg": "forklift.svg"
+  },
+  {
+    "id": "mark-house",
+    "label": "house",
+    "category": "everyday",
+    "tags": [
+      "marks",
+      "everyday"
+    ],
+    "svg": "house.svg"
+  },
+  {
+    "id": "mark-castle",
+    "label": "castle",
+    "category": "everyday",
+    "tags": [
+      "marks",
+      "everyday"
+    ],
+    "svg": "castle.svg"
+  },
+  {
+    "id": "mark-school",
+    "label": "school",
+    "category": "everyday",
+    "tags": [
+      "marks",
+      "everyday"
+    ],
+    "svg": "school.svg"
+  },
+  {
+    "id": "mark-store",
+    "label": "store",
+    "category": "everyday",
+    "tags": [
+      "marks",
+      "everyday"
+    ],
+    "svg": "store.svg"
+  },
+  {
+    "id": "mark-factory",
+    "label": "factory",
+    "category": "everyday",
+    "tags": [
+      "marks",
+      "everyday"
+    ],
+    "svg": "factory.svg"
+  },
+  {
+    "id": "mark-building",
+    "label": "building",
+    "category": "everyday",
+    "tags": [
+      "marks",
+      "everyday"
+    ],
+    "svg": "building.svg"
+  },
+  {
+    "id": "mark-university",
+    "label": "university",
+    "category": "everyday",
+    "tags": [
+      "marks",
+      "everyday"
+    ],
+    "svg": "university.svg"
+  },
+  {
+    "id": "mark-lamp-desk",
+    "label": "lamp-desk",
+    "category": "everyday",
+    "tags": [
+      "marks",
+      "everyday"
+    ],
+    "svg": "lamp-desk.svg"
+  },
+  {
+    "id": "mark-armchair",
+    "label": "armchair",
+    "category": "everyday",
+    "tags": [
+      "marks",
+      "everyday"
+    ],
+    "svg": "armchair.svg"
+  },
+  {
+    "id": "mark-bed",
+    "label": "bed",
+    "category": "everyday",
+    "tags": [
+      "marks",
+      "everyday"
+    ],
+    "svg": "bed.svg"
+  },
+  {
+    "id": "mark-bath",
+    "label": "bath",
+    "category": "everyday",
+    "tags": [
+      "marks",
+      "everyday"
+    ],
+    "svg": "bath.svg"
+  },
+  {
+    "id": "mark-shower-head",
+    "label": "shower-head",
+    "category": "everyday",
+    "tags": [
+      "marks",
+      "everyday"
+    ],
+    "svg": "shower-head.svg"
+  },
+  {
+    "id": "mark-sofa",
+    "label": "sofa",
+    "category": "everyday",
+    "tags": [
+      "marks",
+      "everyday"
+    ],
+    "svg": "sofa.svg"
+  },
+  {
+    "id": "mark-door-open",
+    "label": "door-open",
+    "category": "everyday",
+    "tags": [
+      "marks",
+      "everyday"
+    ],
+    "svg": "door-open.svg"
+  },
+  {
+    "id": "mark-bell-ring",
+    "label": "bell-ring",
+    "category": "everyday",
+    "tags": [
+      "marks",
+      "everyday"
+    ],
+    "svg": "bell-ring.svg"
+  },
+  {
+    "id": "mark-book",
+    "label": "book",
+    "category": "everyday",
+    "tags": [
+      "marks",
+      "everyday"
+    ],
+    "svg": "book.svg"
+  },
+  {
+    "id": "mark-book-open",
+    "label": "book-open",
+    "category": "everyday",
+    "tags": [
+      "marks",
+      "everyday"
+    ],
+    "svg": "book-open.svg"
+  },
+  {
+    "id": "mark-bookmark",
+    "label": "bookmark",
+    "category": "everyday",
+    "tags": [
+      "marks",
+      "everyday"
+    ],
+    "svg": "bookmark.svg"
+  },
+  {
+    "id": "mark-notebook",
+    "label": "notebook",
+    "category": "everyday",
+    "tags": [
+      "marks",
+      "everyday"
+    ],
+    "svg": "notebook.svg"
+  },
+  {
+    "id": "mark-graduation-cap",
+    "label": "graduation-cap",
+    "category": "everyday",
+    "tags": [
+      "marks",
+      "everyday"
+    ],
+    "svg": "graduation-cap.svg"
+  },
+  {
+    "id": "mark-briefcase",
+    "label": "briefcase",
+    "category": "everyday",
+    "tags": [
+      "marks",
+      "everyday"
+    ],
+    "svg": "briefcase.svg"
+  },
+  {
+    "id": "mark-shopping-bag",
+    "label": "shopping-bag",
+    "category": "everyday",
+    "tags": [
+      "marks",
+      "everyday"
+    ],
+    "svg": "shopping-bag.svg"
+  },
+  {
+    "id": "mark-shopping-cart",
+    "label": "shopping-cart",
+    "category": "everyday",
+    "tags": [
+      "marks",
+      "everyday"
+    ],
+    "svg": "shopping-cart.svg"
+  },
+  {
+    "id": "mark-gift",
+    "label": "gift",
+    "category": "everyday",
+    "tags": [
+      "marks",
+      "everyday"
+    ],
+    "svg": "gift.svg"
+  },
+  {
+    "id": "mark-package",
+    "label": "package",
+    "category": "everyday",
+    "tags": [
+      "marks",
+      "everyday"
+    ],
+    "svg": "package.svg"
+  },
+  {
+    "id": "mark-box",
+    "label": "box",
+    "category": "everyday",
+    "tags": [
+      "marks",
+      "everyday"
+    ],
+    "svg": "box.svg"
+  },
+  {
+    "id": "mark-boxes",
+    "label": "boxes",
+    "category": "everyday",
+    "tags": [
+      "marks",
+      "everyday"
+    ],
+    "svg": "boxes.svg"
+  },
+  {
+    "id": "mark-mail",
+    "label": "mail",
+    "category": "everyday",
+    "tags": [
+      "marks",
+      "everyday"
+    ],
+    "svg": "mail.svg"
+  },
+  {
+    "id": "mark-send",
+    "label": "send",
+    "category": "everyday",
+    "tags": [
+      "marks",
+      "everyday"
+    ],
+    "svg": "send.svg"
+  },
+  {
+    "id": "mark-inbox",
+    "label": "inbox",
+    "category": "everyday",
+    "tags": [
+      "marks",
+      "everyday"
+    ],
+    "svg": "inbox.svg"
+  },
+  {
+    "id": "mark-paperclip",
+    "label": "paperclip",
+    "category": "everyday",
+    "tags": [
+      "marks",
+      "everyday"
+    ],
+    "svg": "paperclip.svg"
+  },
+  {
+    "id": "mark-pin",
+    "label": "pin",
+    "category": "everyday",
+    "tags": [
+      "marks",
+      "everyday"
+    ],
+    "svg": "pin.svg"
+  },
+  {
+    "id": "mark-tag",
+    "label": "tag",
+    "category": "everyday",
+    "tags": [
+      "marks",
+      "everyday"
+    ],
+    "svg": "tag.svg"
+  },
+  {
+    "id": "mark-tags",
+    "label": "tags",
+    "category": "everyday",
+    "tags": [
+      "marks",
+      "everyday"
+    ],
+    "svg": "tags.svg"
+  },
+  {
+    "id": "mark-crown",
+    "label": "crown",
+    "category": "everyday",
+    "tags": [
+      "marks",
+      "everyday"
+    ],
+    "svg": "crown.svg"
+  },
+  {
+    "id": "mark-gem",
+    "label": "gem",
+    "category": "everyday",
+    "tags": [
+      "marks",
+      "everyday"
+    ],
+    "svg": "gem.svg"
+  },
+  {
+    "id": "mark-donut",
+    "label": "donut",
+    "category": "everyday",
+    "tags": [
+      "marks",
+      "everyday"
+    ],
+    "svg": "donut.svg"
+  },
+  {
+    "id": "mark-camera",
+    "label": "camera",
+    "category": "everyday",
+    "tags": [
+      "marks",
+      "everyday"
+    ],
+    "svg": "camera.svg"
+  },
+  {
+    "id": "mark-image",
+    "label": "image",
+    "category": "everyday",
+    "tags": [
+      "marks",
+      "everyday"
+    ],
+    "svg": "image.svg"
+  },
+  {
+    "id": "mark-film",
+    "label": "film",
+    "category": "everyday",
+    "tags": [
+      "marks",
+      "everyday"
+    ],
+    "svg": "film.svg"
+  },
+  {
+    "id": "mark-video",
+    "label": "video",
+    "category": "everyday",
+    "tags": [
+      "marks",
+      "everyday"
+    ],
+    "svg": "video.svg"
+  },
+  {
+    "id": "mark-clapperboard",
+    "label": "clapperboard",
+    "category": "everyday",
+    "tags": [
+      "marks",
+      "everyday"
+    ],
+    "svg": "clapperboard.svg"
+  },
+  {
+    "id": "mark-monitor",
+    "label": "monitor",
+    "category": "everyday",
+    "tags": [
+      "marks",
+      "everyday"
+    ],
+    "svg": "monitor.svg"
+  },
+  {
+    "id": "mark-smartphone",
+    "label": "smartphone",
+    "category": "everyday",
+    "tags": [
+      "marks",
+      "everyday"
+    ],
+    "svg": "smartphone.svg"
+  },
+  {
+    "id": "mark-tablet",
+    "label": "tablet",
+    "category": "everyday",
+    "tags": [
+      "marks",
+      "everyday"
+    ],
+    "svg": "tablet.svg"
+  },
+  {
+    "id": "mark-laptop",
+    "label": "laptop",
+    "category": "everyday",
+    "tags": [
+      "marks",
+      "everyday"
+    ],
+    "svg": "laptop.svg"
+  },
+  {
+    "id": "mark-printer",
+    "label": "printer",
+    "category": "everyday",
+    "tags": [
+      "marks",
+      "everyday"
+    ],
+    "svg": "printer.svg"
+  },
+  {
+    "id": "mark-keyboard",
+    "label": "keyboard",
+    "category": "everyday",
+    "tags": [
+      "marks",
+      "everyday"
+    ],
+    "svg": "keyboard.svg"
+  },
+  {
+    "id": "mark-mouse",
+    "label": "mouse",
+    "category": "everyday",
+    "tags": [
+      "marks",
+      "everyday"
+    ],
+    "svg": "mouse.svg"
+  },
+  {
+    "id": "mark-satellite",
+    "label": "satellite",
+    "category": "everyday",
+    "tags": [
+      "marks",
+      "everyday"
+    ],
+    "svg": "satellite.svg"
+  },
+  {
+    "id": "mark-wifi",
+    "label": "wifi",
+    "category": "everyday",
+    "tags": [
+      "marks",
+      "everyday"
+    ],
+    "svg": "wifi.svg"
+  },
+  {
+    "id": "mark-bluetooth",
+    "label": "bluetooth",
+    "category": "everyday",
+    "tags": [
+      "marks",
+      "everyday"
+    ],
+    "svg": "bluetooth.svg"
+  },
+  {
+    "id": "mark-qr-code",
+    "label": "qr-code",
+    "category": "everyday",
+    "tags": [
+      "marks",
+      "everyday"
+    ],
+    "svg": "qr-code.svg"
+  },
+  {
+    "id": "mark-scan",
+    "label": "scan",
+    "category": "everyday",
+    "tags": [
+      "marks",
+      "everyday"
+    ],
+    "svg": "scan.svg"
+  },
+  {
+    "id": "mark-barcode",
+    "label": "barcode",
+    "category": "everyday",
+    "tags": [
+      "marks",
+      "everyday"
+    ],
+    "svg": "barcode.svg"
+  },
+  {
+    "id": "mark-cctv",
+    "label": "cctv",
+    "category": "everyday",
+    "tags": [
+      "marks",
+      "everyday"
+    ],
+    "svg": "cctv.svg"
+  },
+  {
+    "id": "mark-vault",
+    "label": "vault",
+    "category": "everyday",
+    "tags": [
+      "marks",
+      "everyday"
+    ],
+    "svg": "vault.svg"
+  },
+  {
+    "id": "mark-fan",
+    "label": "fan",
+    "category": "everyday",
+    "tags": [
+      "marks",
+      "everyday"
+    ],
+    "svg": "fan.svg"
+  },
+  {
+    "id": "mark-washing-machine",
+    "label": "washing-machine",
+    "category": "everyday",
+    "tags": [
+      "marks",
+      "everyday"
+    ],
+    "svg": "washing-machine.svg"
+  },
+  {
+    "id": "mark-refrigerator",
+    "label": "refrigerator",
+    "category": "everyday",
+    "tags": [
+      "marks",
+      "everyday"
+    ],
+    "svg": "refrigerator.svg"
+  },
+  {
+    "id": "mark-arrow-up",
+    "label": "arrow-up",
+    "category": "arrows",
+    "tags": [
+      "marks",
+      "arrows"
+    ],
+    "svg": "arrow-up.svg"
+  },
+  {
+    "id": "mark-arrow-down",
+    "label": "arrow-down",
+    "category": "arrows",
+    "tags": [
+      "marks",
+      "arrows"
+    ],
+    "svg": "arrow-down.svg"
+  },
+  {
+    "id": "mark-arrow-left",
+    "label": "arrow-left",
+    "category": "arrows",
+    "tags": [
+      "marks",
+      "arrows"
+    ],
+    "svg": "arrow-left.svg"
+  },
+  {
+    "id": "mark-arrow-right",
+    "label": "arrow-right",
+    "category": "arrows",
+    "tags": [
+      "marks",
+      "arrows"
+    ],
+    "svg": "arrow-right.svg"
+  },
+  {
+    "id": "mark-arrow-up-left",
+    "label": "arrow-up-left",
+    "category": "arrows",
+    "tags": [
+      "marks",
+      "arrows"
+    ],
+    "svg": "arrow-up-left.svg"
+  },
+  {
+    "id": "mark-arrow-up-right",
+    "label": "arrow-up-right",
+    "category": "arrows",
+    "tags": [
+      "marks",
+      "arrows"
+    ],
+    "svg": "arrow-up-right.svg"
+  },
+  {
+    "id": "mark-arrow-down-left",
+    "label": "arrow-down-left",
+    "category": "arrows",
+    "tags": [
+      "marks",
+      "arrows"
+    ],
+    "svg": "arrow-down-left.svg"
+  },
+  {
+    "id": "mark-arrow-down-right",
+    "label": "arrow-down-right",
+    "category": "arrows",
+    "tags": [
+      "marks",
+      "arrows"
+    ],
+    "svg": "arrow-down-right.svg"
+  },
+  {
+    "id": "mark-move",
+    "label": "move",
+    "category": "arrows",
+    "tags": [
+      "marks",
+      "arrows"
+    ],
+    "svg": "move.svg"
+  },
+  {
+    "id": "mark-move-horizontal",
+    "label": "move-horizontal",
+    "category": "arrows",
+    "tags": [
+      "marks",
+      "arrows"
+    ],
+    "svg": "move-horizontal.svg"
+  },
+  {
+    "id": "mark-move-vertical",
+    "label": "move-vertical",
+    "category": "arrows",
+    "tags": [
+      "marks",
+      "arrows"
+    ],
+    "svg": "move-vertical.svg"
+  },
+  {
+    "id": "mark-chevron-up",
+    "label": "chevron-up",
+    "category": "arrows",
+    "tags": [
+      "marks",
+      "arrows"
+    ],
+    "svg": "chevron-up.svg"
+  },
+  {
+    "id": "mark-chevron-down",
+    "label": "chevron-down",
+    "category": "arrows",
+    "tags": [
+      "marks",
+      "arrows"
+    ],
+    "svg": "chevron-down.svg"
+  },
+  {
+    "id": "mark-chevron-left",
+    "label": "chevron-left",
+    "category": "arrows",
+    "tags": [
+      "marks",
+      "arrows"
+    ],
+    "svg": "chevron-left.svg"
+  },
+  {
+    "id": "mark-chevron-right",
+    "label": "chevron-right",
+    "category": "arrows",
+    "tags": [
+      "marks",
+      "arrows"
+    ],
+    "svg": "chevron-right.svg"
+  },
+  {
+    "id": "mark-chevrons-up",
+    "label": "chevrons-up",
+    "category": "arrows",
+    "tags": [
+      "marks",
+      "arrows"
+    ],
+    "svg": "chevrons-up.svg"
+  },
+  {
+    "id": "mark-chevrons-down",
+    "label": "chevrons-down",
+    "category": "arrows",
+    "tags": [
+      "marks",
+      "arrows"
+    ],
+    "svg": "chevrons-down.svg"
+  },
+  {
+    "id": "mark-chevrons-left",
+    "label": "chevrons-left",
+    "category": "arrows",
+    "tags": [
+      "marks",
+      "arrows"
+    ],
+    "svg": "chevrons-left.svg"
+  },
+  {
+    "id": "mark-chevrons-right",
+    "label": "chevrons-right",
+    "category": "arrows",
+    "tags": [
+      "marks",
+      "arrows"
+    ],
+    "svg": "chevrons-right.svg"
+  },
+  {
+    "id": "mark-rotate-cw",
+    "label": "rotate-cw",
+    "category": "arrows",
+    "tags": [
+      "marks",
+      "arrows"
+    ],
+    "svg": "rotate-cw.svg"
+  },
+  {
+    "id": "mark-rotate-ccw",
+    "label": "rotate-ccw",
+    "category": "arrows",
+    "tags": [
+      "marks",
+      "arrows"
+    ],
+    "svg": "rotate-ccw.svg"
+  },
+  {
+    "id": "mark-refresh-cw",
+    "label": "refresh-cw",
+    "category": "arrows",
+    "tags": [
+      "marks",
+      "arrows"
+    ],
+    "svg": "refresh-cw.svg"
+  },
+  {
+    "id": "mark-repeat",
+    "label": "repeat",
+    "category": "arrows",
+    "tags": [
+      "marks",
+      "arrows"
+    ],
+    "svg": "repeat.svg"
+  },
+  {
+    "id": "mark-shuffle",
+    "label": "shuffle",
+    "category": "arrows",
+    "tags": [
+      "marks",
+      "arrows"
+    ],
+    "svg": "shuffle.svg"
+  },
+  {
+    "id": "mark-corner-down-right",
+    "label": "corner-down-right",
+    "category": "arrows",
+    "tags": [
+      "marks",
+      "arrows"
+    ],
+    "svg": "corner-down-right.svg"
+  },
+  {
+    "id": "mark-corner-up-left",
+    "label": "corner-up-left",
+    "category": "arrows",
+    "tags": [
+      "marks",
+      "arrows"
+    ],
+    "svg": "corner-up-left.svg"
+  },
+  {
+    "id": "mark-undo-2",
+    "label": "undo-2",
+    "category": "arrows",
+    "tags": [
+      "marks",
+      "arrows"
+    ],
+    "svg": "undo-2.svg"
+  },
+  {
+    "id": "mark-redo-2",
+    "label": "redo-2",
+    "category": "arrows",
+    "tags": [
+      "marks",
+      "arrows"
+    ],
+    "svg": "redo-2.svg"
+  }
+]

@@ -3,3 +3,13 @@ obj/
 /packages/
 riderModule.iml
 /_ReSharper.Caches/
+.godot/
+.idea/
+*.log
+AGENTS.md
+CLAUDE.md
+docs/handoff-status.md
+.local/
+FoolMelodyReplacer/images/generated/
+FoolMelodyReplacer/images/previews/
+FoolMelodyReplacer/images/alphabet-backups/

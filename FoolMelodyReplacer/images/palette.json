@@ -1,0 +1,72 @@
+[
+  {
+    "id": "native-wah",
+    "hex": "#FF5495",
+    "label": "Pink"
+  },
+  {
+    "id": "native-cho",
+    "hex": "#00F0F6",
+    "label": "Cyan"
+  },
+  {
+    "id": "native-ki",
+    "hex": "#FFF700",
+    "label": "Yellow"
+  },
+  {
+    "id": "red",
+    "hex": "#FF4040",
+    "label": "Red"
+  },
+  {
+    "id": "orange",
+    "hex": "#FF9000",
+    "label": "Orange"
+  },
+  {
+    "id": "green",
+    "hex": "#50D050",
+    "label": "Green"
+  },
+  {
+    "id": "blue",
+    "hex": "#5080FF",
+    "label": "Blue"
+  },
+  {
+    "id": "purple",
+    "hex": "#B080FF",
+    "label": "Purple"
+  },
+  {
+    "id": "magenta",
+    "hex": "#FF40D0",
+    "label": "Magenta"
+  },
+  {
+    "id": "white",
+    "hex": "#FFFFFF",
+    "label": "White"
+  },
+  {
+    "id": "light-gray",
+    "hex": "#BFBFBF",
+    "label": "Light gray"
+  },
+  {
+    "id": "gray",
+    "hex": "#808080",
+    "label": "Gray"
+  },
+  {
+    "id": "dark-gray",
+    "hex": "#404040",
+    "label": "Dark gray"
+  },
+  {
+    "id": "black",
+    "hex": "#000000",
+    "label": "Black"
+  }
+]

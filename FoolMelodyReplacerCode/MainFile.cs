@@ -1,4 +1,4 @@
-using System.Reflection;
+using BaseLib.Config;
 using Godot;
 using HarmonyLib;
 using MegaCrit.Sts2.Core.Modding;
@@ -17,13 +17,12 @@ public partial class MainFile : Node
 
     public static void Initialize()
     {
-        var assembly = Assembly.GetExecutingAssembly();
-
-        //If you want to use scripts defined in your mod for Godot scenes, uncomment the following line.
-        //Godot.Bridge.ScriptManagerBridge.LookupScriptsInAssembly(assembly);
-
-        Harmony harmony = new(ModId);
-
-        harmony.PatchAll(assembly);
+        Godot.Bridge.ScriptManagerBridge.LookupScriptsInAssembly(System.Reflection.Assembly.GetExecutingAssembly());
+        Display.MelodyCatalog.Load();
+        var config = new Config.MelodyDisplayConfig();
+        ModConfigRegistry.Register(ModId, config);
+        config.ConfigChanged += (_, _) => Display.DisplayRefresh.Request();
+        config.OnConfigReloaded += Display.DisplayRefresh.Request;
+        Patch.MelodyPatches.Install(new Harmony(ModId));
     }
 }

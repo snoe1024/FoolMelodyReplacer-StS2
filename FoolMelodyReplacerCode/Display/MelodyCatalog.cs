@@ -43,8 +43,8 @@ public static class MelodyCatalog
         Godot.FileAccess.GetFileAsString(Root + name), JsonOptions)
         ?? throw new InvalidDataException("Invalid melody catalog: " + name);
 
-    public static string ImageId(int melody) => Config.MelodyDisplayConfig.ImagesMode
-        && Images.Any(x => x.Id == Config.MelodyDisplayConfig.GetImage(melody))
+    // DisplayMode controls inline text; existing HUD/VFX icons always use the saved image.
+    public static string ImageId(int melody) => Images.Any(x => x.Id == Config.MelodyDisplayConfig.GetImage(melody))
         ? Config.MelodyDisplayConfig.GetImage(melody) : NativeIds[melody];
 
     public static string ColorId(int melody)

@@ -131,7 +131,7 @@ public static class MelodyPatches
         {
             if (heading != null) heading.Visible = false;
             title.Visible = icon.Visible = true;
-            icon.Texture = null;
+            icon.Texture = MelodyCatalog.Texture(melody);
             title.Text = new LocString("static_hover_tips", tag + "_MELODY.title").GetFormattedText();
             if (MelodyCatalog.Name(melody) != MelodyCatalog.NativeName(melody)) title.Text += " (" + MelodyCatalog.NativeName(melody) + ")";
         }

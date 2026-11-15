@@ -26,6 +26,7 @@ public static class MelodyCatalog
 
     public static void Load()
     {
+        MelodyLocalization.Load(Godot.FileAccess.GetFileAsString(Root + "localization-rules.json"));
         Images = Read<MelodyImage[]>("catalog.json");
         Colors = Read<MelodyColor[]>("palette.json");
         foreach (var entry in Read<string[]>("targets.json")) Targets.Add(entry);

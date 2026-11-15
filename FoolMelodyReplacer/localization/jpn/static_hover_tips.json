@@ -1,8 +1,1 @@
-{
-  "WAH_MELODY.title": "{MelodyWaText}の旋律",
-  "WAH_MELODY.description": "このターン、「{MelodyWa}」のカードをプレイすれば発動する。",
-  "CHO_MELODY.title": "{MelodyChoText}の旋律",
-  "CHO_MELODY.description": "このターン、「{MelodyCho}」のカードをプレイすれば発動する。",
-  "KI_MELODY.title": "{MelodyKiText}の旋律",
-  "KI_MELODY.description": "このターン、「{MelodyKi}」のカードをプレイすれば発動する。"
-}
+{}

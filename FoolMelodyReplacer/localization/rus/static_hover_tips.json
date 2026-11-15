@@ -1,8 +1,1 @@
-{
-  "WAH_MELODY.title": "Мелодия {MelodyWaText}",
-  "WAH_MELODY.description": "Срабатывает, если в этом ходу вы разыграли карту «{MelodyWa}».",
-  "CHO_MELODY.title": "Мелодия {MelodyChoText}",
-  "CHO_MELODY.description": "Срабатывает, если в этом ходу вы разыграли карту «{MelodyCho}».",
-  "KI_MELODY.title": "Мелодия {MelodyKiText}",
-  "KI_MELODY.description": "Срабатывает, если в этом ходу вы разыграли карту «{MelodyKi}»."
-}
+{}

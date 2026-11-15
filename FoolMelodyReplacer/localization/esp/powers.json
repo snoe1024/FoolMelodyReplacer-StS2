@@ -1,10 +1,1 @@
-{
-  "KI_VERSE_POWER.description": "La siguiente carta de “{MelodyWa}”, “{MelodyCho}” o “{MelodyKi}” que juegues en este turno se juega una vez más.",
-  "KI_VERSE_POWER.smartDescription": "{Amount:plural:La siguiente carta|Las siguientes [blue]{}[/blue] cartas} “{MelodyWa}”, “{MelodyCho}” o “{MelodyKi}” que juegues en este turno {Amount:plural:se juega|se juegan} una vez más.",
-  "SONG_PATH_POWER.description": "Siempre que obtengas una [gold]Melodía {MelodyCho}[/gold], obtienes [blue]5[/blue] de [gold]bloqueo[/gold].",
-  "SONG_PATH_POWER.smartDescription": "Siempre que obtengas una [gold]Melodía {MelodyCho}[/gold], obtienes [blue]{Amount}[/blue] de [gold]bloqueo[/gold].",
-  "TUNE_POWER.description": "Al final de tu turno, si tienes una [gold]Melodía {MelodyKi}[/gold], la siguiente carta que juegues cuesta 0 de energía.",
-  "TUNE_POWER.smartDescription": "Al final de tu turno, si tienes una [gold]Melodía {MelodyKi}[/gold], {Amount:plural:la siguiente carta|las siguientes [blue]{}[/blue] cartas} que juegues {Amount:plural:cuesta|cuestan} [blue]0[/blue] {energyPrefix:energyIcons(1)}.",
-  "VIOLENT_CHORD_POWER.description": "Siempre que obtienes una [gold]Melodía {MelodyWa}[/gold], infliges [blue]9[/blue] de daño a TODOS los enemigos.",
-  "VIOLENT_CHORD_POWER.smartDescription": "Siempre que obtienes una [gold]Melodía {MelodyWa}[/gold], infliges [blue]{Amount}[/blue] de daño a TODOS los enemigos."
-}
+{}

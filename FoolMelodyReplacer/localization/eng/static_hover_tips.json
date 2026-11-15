@@ -1,8 +1,1 @@
-{
-  "WAH_MELODY.title": "{MelodyWaText} Melody",
-  "WAH_MELODY.description": "Activates if you played a “{MelodyWa}” card this turn.",
-  "CHO_MELODY.title": "{MelodyChoText} Melody",
-  "CHO_MELODY.description": "Activates if you played a “{MelodyCho}” card this turn.",
-  "KI_MELODY.title": "{MelodyKiText} Melody",
-  "KI_MELODY.description": "Activates if you played a “{MelodyKi}” card this turn."
-}
+{}

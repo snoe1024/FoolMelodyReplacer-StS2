@@ -27,13 +27,15 @@ public static class MelodyPatches
             return;
         }
         var format = AccessTools.Method(typeof(LocManager), "LoadLocFormatters", Type.EmptyTypes);
+        var rawText = AccessTools.Method(typeof(LocTable), nameof(LocTable.GetRawText), [typeof(string)]);
         var visuals = AccessTools.Method(symbol, "_Ready");
-        if (format == null || visuals == null || AccessTools.Field(symbol, "symbolType") == null)
+        if (format == null || rawText == null || AccessTools.Field(typeof(LocTable), "_name") == null || visuals == null || AccessTools.Field(symbol, "symbolType") == null)
         {
             Warn("Unsupported melody API; display patches disabled."); return;
         }
         harmony.Patch(format, postfix: new HarmonyMethod(typeof(MelodySource).GetMethod(nameof(MelodySource.Register), Type.EmptyTypes)));
         MelodySource.Register();
+        harmony.Patch(rawText, postfix: new HarmonyMethod(typeof(MelodyLocalization), nameof(MelodyLocalization.RawTextPostfix)));
         harmony.Patch(visuals, postfix: new HarmonyMethod(typeof(MelodyPatches), nameof(SymbolPostfix)));
         Enabled = true;
         Optional(harmony, "MegaCrit.Sts2.Core.Nodes.HoverTips.NHoverTipSet", "Init", nameof(HoverPrefix), nameof(HoverPostfix));

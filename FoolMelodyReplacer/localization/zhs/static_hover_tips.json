@@ -1,8 +1,1 @@
-{
-  "WAH_MELODY.title": "{MelodyWaText} 旋律",
-  "WAH_MELODY.description": "打出“{MelodyWa}”卡牌时，在本回合中激活。",
-  "CHO_MELODY.title": "{MelodyChoText} 旋律",
-  "CHO_MELODY.description": "打出“{MelodyCho}”卡牌时，在本回合中激活。",
-  "KI_MELODY.title": "{MelodyKiText} 旋律",
-  "KI_MELODY.description": "打出“{MelodyKi}”卡牌时，在本回合中激活。"
-}
+{}

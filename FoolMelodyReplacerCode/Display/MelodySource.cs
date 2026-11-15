@@ -39,7 +39,7 @@ public sealed class MelodySource : ISource
             }
             if (selectorInfo.SelectorText == token + "Text")
             {
-                selectorInfo.Result = _richHeadingDepth > 0 ? ImageOrText(i)
+                selectorInfo.Result = _richHeadingDepth > 0 || _cardTitleDepth > 0 ? ImageOrText(i)
                     : Config.MelodyDisplayConfig.DisplayMode == Config.MelodyDisplayMode.Replace ? MelodyCatalog.NativeName(i) : MelodyCatalog.Name(i);
                 return true;
             }

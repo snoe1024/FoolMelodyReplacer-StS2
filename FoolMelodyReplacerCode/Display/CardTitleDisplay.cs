@@ -37,7 +37,7 @@ public static class CardTitleDisplay
             };
             label.AddChild(overlay);
         }
-        var title = MelodySource.FormatCardTitle(new LocString("cards", "FOOLMELODYREPLACER-" + model!.Id.Entry + ".imageTitle"),label.GetThemeColor("font_outline_color"));
+        var title = MelodySource.FormatCardTitle(new LocString("cards", model!.Id.Entry + ".title"),label.GetThemeColor("font_outline_color"));
         if (model.IsUpgraded) title += model.MaxUpgradeLevel > 1 ? "+" + model.CurrentUpgradeLevel : "+";
         overlay.AddThemeFontOverride("normal_font", label.GetThemeFont("font"));
         overlay.AddThemeFontSizeOverride("normal_font_size", label.GetThemeFontSize("font_size"));

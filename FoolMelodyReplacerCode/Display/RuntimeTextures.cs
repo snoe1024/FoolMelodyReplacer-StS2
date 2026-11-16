@@ -1,4 +1,5 @@
 using Godot;
+using HarmonyLib;
 using MegaCrit.Sts2.Core.Assets;
 
 namespace FoolMelodyReplacer.FoolMelodyReplacerCode.Display;
@@ -18,8 +19,35 @@ public static class RuntimeTextures
         public string Signature = "";
     }
     private static readonly Dictionary<(int Melody, MelodyTextureKind Kind, int Style), Slot> Slots = [];
+    private static readonly Dictionary<string, (int Melody, MelodyTextureKind Kind, int Style)> Paths = CreatePaths();
     private static bool _initialized;
     public static int CachedCount => Slots.Count;
+
+    // Runtime images belong to this mod, not to the game's room-scoped cache.
+    // MegaLabelHelper queries that cache while measuring [img] tags. Route those
+    // queries directly so room changes cannot Dispose a live inline/title image.
+    public static void InstallCacheRouting(Harmony harmony)
+    {
+        harmony.Patch(AccessTools.Method(typeof(AssetCache), nameof(AssetCache.GetTexture2D), [typeof(string)]),
+            prefix: new HarmonyMethod(typeof(RuntimeTextures), nameof(CacheTexturePrefix)));
+    }
+
+    private static Dictionary<string, (int, MelodyTextureKind, int)> CreatePaths()
+    {
+        var paths = new Dictionary<string, (int, MelodyTextureKind, int)>(StringComparer.Ordinal);
+        for (var melody = 0; melody < 3; melody++)
+            foreach (var kind in Enum.GetValues<MelodyTextureKind>())
+                for (var style = 0; style < (kind == MelodyTextureKind.Title ? TitleTextures.StyleCount : 1); style++)
+                    paths.Add(VirtualPath(melody, kind, style), (melody, kind, style));
+        return paths;
+    }
+
+    public static bool CacheTexturePrefix(string __0, ref Texture2D __result)
+    {
+        if (!_initialized || !Paths.TryGetValue(__0, out var key)) return true;
+        __result = Ensure(key.Melody, key.Kind, key.Style);
+        return false;
+    }
 
     public static void Initialize()
     {
@@ -74,8 +102,6 @@ public static class RuntimeTextures
             slot.Texture.TakeOverPath(VirtualPath(melody, kind,style));
             slot.Signature = signature;
         }
-        // Also cancels the game's deferred asset disposal after an immediate reload.
-        PreloadManager.Cache.SetAsset(VirtualPath(melody, kind,style), slot.Texture);
         return slot.Texture;
     }
 

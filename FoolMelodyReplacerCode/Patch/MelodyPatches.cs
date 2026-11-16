@@ -38,12 +38,12 @@ public static class MelodyPatches
         harmony.Patch(rawText, postfix: new HarmonyMethod(typeof(MelodyLocalization), nameof(MelodyLocalization.RawTextPostfix)));
         harmony.Patch(visuals, postfix: new HarmonyMethod(typeof(MelodyPatches), nameof(SymbolPostfix)));
         Enabled = true;
+        RuntimeTextures.InstallCacheRouting(harmony);
         Optional(harmony, "MegaCrit.Sts2.Core.Nodes.HoverTips.NHoverTipSet", "Init", nameof(HoverPrefix), nameof(HoverPostfix));
         Optional(harmony, "MegaCrit.Sts2.Core.Nodes.Cards.NCard", "UpdateVisuals", null, nameof(CardPostfix));
         Optional(harmony, "MegaCrit.Sts2.Core.Nodes.Cards.NCard", "set_Model", nameof(CardModelPrefix), null);
         foreach (var tag in new[] { "Wah", "Cho", "Ki" })
             Optional(harmony, "MegaCrit.Sts2.Core.Nodes.Vfx.N" + tag + "Vfx", "_Ready", nameof(VfxPrefix), null);
-        info("Melody display patches installed: SmartFormat source + card title overlay (local display only).");
     }
 
     private static void Optional(Harmony harmony, string type, string method, string? prefix, string? postfix)

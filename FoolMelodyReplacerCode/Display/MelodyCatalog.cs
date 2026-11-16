@@ -54,7 +54,8 @@ public static class MelodyCatalog
         return Colors.Any(x => x.Id == id) ? id : NativeColors[melody];
     }
 
-    public static Color Color(int melody) => Godot.Color.FromHtml(Colors.First(x => x.Id == ColorId(melody)).Hex);
+    public static string ColorHex(int melody) => Colors.First(x => x.Id == ColorId(melody)).Hex;
+    public static Color Color(int melody) => Godot.Color.FromHtml(ColorHex(melody));
     public static string Path(int melody, bool inline) => RuntimeTextures.Path(melody, inline ? MelodyTextureKind.Inline : MelodyTextureKind.Symbol);
 
     public static Texture2D Texture(int melody, bool inline = false)
@@ -73,9 +74,14 @@ public static class MelodyCatalog
         return string.IsNullOrWhiteSpace(value) ? NativeName(melody) : value;
     }
     public static string Escape(string text) => text.Replace("[", "[lb]");
+    public static string RichName(int melody, string? name = null)
+    {
+        var text = Escape(name ?? Name(melody));
+        return Config.MelodyDisplayConfig.ColorText ? "[color=" + ColorHex(melody) + "]" + text + "[/color]" : text;
+    }
     public static string Fragment(int melody, bool rich, string? imagePath = null)
     {
-        var text = rich ? Escape(Name(melody)) : Name(melody);
+        var text = rich ? RichName(melody) : Name(melody);
         if (!rich || !Config.MelodyDisplayConfig.ImagesMode) return text;
         var image = "[img]" + (imagePath ?? Path(melody, true)) + "[/img]";
         return Config.MelodyDisplayConfig.DisplayMode == Config.MelodyDisplayMode.Alongside ? image + text : image;

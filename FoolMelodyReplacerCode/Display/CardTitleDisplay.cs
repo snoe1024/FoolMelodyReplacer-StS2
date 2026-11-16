@@ -20,9 +20,9 @@ public static class CardTitleDisplay
         var label = cardNode.GetNodeOrNull<Label>("%TitleLabel");
         if (label == null) return;
         var overlay = label.GetNodeOrNull<RichTextLabel>("FMRMelodyTitle");
-        var isImageTitle = model != null && Config.MelodyDisplayConfig.ImagesMode &&
+        var isRichTitle = model != null && (Config.MelodyDisplayConfig.ImagesMode || Config.MelodyDisplayConfig.ColorText) &&
             MelodyCatalog.Targets.Contains("cards/" + model.Id.Entry + ".title") && label.Text == model.Title;
-        if (!isImageTitle)
+        if (!isRichTitle)
         {
             Reset(cardNode);
             return;

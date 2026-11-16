@@ -107,7 +107,7 @@ public static class MelodyPatches
         if (title == null || icon == null || description == null) return;
         var tag = MelodyCatalog.Tags[melody];
         var heading = title.GetParent().GetNodeOrNull<RichTextLabel>("FMRMelodyHeading");
-        if (Config.MelodyDisplayConfig.ImagesMode)
+        if (Config.MelodyDisplayConfig.ImagesMode || Config.MelodyDisplayConfig.ColorText)
         {
             if (heading == null)
             {
@@ -118,6 +118,7 @@ public static class MelodyPatches
                     SizeFlagsHorizontal = Control.SizeFlags.ExpandFill, CustomMinimumSize = new Vector2(260, 30)
                 };
                 title.GetParent().AddChild(heading);
+                title.GetParent().MoveChild(heading, title.GetIndex());
             }
             heading.AddThemeFontOverride("normal_font", title.GetThemeFont("font"));
             heading.AddThemeFontSizeOverride("normal_font_size", title.GetThemeFontSize("font_size"));
@@ -125,9 +126,11 @@ public static class MelodyPatches
             heading.TextDirection = title.TextDirection;
             heading.Text = MelodySource.FormatRichHeading(new LocString("static_hover_tips", tag + "_MELODY.title"));
             if (Config.MelodyDisplayConfig.DisplayMode == Config.MelodyDisplayMode.Replace || MelodyCatalog.Name(melody) != MelodyCatalog.NativeName(melody))
-                heading.Text += " (" + MelodyCatalog.Escape(MelodyCatalog.NativeName(melody)) + ")";
+                heading.Text += " (" + MelodyCatalog.RichName(melody, MelodyCatalog.NativeName(melody)) + ")";
             heading.Visible = true;
-            title.Visible = icon.Visible = false;
+            title.Visible = false;
+            icon.Visible = !Config.MelodyDisplayConfig.ImagesMode;
+            if (icon.Visible) icon.Texture = MelodyCatalog.Texture(melody);
         }
         else
         {

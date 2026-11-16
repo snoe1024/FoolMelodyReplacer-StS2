@@ -2,6 +2,7 @@ using System.Collections.Concurrent;
 using System.Security.Cryptography;
 using System.Text;
 using System.Text.Json;
+using System.Text.RegularExpressions;
 
 namespace FoolMelodyReplacer.FoolMelodyReplacerCode.Display;
 
@@ -13,7 +14,21 @@ public static class MelodyLocalization
     public sealed record Manifest(int Schema, Rule[] Entries);
     private static readonly JsonSerializerOptions JsonOptions = new() { PropertyNameCaseInsensitive = true };
     private static Dictionary<string, Dictionary<string, Rule>> _rules = [];
-    private static readonly ConcurrentDictionary<(string Target, string Raw), string> Cache = new();
+    private sealed record CachedText(string Plain, string Colored);
+    private static readonly ConcurrentDictionary<(string Target, string Raw), CachedText> Cache = new();
+    private static readonly Regex GoldText = new(@"\[gold\]([^\[\]]*)\[/gold\]", RegexOptions.Compiled);
+    private static readonly Regex MelodyToken = new(@"(\{Melody(?:Wa|Cho|Ki)(?:Text)?\})", RegexOptions.Compiled);
+
+    // The game's gold custom effect overwrites [color] even when nested inside it.
+    // Known source spans are either outside all tags or inside a simple gold scope.
+    private static string SeparateGold(string text) => GoldText.Replace(text, match =>
+    {
+        var body = match.Groups[1].Value;
+        if (!MelodyToken.IsMatch(body)) return match.Value;
+        return string.Concat(MelodyToken.Split(body).Select(part => part.Length == 0 ? ""
+            : MelodyToken.IsMatch(part) ? part : "[gold]" + part + "[/gold]"));
+    });
+    private static string Select(CachedText text) => Config.MelodyDisplayConfig.ColorText ? text.Colored : text.Plain;
 
     public static void Load(string json)
     {
@@ -28,8 +43,9 @@ public static class MelodyLocalization
     public static string Rewrite(string table, string key, string raw)
     {
         var target = table + "/" + key;
-        if (!_rules.TryGetValue(target, out var candidates) || raw.Contains("{Melody", StringComparison.Ordinal)) return raw;
-        if (Cache.TryGetValue((target, raw), out var cached)) return cached;
+        if (!_rules.TryGetValue(target, out var candidates)) return raw;
+        if (raw.Contains("{Melody", StringComparison.Ordinal)) return Config.MelodyDisplayConfig.ColorText ? SeparateGold(raw) : raw;
+        if (Cache.TryGetValue((target, raw), out var cached)) return Select(cached);
         var hash = Convert.ToHexString(SHA256.HashData(Encoding.UTF8.GetBytes(raw)));
         // Unknown game/translation updates retain the actual text, without guessing name boundaries.
         if (!candidates.TryGetValue(hash, out var rule)) return raw;
@@ -47,8 +63,9 @@ public static class MelodyLocalization
         }
         result.Append(raw, offset, raw.Length - offset);
         var rewritten = result.ToString();
-        Cache.TryAdd((target, raw), rewritten);
-        return rewritten;
+        var prepared = new CachedText(rewritten, SeparateGold(rewritten));
+        Cache.TryAdd((target, raw), prepared);
+        return Select(prepared);
     }
 
     public static void RawTextPostfix(string ____name, string key, ref string __result)

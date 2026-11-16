@@ -12,6 +12,7 @@ public enum MelodyDisplayMode { Original, Alongside, Replace }
 public class MelodyDisplayConfig : SimpleModConfig
 {
     public static MelodyDisplayMode DisplayMode { get; set; } = MelodyDisplayMode.Alongside;
+    public static bool ColorText { get; set; } = false;
     [ConfigIgnore]
     public static bool ImagesMode
     {
@@ -91,6 +92,7 @@ public class MelodyDisplayConfig : SimpleModConfig
             dropdowns.Add(row.SettingControl.GetChildren().OfType<BaseLib.Config.UI.NConfigDropdown>().Single());
             ui.AddChild(row);
         }
+        ui.AddChild(CreateToggleOption(Property(nameof(ColorText))));
         ui.AddChild(new Control { CustomMinimumSize = new Vector2(0, 20), MouseFilter = Control.MouseFilterEnum.Ignore });
         var grid = new MelodyImageGrid();
         grid.Initialize((melody, imageId, sourceSlot) =>

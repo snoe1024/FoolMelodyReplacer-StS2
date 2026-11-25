@@ -39,6 +39,11 @@ public static class MelodyPatches
         harmony.Patch(visuals, postfix: new HarmonyMethod(typeof(MelodyPatches), nameof(SymbolPostfix)));
         Enabled = true;
         RuntimeTextures.InstallCacheRouting(harmony);
+        var epoch = resolveType("MegaCrit.Sts2.Core.Timeline.EpochModel");
+        var timelineName = epoch == null ? null : AccessTools.DeclaredMethod(epoch, "GetColoredCardName");
+        if (timelineName != null)
+            harmony.Patch(timelineName, postfix: new HarmonyMethod(typeof(MelodySource), nameof(MelodySource.TimelineCardNamePostfix)));
+        else Warn("Optional timeline card-name method missing; timeline melody replacement unavailable.");
         Optional(harmony, "MegaCrit.Sts2.Core.Nodes.HoverTips.NHoverTipSet", "Init", nameof(HoverPrefix), nameof(HoverPostfix));
         Optional(harmony, "MegaCrit.Sts2.Core.Nodes.Cards.NCard", "UpdateVisuals", null, nameof(CardPostfix));
         Optional(harmony, "MegaCrit.Sts2.Core.Nodes.Cards.NCard", "set_Model", nameof(CardModelPrefix), null);

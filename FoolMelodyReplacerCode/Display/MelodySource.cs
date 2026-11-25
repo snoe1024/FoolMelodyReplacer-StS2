@@ -2,6 +2,7 @@ using HarmonyLib;
 using MegaCrit.Sts2.Core.Localization;
 using SmartFormat;
 using SmartFormat.Core.Extensions;
+using System.Text.RegularExpressions;
 
 namespace FoolMelodyReplacer.FoolMelodyReplacerCode.Display;
 
@@ -12,6 +13,17 @@ public sealed class MelodySource : ISource
     [ThreadStatic] private static int _cardTitleDepth;
     [ThreadStatic] private static int _richHeadingDepth;
     [ThreadStatic] private static int _titleStyle;
+    private static readonly Regex PlainToken = new(@"\{Melody(Wa|Cho|Ki)Text\}", RegexOptions.Compiled);
+
+    private static string PlainName(int melody) => Config.MelodyDisplayConfig.DisplayMode == Config.MelodyDisplayMode.Replace
+        ? MelodyCatalog.NativeName(melody) : MelodyCatalog.Name(melody);
+
+    // EpochModel embeds raw card titles as formatter arguments; SmartFormat does
+    // not recursively evaluate those argument values. Resolve only our tokens in
+    // one pass, keeping the timeline's rarity tags and escaping literal user text.
+    public static void TimelineCardNamePostfix(ref string __result)
+        => __result = PlainToken.Replace(__result, match => MelodyCatalog.Escape(PlainName(
+            match.Groups[1].Value == "Wa" ? 0 : match.Groups[1].Value == "Cho" ? 1 : 2)));
 
     public static string FormatCardTitle(LocString title,Godot.Color? outlineColor=null)
     {
@@ -40,7 +52,7 @@ public sealed class MelodySource : ISource
             if (selectorInfo.SelectorText == token + "Text")
             {
                 selectorInfo.Result = _richHeadingDepth > 0 || _cardTitleDepth > 0 ? ImageOrText(i)
-                    : Config.MelodyDisplayConfig.DisplayMode == Config.MelodyDisplayMode.Replace ? MelodyCatalog.NativeName(i) : MelodyCatalog.Name(i);
+                    : PlainName(i);
                 return true;
             }
         }

@@ -810,6 +810,276 @@
       "language": "zht",
       "table": "static_hover_tips",
       "sha256": "bfcd4a42d04aa8003840c7dc63ed844a7080f54149a430712ee81417dc8ff24f"
+    },
+    {
+      "version": "0.114.0",
+      "language": "eng",
+      "table": "cards",
+      "sha256": "f228fec63af4bbc01e5ce9d83509e9221f822e95dd47f853283b2992b2c1102a"
+    },
+    {
+      "version": "0.114.0",
+      "language": "eng",
+      "table": "powers",
+      "sha256": "00135974703c2f4f845cfd83ebb7cbe83407840fa2db41ef07f1b6d98eded6ed"
+    },
+    {
+      "version": "0.114.0",
+      "language": "eng",
+      "table": "relics",
+      "sha256": "368a1246faf88ed10db2fb39ea9a15ebb758308fec9c5da2f805186d3b939bf1"
+    },
+    {
+      "version": "0.114.0",
+      "language": "eng",
+      "table": "potions",
+      "sha256": "581bfb251269400bfff6a54f04c2998318ced5865ff7e40d85619ebddea2faa2"
+    },
+    {
+      "version": "0.114.0",
+      "language": "eng",
+      "table": "static_hover_tips",
+      "sha256": "6c069e8a7343e02cc4a1d590286c92bc82a8c9a1b0413e1eac43d464c4df01dd"
+    },
+    {
+      "version": "0.114.0",
+      "language": "jpn",
+      "table": "cards",
+      "sha256": "06af11430471db0a6068faecd41eb6250300fc681ad043c26dc6dc87129b4660"
+    },
+    {
+      "version": "0.114.0",
+      "language": "jpn",
+      "table": "powers",
+      "sha256": "9fa0f4355d62ac0db9f569d0e7e5de70d3add77d1613d5f159fd7a199a194d09"
+    },
+    {
+      "version": "0.114.0",
+      "language": "jpn",
+      "table": "relics",
+      "sha256": "d09d7086aeaa9da4f8c423ee820cd1adcdbc24e23591ba94b85cef754fdf7ab6"
+    },
+    {
+      "version": "0.114.0",
+      "language": "jpn",
+      "table": "potions",
+      "sha256": "1adf4aa034472d3da80a59781019a9adc5172c07e662a4640287d1a61d16f311"
+    },
+    {
+      "version": "0.114.0",
+      "language": "jpn",
+      "table": "static_hover_tips",
+      "sha256": "da6234101fefdce3ba31083c623d00eefe9800a3332abd33c6835aecc0a2ad39"
+    },
+    {
+      "version": "0.114.0",
+      "language": "deu",
+      "table": "cards",
+      "sha256": "21882ef98bbe1288a199d894cc9786e055f0db950d5b7ae324ab95111294f6e2"
+    },
+    {
+      "version": "0.114.0",
+      "language": "deu",
+      "table": "powers",
+      "sha256": "353edc336361a09c862f8462fa709ffced484874b1f276f517e69fa6bb4beb9e"
+    },
+    {
+      "version": "0.114.0",
+      "language": "deu",
+      "table": "relics",
+      "sha256": "c3235f8eba42571673608d346de9b7914e5f22e29e5cf8782a1a9c496123fe7e"
+    },
+    {
+      "version": "0.114.0",
+      "language": "deu",
+      "table": "potions",
+      "sha256": "3cbe7d28e377abbcd0afac3b3e705c2f76def8b3e698ba3337681af9b3b9db5d"
+    },
+    {
+      "version": "0.114.0",
+      "language": "deu",
+      "table": "static_hover_tips",
+      "sha256": "f7cf7eafd70d34a77de3eeb976b04f111875a6f2798afca7a538c69e109ec7f0"
+    },
+    {
+      "version": "0.114.0",
+      "language": "fra",
+      "table": "cards",
+      "sha256": "3dbf3f3d412a30e04de769ed66d10708ece80bc241d450a0329b50344a806f69"
+    },
+    {
+      "version": "0.114.0",
+      "language": "fra",
+      "table": "powers",
+      "sha256": "87e360bc04c19e772b6ba38a0fe261500a17590af92836b3c53e2066d61c5eff"
+    },
+    {
+      "version": "0.114.0",
+      "language": "fra",
+      "table": "relics",
+      "sha256": "190dfbf2fd6b1226c62f4a6687b2d50576f46a6c1ab66868fca7af78242f6fde"
+    },
+    {
+      "version": "0.114.0",
+      "language": "fra",
+      "table": "potions",
+      "sha256": "4d32583047a1543b65b87ca4da32e0edf2ceeec94219b8e73f4fd7a01bf08199"
+    },
+    {
+      "version": "0.114.0",
+      "language": "fra",
+      "table": "static_hover_tips",
+      "sha256": "0927362305341164183fb6ce8670e12417545189603f64bfd66817b0e3b6d8ac"
+    },
+    {
+      "version": "0.114.0",
+      "language": "esp",
+      "table": "cards",
+      "sha256": "060a2ba78e39e6bc1a863c6f6849a739dbce8ad480083824b237eaba704cb614"
+    },
+    {
+      "version": "0.114.0",
+      "language": "esp",
+      "table": "powers",
+      "sha256": "8fb89b8334741448482f522e37983e61679b6ab74c400b43a5954ea6a5abf66b"
+    },
+    {
+      "version": "0.114.0",
+      "language": "esp",
+      "table": "relics",
+      "sha256": "00f7d01f236f1087c7516283fbf4e9676f29ba08aee25fc032615f7974348811"
+    },
+    {
+      "version": "0.114.0",
+      "language": "esp",
+      "table": "potions",
+      "sha256": "e1dabfcb2d07567c07ef9422847931514606365f80a51b46da4f954e44d44142"
+    },
+    {
+      "version": "0.114.0",
+      "language": "esp",
+      "table": "static_hover_tips",
+      "sha256": "fc5d71da2eacff494298f1cf1f5c3468902b9194a83066241f109d8a9febc656"
+    },
+    {
+      "version": "0.114.0",
+      "language": "rus",
+      "table": "cards",
+      "sha256": "45d10170cb746d4cf6884ff194ff34d9ef522f13604c220749af066ad7a8dde7"
+    },
+    {
+      "version": "0.114.0",
+      "language": "rus",
+      "table": "powers",
+      "sha256": "dafd54d74ed1ee4cab89e27c678356c3b94cf09fcabee55a93ac18caea8501bb"
+    },
+    {
+      "version": "0.114.0",
+      "language": "rus",
+      "table": "relics",
+      "sha256": "5d300ae93af107bd9de40444346c1ed6d8f7c6d885b610ba5e36dc0923e82349"
+    },
+    {
+      "version": "0.114.0",
+      "language": "rus",
+      "table": "potions",
+      "sha256": "d6ee93c1ddd519ddd8d020643e5e58b6d3c1bf50ad52f99b853b00e71353f70d"
+    },
+    {
+      "version": "0.114.0",
+      "language": "rus",
+      "table": "static_hover_tips",
+      "sha256": "536b6a58dd5e1cb00eef85cd14bb510843e2baf00ed43737acfa6d76e47c4150"
+    },
+    {
+      "version": "0.114.0",
+      "language": "kor",
+      "table": "cards",
+      "sha256": "6f43d2be5a517e2fea2be232bb96595e65dd1b4e7a850deafe0c907f713508bd"
+    },
+    {
+      "version": "0.114.0",
+      "language": "kor",
+      "table": "powers",
+      "sha256": "f629f7cf812355401edb515635c98e100dc4f8d3f9d294110fcf333be2e7cc14"
+    },
+    {
+      "version": "0.114.0",
+      "language": "kor",
+      "table": "relics",
+      "sha256": "cb382f6cbbdc7f287974a7c79faa16ecc92a7f7d5378381ceaac55b43d1a4838"
+    },
+    {
+      "version": "0.114.0",
+      "language": "kor",
+      "table": "potions",
+      "sha256": "863046579517d03d98352e4fc9b4d7d9b441c29a1e8977c04aaf73d5fcc4df71"
+    },
+    {
+      "version": "0.114.0",
+      "language": "kor",
+      "table": "static_hover_tips",
+      "sha256": "04611cbb0916f9dd55715c1f0b397a6a0a5242db9e75e36a073bd8b843c585f1"
+    },
+    {
+      "version": "0.114.0",
+      "language": "zhs",
+      "table": "cards",
+      "sha256": "408bb90642f24363b050cb5aae8d271f92699aa30a0aecf6987b4af274007960"
+    },
+    {
+      "version": "0.114.0",
+      "language": "zhs",
+      "table": "powers",
+      "sha256": "1fba10713457c585c2aaf0d63d62d1f827fe9df663e04851a9ca43a9213246cb"
+    },
+    {
+      "version": "0.114.0",
+      "language": "zhs",
+      "table": "relics",
+      "sha256": "e94d49a70e75f9fbc118954ae79e6ef868cc66f41e4d67da76223484e76ee36a"
+    },
+    {
+      "version": "0.114.0",
+      "language": "zhs",
+      "table": "potions",
+      "sha256": "929d0e44900ce03383576fe8a0ca38b1cdf029544d254b0eeb1cdaf572973145"
+    },
+    {
+      "version": "0.114.0",
+      "language": "zhs",
+      "table": "static_hover_tips",
+      "sha256": "36bc2f584e36991f112264713087f0c7fcb62f020b8cc5e4ec5d3d035376e6ae"
+    },
+    {
+      "version": "0.114.0",
+      "language": "zht",
+      "table": "cards",
+      "sha256": "41fc742bb35eedcc3101ec40dee70bb5c1d63334ec5afe80138e465e47d187de"
+    },
+    {
+      "version": "0.114.0",
+      "language": "zht",
+      "table": "powers",
+      "sha256": "31211e09258397c45de0f80e5488707d1cd98c61f04a3bd690ad2a1dc347bcfa"
+    },
+    {
+      "version": "0.114.0",
+      "language": "zht",
+      "table": "relics",
+      "sha256": "1eee7b138e676bfb0444cb5249db178f05668e0ddb1694669cb0db13020dea37"
+    },
+    {
+      "version": "0.114.0",
+      "language": "zht",
+      "table": "potions",
+      "sha256": "cf5e425ed3fbc6f2868edb982bf6160e92190e9857101f50c1e2e150611add92"
+    },
+    {
+      "version": "0.114.0",
+      "language": "zht",
+      "table": "static_hover_tips",
+      "sha256": "bfcd4a42d04aa8003840c7dc63ed844a7080f54149a430712ee81417dc8ff24f"
     }
   ],
   "entries": [
@@ -837,6 +1107,11 @@
         },
         {
           "version": "0.113.1",
+          "language": "eng",
+          "sourceLanguage": "eng"
+        },
+        {
+          "version": "0.114.0",
           "language": "eng",
           "sourceLanguage": "eng"
         }
@@ -868,6 +1143,11 @@
           "version": "0.113.1",
           "language": "eng",
           "sourceLanguage": "eng"
+        },
+        {
+          "version": "0.114.0",
+          "language": "eng",
+          "sourceLanguage": "eng"
         }
       ]
     },
@@ -895,6 +1175,11 @@
         },
         {
           "version": "0.113.1",
+          "language": "eng",
+          "sourceLanguage": "eng"
+        },
+        {
+          "version": "0.114.0",
           "language": "eng",
           "sourceLanguage": "eng"
         }
@@ -955,6 +1240,11 @@
           "version": "0.113.1",
           "language": "eng",
           "sourceLanguage": "eng"
+        },
+        {
+          "version": "0.114.0",
+          "language": "eng",
+          "sourceLanguage": "eng"
         }
       ]
     },
@@ -1003,6 +1293,11 @@
           "version": "0.113.1",
           "language": "eng",
           "sourceLanguage": "eng"
+        },
+        {
+          "version": "0.114.0",
+          "language": "eng",
+          "sourceLanguage": "eng"
         }
       ]
     },
@@ -1030,6 +1325,11 @@
         },
         {
           "version": "0.113.1",
+          "language": "eng",
+          "sourceLanguage": "eng"
+        },
+        {
+          "version": "0.114.0",
           "language": "eng",
           "sourceLanguage": "eng"
         }
@@ -1187,6 +1487,11 @@
           "version": "0.113.1",
           "language": "eng",
           "sourceLanguage": "eng"
+        },
+        {
+          "version": "0.114.0",
+          "language": "eng",
+          "sourceLanguage": "eng"
         }
       ]
     },
@@ -1288,6 +1593,11 @@
           "version": "0.113.1",
           "language": "eng",
           "sourceLanguage": "eng"
+        },
+        {
+          "version": "0.114.0",
+          "language": "eng",
+          "sourceLanguage": "eng"
         }
       ]
     },
@@ -1320,6 +1630,11 @@
         },
         {
           "version": "0.113.1",
+          "language": "eng",
+          "sourceLanguage": "eng"
+        },
+        {
+          "version": "0.114.0",
           "language": "eng",
           "sourceLanguage": "eng"
         }
@@ -1356,6 +1671,11 @@
           "version": "0.113.1",
           "language": "eng",
           "sourceLanguage": "eng"
+        },
+        {
+          "version": "0.114.0",
+          "language": "eng",
+          "sourceLanguage": "eng"
         }
       ]
     },
@@ -1378,6 +1698,11 @@
         },
         {
           "version": "0.113.1",
+          "language": "eng",
+          "sourceLanguage": "eng"
+        },
+        {
+          "version": "0.114.0",
           "language": "eng",
           "sourceLanguage": "eng"
         }
@@ -1404,6 +1729,11 @@
           "version": "0.113.1",
           "language": "eng",
           "sourceLanguage": "eng"
+        },
+        {
+          "version": "0.114.0",
+          "language": "eng",
+          "sourceLanguage": "eng"
         }
       ]
     },
@@ -1426,6 +1756,11 @@
         },
         {
           "version": "0.113.1",
+          "language": "eng",
+          "sourceLanguage": "eng"
+        },
+        {
+          "version": "0.114.0",
           "language": "eng",
           "sourceLanguage": "eng"
         }
@@ -1452,6 +1787,11 @@
           "version": "0.113.1",
           "language": "eng",
           "sourceLanguage": "eng"
+        },
+        {
+          "version": "0.114.0",
+          "language": "eng",
+          "sourceLanguage": "eng"
         }
       ]
     },
@@ -1474,6 +1814,11 @@
         },
         {
           "version": "0.113.1",
+          "language": "eng",
+          "sourceLanguage": "eng"
+        },
+        {
+          "version": "0.114.0",
           "language": "eng",
           "sourceLanguage": "eng"
         }
@@ -1500,6 +1845,11 @@
           "version": "0.113.1",
           "language": "eng",
           "sourceLanguage": "eng"
+        },
+        {
+          "version": "0.114.0",
+          "language": "eng",
+          "sourceLanguage": "eng"
         }
       ]
     },
@@ -1522,6 +1872,11 @@
         },
         {
           "version": "0.113.1",
+          "language": "eng",
+          "sourceLanguage": "eng"
+        },
+        {
+          "version": "0.114.0",
           "language": "eng",
           "sourceLanguage": "eng"
         }
@@ -1548,6 +1903,11 @@
           "version": "0.113.1",
           "language": "eng",
           "sourceLanguage": "eng"
+        },
+        {
+          "version": "0.114.0",
+          "language": "eng",
+          "sourceLanguage": "eng"
         }
       ]
     },
@@ -1570,6 +1930,11 @@
         },
         {
           "version": "0.113.1",
+          "language": "eng",
+          "sourceLanguage": "eng"
+        },
+        {
+          "version": "0.114.0",
           "language": "eng",
           "sourceLanguage": "eng"
         }
@@ -1601,6 +1966,11 @@
           "version": "0.113.1",
           "language": "eng",
           "sourceLanguage": "eng"
+        },
+        {
+          "version": "0.114.0",
+          "language": "eng",
+          "sourceLanguage": "eng"
         }
       ]
     },
@@ -1623,6 +1993,11 @@
         },
         {
           "version": "0.113.1",
+          "language": "eng",
+          "sourceLanguage": "eng"
+        },
+        {
+          "version": "0.114.0",
           "language": "eng",
           "sourceLanguage": "eng"
         }
@@ -1649,6 +2024,11 @@
           "version": "0.113.1",
           "language": "eng",
           "sourceLanguage": "eng"
+        },
+        {
+          "version": "0.114.0",
+          "language": "eng",
+          "sourceLanguage": "eng"
         }
       ]
     },
@@ -1671,6 +2051,11 @@
         },
         {
           "version": "0.113.1",
+          "language": "eng",
+          "sourceLanguage": "eng"
+        },
+        {
+          "version": "0.114.0",
           "language": "eng",
           "sourceLanguage": "eng"
         }
@@ -1697,6 +2082,11 @@
           "version": "0.113.1",
           "language": "eng",
           "sourceLanguage": "eng"
+        },
+        {
+          "version": "0.114.0",
+          "language": "eng",
+          "sourceLanguage": "eng"
         }
       ]
     },
@@ -1719,6 +2109,11 @@
         },
         {
           "version": "0.113.1",
+          "language": "eng",
+          "sourceLanguage": "eng"
+        },
+        {
+          "version": "0.114.0",
           "language": "eng",
           "sourceLanguage": "eng"
         }
@@ -1745,6 +2140,11 @@
           "version": "0.113.1",
           "language": "eng",
           "sourceLanguage": "eng"
+        },
+        {
+          "version": "0.114.0",
+          "language": "eng",
+          "sourceLanguage": "eng"
         }
       ]
     },
@@ -1769,6 +2169,11 @@
           "version": "0.113.1",
           "language": "eng",
           "sourceLanguage": "eng"
+        },
+        {
+          "version": "0.114.0",
+          "language": "eng",
+          "sourceLanguage": "eng"
         }
       ]
     },
@@ -1791,6 +2196,11 @@
         },
         {
           "version": "0.113.1",
+          "language": "eng",
+          "sourceLanguage": "eng"
+        },
+        {
+          "version": "0.114.0",
           "language": "eng",
           "sourceLanguage": "eng"
         }
@@ -1837,6 +2247,16 @@
           "version": "0.113.1",
           "language": "fra",
           "sourceLanguage": "fra"
+        },
+        {
+          "version": "0.114.0",
+          "language": "eng",
+          "sourceLanguage": "eng"
+        },
+        {
+          "version": "0.114.0",
+          "language": "fra",
+          "sourceLanguage": "fra"
         }
       ]
     },
@@ -1866,6 +2286,11 @@
           "version": "0.113.1",
           "language": "eng",
           "sourceLanguage": "eng"
+        },
+        {
+          "version": "0.114.0",
+          "language": "eng",
+          "sourceLanguage": "eng"
         }
       ]
     },
@@ -1888,6 +2313,11 @@
         },
         {
           "version": "0.113.1",
+          "language": "eng",
+          "sourceLanguage": "eng"
+        },
+        {
+          "version": "0.114.0",
           "language": "eng",
           "sourceLanguage": "eng"
         }
@@ -1919,6 +2349,11 @@
           "version": "0.113.1",
           "language": "eng",
           "sourceLanguage": "eng"
+        },
+        {
+          "version": "0.114.0",
+          "language": "eng",
+          "sourceLanguage": "eng"
         }
       ]
     },
@@ -1941,6 +2376,11 @@
         },
         {
           "version": "0.113.1",
+          "language": "eng",
+          "sourceLanguage": "eng"
+        },
+        {
+          "version": "0.114.0",
           "language": "eng",
           "sourceLanguage": "eng"
         }
@@ -1967,6 +2407,11 @@
           "version": "0.113.1",
           "language": "eng",
           "sourceLanguage": "eng"
+        },
+        {
+          "version": "0.114.0",
+          "language": "eng",
+          "sourceLanguage": "eng"
         }
       ]
     },
@@ -1989,6 +2434,11 @@
         },
         {
           "version": "0.113.1",
+          "language": "eng",
+          "sourceLanguage": "eng"
+        },
+        {
+          "version": "0.114.0",
           "language": "eng",
           "sourceLanguage": "eng"
         }
@@ -2018,6 +2468,11 @@
         },
         {
           "version": "0.113.1",
+          "language": "jpn",
+          "sourceLanguage": "jpn"
+        },
+        {
+          "version": "0.114.0",
           "language": "jpn",
           "sourceLanguage": "jpn"
         }
@@ -2433,6 +2888,11 @@
           "version": "0.113.1",
           "language": "jpn",
           "sourceLanguage": "jpn"
+        },
+        {
+          "version": "0.114.0",
+          "language": "jpn",
+          "sourceLanguage": "jpn"
         }
       ]
     },
@@ -2467,6 +2927,11 @@
           "version": "0.113.1",
           "language": "jpn",
           "sourceLanguage": "jpn"
+        },
+        {
+          "version": "0.114.0",
+          "language": "jpn",
+          "sourceLanguage": "jpn"
         }
       ]
     },
@@ -2489,6 +2954,11 @@
         },
         {
           "version": "0.113.1",
+          "language": "jpn",
+          "sourceLanguage": "jpn"
+        },
+        {
+          "version": "0.114.0",
           "language": "jpn",
           "sourceLanguage": "jpn"
         }
@@ -2534,6 +3004,11 @@
           "version": "0.113.1",
           "language": "jpn",
           "sourceLanguage": "jpn"
+        },
+        {
+          "version": "0.114.0",
+          "language": "jpn",
+          "sourceLanguage": "jpn"
         }
       ]
     },
@@ -2575,6 +3050,11 @@
         },
         {
           "version": "0.113.1",
+          "language": "jpn",
+          "sourceLanguage": "jpn"
+        },
+        {
+          "version": "0.114.0",
           "language": "jpn",
           "sourceLanguage": "jpn"
         }
@@ -2620,6 +3100,11 @@
           "version": "0.113.1",
           "language": "jpn",
           "sourceLanguage": "jpn"
+        },
+        {
+          "version": "0.114.0",
+          "language": "jpn",
+          "sourceLanguage": "jpn"
         }
       ]
     },
@@ -2644,6 +3129,11 @@
           "version": "0.113.1",
           "language": "jpn",
           "sourceLanguage": "jpn"
+        },
+        {
+          "version": "0.114.0",
+          "language": "jpn",
+          "sourceLanguage": "jpn"
         }
       ]
     },
@@ -2666,6 +3156,11 @@
         },
         {
           "version": "0.113.1",
+          "language": "jpn",
+          "sourceLanguage": "jpn"
+        },
+        {
+          "version": "0.114.0",
           "language": "jpn",
           "sourceLanguage": "jpn"
         }
@@ -2697,6 +3192,11 @@
           "version": "0.113.1",
           "language": "jpn",
           "sourceLanguage": "jpn"
+        },
+        {
+          "version": "0.114.0",
+          "language": "jpn",
+          "sourceLanguage": "jpn"
         }
       ]
     },
@@ -2719,6 +3219,11 @@
         },
         {
           "version": "0.113.1",
+          "language": "jpn",
+          "sourceLanguage": "jpn"
+        },
+        {
+          "version": "0.114.0",
           "language": "jpn",
           "sourceLanguage": "jpn"
         }
@@ -2745,6 +3250,11 @@
           "version": "0.113.1",
           "language": "jpn",
           "sourceLanguage": "jpn"
+        },
+        {
+          "version": "0.114.0",
+          "language": "jpn",
+          "sourceLanguage": "jpn"
         }
       ]
     },
@@ -2767,6 +3277,11 @@
         },
         {
           "version": "0.113.1",
+          "language": "jpn",
+          "sourceLanguage": "jpn"
+        },
+        {
+          "version": "0.114.0",
           "language": "jpn",
           "sourceLanguage": "jpn"
         }
@@ -2793,6 +3308,11 @@
           "version": "0.113.1",
           "language": "jpn",
           "sourceLanguage": "jpn"
+        },
+        {
+          "version": "0.114.0",
+          "language": "jpn",
+          "sourceLanguage": "jpn"
         }
       ]
     },
@@ -2815,6 +3335,11 @@
         },
         {
           "version": "0.113.1",
+          "language": "jpn",
+          "sourceLanguage": "jpn"
+        },
+        {
+          "version": "0.114.0",
           "language": "jpn",
           "sourceLanguage": "jpn"
         }
@@ -2841,6 +3366,11 @@
           "version": "0.113.1",
           "language": "jpn",
           "sourceLanguage": "jpn"
+        },
+        {
+          "version": "0.114.0",
+          "language": "jpn",
+          "sourceLanguage": "jpn"
         }
       ]
     },
@@ -2865,6 +3395,11 @@
           "version": "0.113.1",
           "language": "jpn",
           "sourceLanguage": "jpn"
+        },
+        {
+          "version": "0.114.0",
+          "language": "jpn",
+          "sourceLanguage": "jpn"
         }
       ]
     },
@@ -2887,6 +3422,11 @@
         },
         {
           "version": "0.113.1",
+          "language": "jpn",
+          "sourceLanguage": "jpn"
+        },
+        {
+          "version": "0.114.0",
           "language": "jpn",
           "sourceLanguage": "jpn"
         }
@@ -2923,6 +3463,11 @@
           "version": "0.113.1",
           "language": "jpn",
           "sourceLanguage": "jpn"
+        },
+        {
+          "version": "0.114.0",
+          "language": "jpn",
+          "sourceLanguage": "jpn"
         }
       ]
     },
@@ -2952,6 +3497,11 @@
           "version": "0.113.1",
           "language": "jpn",
           "sourceLanguage": "jpn"
+        },
+        {
+          "version": "0.114.0",
+          "language": "jpn",
+          "sourceLanguage": "jpn"
         }
       ]
     },
@@ -2974,6 +3524,11 @@
         },
         {
           "version": "0.113.1",
+          "language": "jpn",
+          "sourceLanguage": "jpn"
+        },
+        {
+          "version": "0.114.0",
           "language": "jpn",
           "sourceLanguage": "jpn"
         }
@@ -3005,6 +3560,11 @@
           "version": "0.113.1",
           "language": "jpn",
           "sourceLanguage": "jpn"
+        },
+        {
+          "version": "0.114.0",
+          "language": "jpn",
+          "sourceLanguage": "jpn"
         }
       ]
     },
@@ -3027,6 +3587,11 @@
         },
         {
           "version": "0.113.1",
+          "language": "jpn",
+          "sourceLanguage": "jpn"
+        },
+        {
+          "version": "0.114.0",
           "language": "jpn",
           "sourceLanguage": "jpn"
         }
@@ -3053,6 +3618,11 @@
           "version": "0.113.1",
           "language": "jpn",
           "sourceLanguage": "jpn"
+        },
+        {
+          "version": "0.114.0",
+          "language": "jpn",
+          "sourceLanguage": "jpn"
         }
       ]
     },
@@ -3075,6 +3645,11 @@
         },
         {
           "version": "0.113.1",
+          "language": "jpn",
+          "sourceLanguage": "jpn"
+        },
+        {
+          "version": "0.114.0",
           "language": "jpn",
           "sourceLanguage": "jpn"
         }
@@ -3106,6 +3681,11 @@
           "version": "0.113.1",
           "language": "deu",
           "sourceLanguage": "deu"
+        },
+        {
+          "version": "0.114.0",
+          "language": "deu",
+          "sourceLanguage": "deu"
         }
       ]
     },
@@ -3135,6 +3715,11 @@
           "version": "0.113.1",
           "language": "deu",
           "sourceLanguage": "deu"
+        },
+        {
+          "version": "0.114.0",
+          "language": "deu",
+          "sourceLanguage": "deu"
         }
       ]
     },
@@ -3162,6 +3747,11 @@
         },
         {
           "version": "0.113.1",
+          "language": "deu",
+          "sourceLanguage": "deu"
+        },
+        {
+          "version": "0.114.0",
           "language": "deu",
           "sourceLanguage": "deu"
         }
@@ -3222,6 +3812,11 @@
           "version": "0.113.1",
           "language": "deu",
           "sourceLanguage": "deu"
+        },
+        {
+          "version": "0.114.0",
+          "language": "deu",
+          "sourceLanguage": "deu"
         }
       ]
     },
@@ -3270,6 +3865,11 @@
           "version": "0.113.1",
           "language": "deu",
           "sourceLanguage": "deu"
+        },
+        {
+          "version": "0.114.0",
+          "language": "deu",
+          "sourceLanguage": "deu"
         }
       ]
     },
@@ -3297,6 +3897,11 @@
         },
         {
           "version": "0.113.1",
+          "language": "deu",
+          "sourceLanguage": "deu"
+        },
+        {
+          "version": "0.114.0",
           "language": "deu",
           "sourceLanguage": "deu"
         }
@@ -3449,6 +4054,11 @@
           "version": "0.113.1",
           "language": "deu",
           "sourceLanguage": "deu"
+        },
+        {
+          "version": "0.114.0",
+          "language": "deu",
+          "sourceLanguage": "deu"
         }
       ]
     },
@@ -3545,6 +4155,11 @@
           "version": "0.113.1",
           "language": "deu",
           "sourceLanguage": "deu"
+        },
+        {
+          "version": "0.114.0",
+          "language": "deu",
+          "sourceLanguage": "deu"
         }
       ]
     },
@@ -3577,6 +4192,11 @@
         },
         {
           "version": "0.113.1",
+          "language": "deu",
+          "sourceLanguage": "deu"
+        },
+        {
+          "version": "0.114.0",
           "language": "deu",
           "sourceLanguage": "deu"
         }
@@ -3613,6 +4233,11 @@
           "version": "0.113.1",
           "language": "deu",
           "sourceLanguage": "deu"
+        },
+        {
+          "version": "0.114.0",
+          "language": "deu",
+          "sourceLanguage": "deu"
         }
       ]
     },
@@ -3635,6 +4260,11 @@
         },
         {
           "version": "0.113.1",
+          "language": "deu",
+          "sourceLanguage": "deu"
+        },
+        {
+          "version": "0.114.0",
           "language": "deu",
           "sourceLanguage": "deu"
         }
@@ -3661,6 +4291,11 @@
           "version": "0.113.1",
           "language": "deu",
           "sourceLanguage": "deu"
+        },
+        {
+          "version": "0.114.0",
+          "language": "deu",
+          "sourceLanguage": "deu"
         }
       ]
     },
@@ -3683,6 +4318,11 @@
         },
         {
           "version": "0.113.1",
+          "language": "deu",
+          "sourceLanguage": "deu"
+        },
+        {
+          "version": "0.114.0",
           "language": "deu",
           "sourceLanguage": "deu"
         }
@@ -3709,6 +4349,11 @@
           "version": "0.113.1",
           "language": "deu",
           "sourceLanguage": "deu"
+        },
+        {
+          "version": "0.114.0",
+          "language": "deu",
+          "sourceLanguage": "deu"
         }
       ]
     },
@@ -3731,6 +4376,11 @@
         },
         {
           "version": "0.113.1",
+          "language": "deu",
+          "sourceLanguage": "deu"
+        },
+        {
+          "version": "0.114.0",
           "language": "deu",
           "sourceLanguage": "deu"
         }
@@ -3757,6 +4407,11 @@
           "version": "0.113.1",
           "language": "deu",
           "sourceLanguage": "deu"
+        },
+        {
+          "version": "0.114.0",
+          "language": "deu",
+          "sourceLanguage": "deu"
         }
       ]
     },
@@ -3779,6 +4434,11 @@
         },
         {
           "version": "0.113.1",
+          "language": "deu",
+          "sourceLanguage": "deu"
+        },
+        {
+          "version": "0.114.0",
           "language": "deu",
           "sourceLanguage": "deu"
         }
@@ -3829,6 +4489,11 @@
           "version": "0.113.1",
           "language": "deu",
           "sourceLanguage": "deu"
+        },
+        {
+          "version": "0.114.0",
+          "language": "deu",
+          "sourceLanguage": "deu"
         }
       ]
     },
@@ -3858,6 +4523,11 @@
           "version": "0.113.1",
           "language": "deu",
           "sourceLanguage": "deu"
+        },
+        {
+          "version": "0.114.0",
+          "language": "deu",
+          "sourceLanguage": "deu"
         }
       ]
     },
@@ -3880,6 +4550,11 @@
         },
         {
           "version": "0.113.1",
+          "language": "deu",
+          "sourceLanguage": "deu"
+        },
+        {
+          "version": "0.114.0",
           "language": "deu",
           "sourceLanguage": "deu"
         }
@@ -3930,6 +4605,11 @@
           "version": "0.113.1",
           "language": "deu",
           "sourceLanguage": "deu"
+        },
+        {
+          "version": "0.114.0",
+          "language": "deu",
+          "sourceLanguage": "deu"
         }
       ]
     },
@@ -3978,6 +4658,11 @@
           "version": "0.113.1",
           "language": "deu",
           "sourceLanguage": "deu"
+        },
+        {
+          "version": "0.114.0",
+          "language": "deu",
+          "sourceLanguage": "deu"
         }
       ]
     },
@@ -4000,6 +4685,11 @@
         },
         {
           "version": "0.113.1",
+          "language": "deu",
+          "sourceLanguage": "deu"
+        },
+        {
+          "version": "0.114.0",
           "language": "deu",
           "sourceLanguage": "deu"
         }
@@ -4026,6 +4716,11 @@
           "version": "0.113.1",
           "language": "deu",
           "sourceLanguage": "deu"
+        },
+        {
+          "version": "0.114.0",
+          "language": "deu",
+          "sourceLanguage": "deu"
         }
       ]
     },
@@ -4048,6 +4743,11 @@
         },
         {
           "version": "0.113.1",
+          "language": "deu",
+          "sourceLanguage": "deu"
+        },
+        {
+          "version": "0.114.0",
           "language": "deu",
           "sourceLanguage": "deu"
         }
@@ -4084,6 +4784,11 @@
           "version": "0.113.1",
           "language": "deu",
           "sourceLanguage": "deu"
+        },
+        {
+          "version": "0.114.0",
+          "language": "deu",
+          "sourceLanguage": "deu"
         }
       ]
     },
@@ -4113,6 +4818,11 @@
           "version": "0.113.1",
           "language": "deu",
           "sourceLanguage": "deu"
+        },
+        {
+          "version": "0.114.0",
+          "language": "deu",
+          "sourceLanguage": "deu"
         }
       ]
     },
@@ -4135,6 +4845,11 @@
         },
         {
           "version": "0.113.1",
+          "language": "deu",
+          "sourceLanguage": "deu"
+        },
+        {
+          "version": "0.114.0",
           "language": "deu",
           "sourceLanguage": "deu"
         }
@@ -4166,6 +4881,11 @@
           "version": "0.113.1",
           "language": "deu",
           "sourceLanguage": "deu"
+        },
+        {
+          "version": "0.114.0",
+          "language": "deu",
+          "sourceLanguage": "deu"
         }
       ]
     },
@@ -4188,6 +4908,11 @@
         },
         {
           "version": "0.113.1",
+          "language": "deu",
+          "sourceLanguage": "deu"
+        },
+        {
+          "version": "0.114.0",
           "language": "deu",
           "sourceLanguage": "deu"
         }
@@ -4214,6 +4939,11 @@
           "version": "0.113.1",
           "language": "deu",
           "sourceLanguage": "deu"
+        },
+        {
+          "version": "0.114.0",
+          "language": "deu",
+          "sourceLanguage": "deu"
         }
       ]
     },
@@ -4236,6 +4966,11 @@
         },
         {
           "version": "0.113.1",
+          "language": "deu",
+          "sourceLanguage": "deu"
+        },
+        {
+          "version": "0.114.0",
           "language": "deu",
           "sourceLanguage": "deu"
         }
@@ -4267,6 +5002,11 @@
           "version": "0.113.1",
           "language": "fra",
           "sourceLanguage": "fra"
+        },
+        {
+          "version": "0.114.0",
+          "language": "fra",
+          "sourceLanguage": "fra"
         }
       ]
     },
@@ -4296,6 +5036,11 @@
           "version": "0.113.1",
           "language": "fra",
           "sourceLanguage": "fra"
+        },
+        {
+          "version": "0.114.0",
+          "language": "fra",
+          "sourceLanguage": "fra"
         }
       ]
     },
@@ -4323,6 +5068,11 @@
         },
         {
           "version": "0.113.1",
+          "language": "fra",
+          "sourceLanguage": "fra"
+        },
+        {
+          "version": "0.114.0",
           "language": "fra",
           "sourceLanguage": "fra"
         }
@@ -4383,6 +5133,11 @@
           "version": "0.113.1",
           "language": "fra",
           "sourceLanguage": "fra"
+        },
+        {
+          "version": "0.114.0",
+          "language": "fra",
+          "sourceLanguage": "fra"
         }
       ]
     },
@@ -4431,6 +5186,11 @@
           "version": "0.113.1",
           "language": "fra",
           "sourceLanguage": "fra"
+        },
+        {
+          "version": "0.114.0",
+          "language": "fra",
+          "sourceLanguage": "fra"
         }
       ]
     },
@@ -4458,6 +5218,11 @@
         },
         {
           "version": "0.113.1",
+          "language": "fra",
+          "sourceLanguage": "fra"
+        },
+        {
+          "version": "0.114.0",
           "language": "fra",
           "sourceLanguage": "fra"
         }
@@ -4610,6 +5375,11 @@
           "version": "0.113.1",
           "language": "fra",
           "sourceLanguage": "fra"
+        },
+        {
+          "version": "0.114.0",
+          "language": "fra",
+          "sourceLanguage": "fra"
         }
       ]
     },
@@ -4706,6 +5476,11 @@
           "version": "0.113.1",
           "language": "fra",
           "sourceLanguage": "fra"
+        },
+        {
+          "version": "0.114.0",
+          "language": "fra",
+          "sourceLanguage": "fra"
         }
       ]
     },
@@ -4738,6 +5513,11 @@
         },
         {
           "version": "0.113.1",
+          "language": "fra",
+          "sourceLanguage": "fra"
+        },
+        {
+          "version": "0.114.0",
           "language": "fra",
           "sourceLanguage": "fra"
         }
@@ -4774,6 +5554,11 @@
           "version": "0.113.1",
           "language": "fra",
           "sourceLanguage": "fra"
+        },
+        {
+          "version": "0.114.0",
+          "language": "fra",
+          "sourceLanguage": "fra"
         }
       ]
     },
@@ -4796,6 +5581,11 @@
         },
         {
           "version": "0.113.1",
+          "language": "fra",
+          "sourceLanguage": "fra"
+        },
+        {
+          "version": "0.114.0",
           "language": "fra",
           "sourceLanguage": "fra"
         }
@@ -4822,6 +5612,11 @@
           "version": "0.113.1",
           "language": "fra",
           "sourceLanguage": "fra"
+        },
+        {
+          "version": "0.114.0",
+          "language": "fra",
+          "sourceLanguage": "fra"
         }
       ]
     },
@@ -4844,6 +5639,11 @@
         },
         {
           "version": "0.113.1",
+          "language": "fra",
+          "sourceLanguage": "fra"
+        },
+        {
+          "version": "0.114.0",
           "language": "fra",
           "sourceLanguage": "fra"
         }
@@ -4870,6 +5670,11 @@
           "version": "0.113.1",
           "language": "fra",
           "sourceLanguage": "fra"
+        },
+        {
+          "version": "0.114.0",
+          "language": "fra",
+          "sourceLanguage": "fra"
         }
       ]
     },
@@ -4892,6 +5697,11 @@
         },
         {
           "version": "0.113.1",
+          "language": "fra",
+          "sourceLanguage": "fra"
+        },
+        {
+          "version": "0.114.0",
           "language": "fra",
           "sourceLanguage": "fra"
         }
@@ -4918,6 +5728,11 @@
           "version": "0.113.1",
           "language": "fra",
           "sourceLanguage": "fra"
+        },
+        {
+          "version": "0.114.0",
+          "language": "fra",
+          "sourceLanguage": "fra"
         }
       ]
     },
@@ -4940,6 +5755,11 @@
         },
         {
           "version": "0.113.1",
+          "language": "fra",
+          "sourceLanguage": "fra"
+        },
+        {
+          "version": "0.114.0",
           "language": "fra",
           "sourceLanguage": "fra"
         }
@@ -4966,6 +5786,11 @@
           "version": "0.113.1",
           "language": "fra",
           "sourceLanguage": "fra"
+        },
+        {
+          "version": "0.114.0",
+          "language": "fra",
+          "sourceLanguage": "fra"
         }
       ]
     },
@@ -4988,6 +5813,11 @@
         },
         {
           "version": "0.113.1",
+          "language": "fra",
+          "sourceLanguage": "fra"
+        },
+        {
+          "version": "0.114.0",
           "language": "fra",
           "sourceLanguage": "fra"
         }
@@ -5029,6 +5859,16 @@
           "version": "0.113.1",
           "language": "esp",
           "sourceLanguage": "esp"
+        },
+        {
+          "version": "0.114.0",
+          "language": "fra",
+          "sourceLanguage": "fra"
+        },
+        {
+          "version": "0.114.0",
+          "language": "esp",
+          "sourceLanguage": "esp"
         }
       ]
     },
@@ -5051,6 +5891,11 @@
         },
         {
           "version": "0.113.1",
+          "language": "fra",
+          "sourceLanguage": "fra"
+        },
+        {
+          "version": "0.114.0",
           "language": "fra",
           "sourceLanguage": "fra"
         }
@@ -5077,6 +5922,11 @@
           "version": "0.113.1",
           "language": "fra",
           "sourceLanguage": "fra"
+        },
+        {
+          "version": "0.114.0",
+          "language": "fra",
+          "sourceLanguage": "fra"
         }
       ]
     },
@@ -5099,6 +5949,11 @@
         },
         {
           "version": "0.113.1",
+          "language": "fra",
+          "sourceLanguage": "fra"
+        },
+        {
+          "version": "0.114.0",
           "language": "fra",
           "sourceLanguage": "fra"
         }
@@ -5125,6 +5980,11 @@
           "version": "0.113.1",
           "language": "fra",
           "sourceLanguage": "fra"
+        },
+        {
+          "version": "0.114.0",
+          "language": "fra",
+          "sourceLanguage": "fra"
         }
       ]
     },
@@ -5147,6 +6007,11 @@
         },
         {
           "version": "0.113.1",
+          "language": "fra",
+          "sourceLanguage": "fra"
+        },
+        {
+          "version": "0.114.0",
           "language": "fra",
           "sourceLanguage": "fra"
         }
@@ -5173,6 +6038,11 @@
           "version": "0.113.1",
           "language": "fra",
           "sourceLanguage": "fra"
+        },
+        {
+          "version": "0.114.0",
+          "language": "fra",
+          "sourceLanguage": "fra"
         }
       ]
     },
@@ -5197,6 +6067,11 @@
           "version": "0.113.1",
           "language": "fra",
           "sourceLanguage": "fra"
+        },
+        {
+          "version": "0.114.0",
+          "language": "fra",
+          "sourceLanguage": "fra"
         }
       ]
     },
@@ -5219,6 +6094,11 @@
         },
         {
           "version": "0.113.1",
+          "language": "fra",
+          "sourceLanguage": "fra"
+        },
+        {
+          "version": "0.114.0",
           "language": "fra",
           "sourceLanguage": "fra"
         }
@@ -5260,6 +6140,16 @@
           "version": "0.113.1",
           "language": "esp",
           "sourceLanguage": "esp"
+        },
+        {
+          "version": "0.114.0",
+          "language": "fra",
+          "sourceLanguage": "fra"
+        },
+        {
+          "version": "0.114.0",
+          "language": "esp",
+          "sourceLanguage": "esp"
         }
       ]
     },
@@ -5282,6 +6172,11 @@
         },
         {
           "version": "0.113.1",
+          "language": "fra",
+          "sourceLanguage": "fra"
+        },
+        {
+          "version": "0.114.0",
           "language": "fra",
           "sourceLanguage": "fra"
         }
@@ -5323,6 +6218,16 @@
           "version": "0.113.1",
           "language": "esp",
           "sourceLanguage": "esp"
+        },
+        {
+          "version": "0.114.0",
+          "language": "fra",
+          "sourceLanguage": "fra"
+        },
+        {
+          "version": "0.114.0",
+          "language": "esp",
+          "sourceLanguage": "esp"
         }
       ]
     },
@@ -5345,6 +6250,11 @@
         },
         {
           "version": "0.113.1",
+          "language": "fra",
+          "sourceLanguage": "fra"
+        },
+        {
+          "version": "0.114.0",
           "language": "fra",
           "sourceLanguage": "fra"
         }
@@ -5371,6 +6281,11 @@
           "version": "0.113.1",
           "language": "fra",
           "sourceLanguage": "fra"
+        },
+        {
+          "version": "0.114.0",
+          "language": "fra",
+          "sourceLanguage": "fra"
         }
       ]
     },
@@ -5393,6 +6308,11 @@
         },
         {
           "version": "0.113.1",
+          "language": "fra",
+          "sourceLanguage": "fra"
+        },
+        {
+          "version": "0.114.0",
           "language": "fra",
           "sourceLanguage": "fra"
         }
@@ -5424,6 +6344,11 @@
           "version": "0.113.1",
           "language": "esp",
           "sourceLanguage": "esp"
+        },
+        {
+          "version": "0.114.0",
+          "language": "esp",
+          "sourceLanguage": "esp"
         }
       ]
     },
@@ -5451,6 +6376,11 @@
         },
         {
           "version": "0.113.1",
+          "language": "esp",
+          "sourceLanguage": "esp"
+        },
+        {
+          "version": "0.114.0",
           "language": "esp",
           "sourceLanguage": "esp"
         }
@@ -5615,6 +6545,11 @@
         },
         {
           "version": "0.113.1",
+          "language": "esp",
+          "sourceLanguage": "esp"
+        },
+        {
+          "version": "0.114.0",
           "language": "esp",
           "sourceLanguage": "esp"
         }
@@ -5897,6 +6832,11 @@
           "version": "0.113.1",
           "language": "esp",
           "sourceLanguage": "esp"
+        },
+        {
+          "version": "0.114.0",
+          "language": "esp",
+          "sourceLanguage": "esp"
         }
       ]
     },
@@ -5955,6 +6895,11 @@
           "version": "0.113.1",
           "language": "esp",
           "sourceLanguage": "esp"
+        },
+        {
+          "version": "0.114.0",
+          "language": "esp",
+          "sourceLanguage": "esp"
         }
       ]
     },
@@ -5977,6 +6922,11 @@
         },
         {
           "version": "0.113.1",
+          "language": "esp",
+          "sourceLanguage": "esp"
+        },
+        {
+          "version": "0.114.0",
           "language": "esp",
           "sourceLanguage": "esp"
         }
@@ -6003,6 +6953,11 @@
           "version": "0.113.1",
           "language": "esp",
           "sourceLanguage": "esp"
+        },
+        {
+          "version": "0.114.0",
+          "language": "esp",
+          "sourceLanguage": "esp"
         }
       ]
     },
@@ -6025,6 +6980,11 @@
         },
         {
           "version": "0.113.1",
+          "language": "esp",
+          "sourceLanguage": "esp"
+        },
+        {
+          "version": "0.114.0",
           "language": "esp",
           "sourceLanguage": "esp"
         }
@@ -6051,6 +7011,11 @@
           "version": "0.113.1",
           "language": "esp",
           "sourceLanguage": "esp"
+        },
+        {
+          "version": "0.114.0",
+          "language": "esp",
+          "sourceLanguage": "esp"
         }
       ]
     },
@@ -6073,6 +7038,11 @@
         },
         {
           "version": "0.113.1",
+          "language": "esp",
+          "sourceLanguage": "esp"
+        },
+        {
+          "version": "0.114.0",
           "language": "esp",
           "sourceLanguage": "esp"
         }
@@ -6099,6 +7069,11 @@
           "version": "0.113.1",
           "language": "esp",
           "sourceLanguage": "esp"
+        },
+        {
+          "version": "0.114.0",
+          "language": "esp",
+          "sourceLanguage": "esp"
         }
       ]
     },
@@ -6121,6 +7096,11 @@
         },
         {
           "version": "0.113.1",
+          "language": "esp",
+          "sourceLanguage": "esp"
+        },
+        {
+          "version": "0.114.0",
           "language": "esp",
           "sourceLanguage": "esp"
         }
@@ -6147,6 +7127,11 @@
           "version": "0.113.1",
           "language": "esp",
           "sourceLanguage": "esp"
+        },
+        {
+          "version": "0.114.0",
+          "language": "esp",
+          "sourceLanguage": "esp"
         }
       ]
     },
@@ -6169,6 +7154,11 @@
         },
         {
           "version": "0.113.1",
+          "language": "esp",
+          "sourceLanguage": "esp"
+        },
+        {
+          "version": "0.114.0",
           "language": "esp",
           "sourceLanguage": "esp"
         }
@@ -6219,6 +7209,11 @@
           "version": "0.113.1",
           "language": "esp",
           "sourceLanguage": "esp"
+        },
+        {
+          "version": "0.114.0",
+          "language": "esp",
+          "sourceLanguage": "esp"
         }
       ]
     },
@@ -6241,6 +7236,11 @@
         },
         {
           "version": "0.113.1",
+          "language": "esp",
+          "sourceLanguage": "esp"
+        },
+        {
+          "version": "0.114.0",
           "language": "esp",
           "sourceLanguage": "esp"
         }
@@ -6267,6 +7267,11 @@
           "version": "0.113.1",
           "language": "esp",
           "sourceLanguage": "esp"
+        },
+        {
+          "version": "0.114.0",
+          "language": "esp",
+          "sourceLanguage": "esp"
         }
       ]
     },
@@ -6289,6 +7294,11 @@
         },
         {
           "version": "0.113.1",
+          "language": "esp",
+          "sourceLanguage": "esp"
+        },
+        {
+          "version": "0.114.0",
           "language": "esp",
           "sourceLanguage": "esp"
         }
@@ -6315,6 +7325,11 @@
           "version": "0.113.1",
           "language": "esp",
           "sourceLanguage": "esp"
+        },
+        {
+          "version": "0.114.0",
+          "language": "esp",
+          "sourceLanguage": "esp"
         }
       ]
     },
@@ -6337,6 +7352,11 @@
         },
         {
           "version": "0.113.1",
+          "language": "esp",
+          "sourceLanguage": "esp"
+        },
+        {
+          "version": "0.114.0",
           "language": "esp",
           "sourceLanguage": "esp"
         }
@@ -6373,6 +7393,11 @@
           "version": "0.113.1",
           "language": "esp",
           "sourceLanguage": "esp"
+        },
+        {
+          "version": "0.114.0",
+          "language": "esp",
+          "sourceLanguage": "esp"
         }
       ]
     },
@@ -6395,6 +7420,11 @@
         },
         {
           "version": "0.113.1",
+          "language": "esp",
+          "sourceLanguage": "esp"
+        },
+        {
+          "version": "0.114.0",
           "language": "esp",
           "sourceLanguage": "esp"
         }
@@ -6421,6 +7451,11 @@
           "version": "0.113.1",
           "language": "esp",
           "sourceLanguage": "esp"
+        },
+        {
+          "version": "0.114.0",
+          "language": "esp",
+          "sourceLanguage": "esp"
         }
       ]
     },
@@ -6445,6 +7480,11 @@
           "version": "0.113.1",
           "language": "esp",
           "sourceLanguage": "esp"
+        },
+        {
+          "version": "0.114.0",
+          "language": "esp",
+          "sourceLanguage": "esp"
         }
       ]
     },
@@ -6467,6 +7507,11 @@
         },
         {
           "version": "0.113.1",
+          "language": "esp",
+          "sourceLanguage": "esp"
+        },
+        {
+          "version": "0.114.0",
           "language": "esp",
           "sourceLanguage": "esp"
         }
@@ -6614,6 +7659,11 @@
           "version": "0.113.1",
           "language": "rus",
           "sourceLanguage": "rus"
+        },
+        {
+          "version": "0.114.0",
+          "language": "rus",
+          "sourceLanguage": "rus"
         }
       ]
     },
@@ -6689,6 +7739,11 @@
         },
         {
           "version": "0.113.1",
+          "language": "rus",
+          "sourceLanguage": "rus"
+        },
+        {
+          "version": "0.114.0",
           "language": "rus",
           "sourceLanguage": "rus"
         }
@@ -6815,6 +7870,11 @@
         },
         {
           "version": "0.113.1",
+          "language": "rus",
+          "sourceLanguage": "rus"
+        },
+        {
+          "version": "0.114.0",
           "language": "rus",
           "sourceLanguage": "rus"
         }
@@ -7029,6 +8089,11 @@
           "version": "0.113.1",
           "language": "rus",
           "sourceLanguage": "rus"
+        },
+        {
+          "version": "0.114.0",
+          "language": "rus",
+          "sourceLanguage": "rus"
         }
       ]
     },
@@ -7051,6 +8116,11 @@
         },
         {
           "version": "0.113.1",
+          "language": "rus",
+          "sourceLanguage": "rus"
+        },
+        {
+          "version": "0.114.0",
           "language": "rus",
           "sourceLanguage": "rus"
         }
@@ -7077,6 +8147,11 @@
           "version": "0.113.1",
           "language": "rus",
           "sourceLanguage": "rus"
+        },
+        {
+          "version": "0.114.0",
+          "language": "rus",
+          "sourceLanguage": "rus"
         }
       ]
     },
@@ -7099,6 +8174,11 @@
         },
         {
           "version": "0.113.1",
+          "language": "rus",
+          "sourceLanguage": "rus"
+        },
+        {
+          "version": "0.114.0",
           "language": "rus",
           "sourceLanguage": "rus"
         }
@@ -7125,6 +8205,11 @@
           "version": "0.113.1",
           "language": "rus",
           "sourceLanguage": "rus"
+        },
+        {
+          "version": "0.114.0",
+          "language": "rus",
+          "sourceLanguage": "rus"
         }
       ]
     },
@@ -7149,6 +8234,11 @@
           "version": "0.113.1",
           "language": "rus",
           "sourceLanguage": "rus"
+        },
+        {
+          "version": "0.114.0",
+          "language": "rus",
+          "sourceLanguage": "rus"
         }
       ]
     },
@@ -7171,6 +8261,11 @@
         },
         {
           "version": "0.113.1",
+          "language": "rus",
+          "sourceLanguage": "rus"
+        },
+        {
+          "version": "0.114.0",
           "language": "rus",
           "sourceLanguage": "rus"
         }
@@ -7202,6 +8297,11 @@
           "version": "0.113.1",
           "language": "rus",
           "sourceLanguage": "rus"
+        },
+        {
+          "version": "0.114.0",
+          "language": "rus",
+          "sourceLanguage": "rus"
         }
       ]
     },
@@ -7224,6 +8324,11 @@
         },
         {
           "version": "0.113.1",
+          "language": "rus",
+          "sourceLanguage": "rus"
+        },
+        {
+          "version": "0.114.0",
           "language": "rus",
           "sourceLanguage": "rus"
         }
@@ -7250,6 +8355,11 @@
           "version": "0.113.1",
           "language": "rus",
           "sourceLanguage": "rus"
+        },
+        {
+          "version": "0.114.0",
+          "language": "rus",
+          "sourceLanguage": "rus"
         }
       ]
     },
@@ -7272,6 +8382,11 @@
         },
         {
           "version": "0.113.1",
+          "language": "rus",
+          "sourceLanguage": "rus"
+        },
+        {
+          "version": "0.114.0",
           "language": "rus",
           "sourceLanguage": "rus"
         }
@@ -7298,6 +8413,11 @@
           "version": "0.113.1",
           "language": "rus",
           "sourceLanguage": "rus"
+        },
+        {
+          "version": "0.114.0",
+          "language": "rus",
+          "sourceLanguage": "rus"
         }
       ]
     },
@@ -7320,6 +8440,11 @@
         },
         {
           "version": "0.113.1",
+          "language": "rus",
+          "sourceLanguage": "rus"
+        },
+        {
+          "version": "0.114.0",
           "language": "rus",
           "sourceLanguage": "rus"
         }
@@ -7346,6 +8471,11 @@
           "version": "0.113.1",
           "language": "rus",
           "sourceLanguage": "rus"
+        },
+        {
+          "version": "0.114.0",
+          "language": "rus",
+          "sourceLanguage": "rus"
         }
       ]
     },
@@ -7368,6 +8498,11 @@
         },
         {
           "version": "0.113.1",
+          "language": "rus",
+          "sourceLanguage": "rus"
+        },
+        {
+          "version": "0.114.0",
           "language": "rus",
           "sourceLanguage": "rus"
         }
@@ -7611,6 +8746,11 @@
           "version": "0.113.1",
           "language": "kor",
           "sourceLanguage": "kor"
+        },
+        {
+          "version": "0.114.0",
+          "language": "kor",
+          "sourceLanguage": "kor"
         }
       ]
     },
@@ -7638,6 +8778,11 @@
         },
         {
           "version": "0.113.1",
+          "language": "kor",
+          "sourceLanguage": "kor"
+        },
+        {
+          "version": "0.114.0",
           "language": "kor",
           "sourceLanguage": "kor"
         }
@@ -7727,6 +8872,11 @@
           "version": "0.113.1",
           "language": "kor",
           "sourceLanguage": "kor"
+        },
+        {
+          "version": "0.114.0",
+          "language": "kor",
+          "sourceLanguage": "kor"
         }
       ]
     },
@@ -7775,6 +8925,11 @@
           "version": "0.113.1",
           "language": "kor",
           "sourceLanguage": "kor"
+        },
+        {
+          "version": "0.114.0",
+          "language": "kor",
+          "sourceLanguage": "kor"
         }
       ]
     },
@@ -7802,6 +8957,11 @@
         },
         {
           "version": "0.113.1",
+          "language": "kor",
+          "sourceLanguage": "kor"
+        },
+        {
+          "version": "0.114.0",
           "language": "kor",
           "sourceLanguage": "kor"
         }
@@ -7954,6 +9114,11 @@
           "version": "0.113.1",
           "language": "kor",
           "sourceLanguage": "kor"
+        },
+        {
+          "version": "0.114.0",
+          "language": "kor",
+          "sourceLanguage": "kor"
         }
       ]
     },
@@ -8050,6 +9215,11 @@
           "version": "0.113.1",
           "language": "kor",
           "sourceLanguage": "kor"
+        },
+        {
+          "version": "0.114.0",
+          "language": "kor",
+          "sourceLanguage": "kor"
         }
       ]
     },
@@ -8082,6 +9252,11 @@
         },
         {
           "version": "0.113.1",
+          "language": "kor",
+          "sourceLanguage": "kor"
+        },
+        {
+          "version": "0.114.0",
           "language": "kor",
           "sourceLanguage": "kor"
         }
@@ -8137,6 +9312,11 @@
           "version": "0.113.1",
           "language": "kor",
           "sourceLanguage": "kor"
+        },
+        {
+          "version": "0.114.0",
+          "language": "kor",
+          "sourceLanguage": "kor"
         }
       ]
     },
@@ -8159,6 +9339,11 @@
         },
         {
           "version": "0.113.1",
+          "language": "kor",
+          "sourceLanguage": "kor"
+        },
+        {
+          "version": "0.114.0",
           "language": "kor",
           "sourceLanguage": "kor"
         }
@@ -8185,6 +9370,11 @@
           "version": "0.113.1",
           "language": "kor",
           "sourceLanguage": "kor"
+        },
+        {
+          "version": "0.114.0",
+          "language": "kor",
+          "sourceLanguage": "kor"
         }
       ]
     },
@@ -8207,6 +9397,11 @@
         },
         {
           "version": "0.113.1",
+          "language": "kor",
+          "sourceLanguage": "kor"
+        },
+        {
+          "version": "0.114.0",
           "language": "kor",
           "sourceLanguage": "kor"
         }
@@ -8233,6 +9428,11 @@
           "version": "0.113.1",
           "language": "kor",
           "sourceLanguage": "kor"
+        },
+        {
+          "version": "0.114.0",
+          "language": "kor",
+          "sourceLanguage": "kor"
         }
       ]
     },
@@ -8255,6 +9455,11 @@
         },
         {
           "version": "0.113.1",
+          "language": "kor",
+          "sourceLanguage": "kor"
+        },
+        {
+          "version": "0.114.0",
           "language": "kor",
           "sourceLanguage": "kor"
         }
@@ -8281,6 +9486,11 @@
           "version": "0.113.1",
           "language": "kor",
           "sourceLanguage": "kor"
+        },
+        {
+          "version": "0.114.0",
+          "language": "kor",
+          "sourceLanguage": "kor"
         }
       ]
     },
@@ -8305,6 +9515,11 @@
           "version": "0.113.1",
           "language": "kor",
           "sourceLanguage": "kor"
+        },
+        {
+          "version": "0.114.0",
+          "language": "kor",
+          "sourceLanguage": "kor"
         }
       ]
     },
@@ -8327,6 +9542,11 @@
         },
         {
           "version": "0.113.1",
+          "language": "kor",
+          "sourceLanguage": "kor"
+        },
+        {
+          "version": "0.114.0",
           "language": "kor",
           "sourceLanguage": "kor"
         }
@@ -8358,6 +9578,11 @@
           "version": "0.113.1",
           "language": "kor",
           "sourceLanguage": "kor"
+        },
+        {
+          "version": "0.114.0",
+          "language": "kor",
+          "sourceLanguage": "kor"
         }
       ]
     },
@@ -8380,6 +9605,11 @@
         },
         {
           "version": "0.113.1",
+          "language": "kor",
+          "sourceLanguage": "kor"
+        },
+        {
+          "version": "0.114.0",
           "language": "kor",
           "sourceLanguage": "kor"
         }
@@ -8406,6 +9636,11 @@
           "version": "0.113.1",
           "language": "kor",
           "sourceLanguage": "kor"
+        },
+        {
+          "version": "0.114.0",
+          "language": "kor",
+          "sourceLanguage": "kor"
         }
       ]
     },
@@ -8428,6 +9663,11 @@
         },
         {
           "version": "0.113.1",
+          "language": "kor",
+          "sourceLanguage": "kor"
+        },
+        {
+          "version": "0.114.0",
           "language": "kor",
           "sourceLanguage": "kor"
         }
@@ -8454,6 +9694,11 @@
           "version": "0.113.1",
           "language": "kor",
           "sourceLanguage": "kor"
+        },
+        {
+          "version": "0.114.0",
+          "language": "kor",
+          "sourceLanguage": "kor"
         }
       ]
     },
@@ -8476,6 +9721,11 @@
         },
         {
           "version": "0.113.1",
+          "language": "kor",
+          "sourceLanguage": "kor"
+        },
+        {
+          "version": "0.114.0",
           "language": "kor",
           "sourceLanguage": "kor"
         }
@@ -8502,6 +9752,11 @@
           "version": "0.113.1",
           "language": "kor",
           "sourceLanguage": "kor"
+        },
+        {
+          "version": "0.114.0",
+          "language": "kor",
+          "sourceLanguage": "kor"
         }
       ]
     },
@@ -8526,6 +9781,11 @@
           "version": "0.113.1",
           "language": "kor",
           "sourceLanguage": "kor"
+        },
+        {
+          "version": "0.114.0",
+          "language": "kor",
+          "sourceLanguage": "kor"
         }
       ]
     },
@@ -8548,6 +9808,11 @@
         },
         {
           "version": "0.113.1",
+          "language": "kor",
+          "sourceLanguage": "kor"
+        },
+        {
+          "version": "0.114.0",
           "language": "kor",
           "sourceLanguage": "kor"
         }
@@ -8584,6 +9849,11 @@
           "version": "0.113.1",
           "language": "kor",
           "sourceLanguage": "kor"
+        },
+        {
+          "version": "0.114.0",
+          "language": "kor",
+          "sourceLanguage": "kor"
         }
       ]
     },
@@ -8613,6 +9883,11 @@
           "version": "0.113.1",
           "language": "kor",
           "sourceLanguage": "kor"
+        },
+        {
+          "version": "0.114.0",
+          "language": "kor",
+          "sourceLanguage": "kor"
         }
       ]
     },
@@ -8635,6 +9910,11 @@
         },
         {
           "version": "0.113.1",
+          "language": "kor",
+          "sourceLanguage": "kor"
+        },
+        {
+          "version": "0.114.0",
           "language": "kor",
           "sourceLanguage": "kor"
         }
@@ -8666,6 +9946,11 @@
           "version": "0.113.1",
           "language": "kor",
           "sourceLanguage": "kor"
+        },
+        {
+          "version": "0.114.0",
+          "language": "kor",
+          "sourceLanguage": "kor"
         }
       ]
     },
@@ -8688,6 +9973,11 @@
         },
         {
           "version": "0.113.1",
+          "language": "kor",
+          "sourceLanguage": "kor"
+        },
+        {
+          "version": "0.114.0",
           "language": "kor",
           "sourceLanguage": "kor"
         }
@@ -8714,6 +10004,11 @@
           "version": "0.113.1",
           "language": "kor",
           "sourceLanguage": "kor"
+        },
+        {
+          "version": "0.114.0",
+          "language": "kor",
+          "sourceLanguage": "kor"
         }
       ]
     },
@@ -8736,6 +10031,11 @@
         },
         {
           "version": "0.113.1",
+          "language": "kor",
+          "sourceLanguage": "kor"
+        },
+        {
+          "version": "0.114.0",
           "language": "kor",
           "sourceLanguage": "kor"
         }
@@ -8767,6 +10067,11 @@
           "version": "0.113.1",
           "language": "zhs",
           "sourceLanguage": "zhs"
+        },
+        {
+          "version": "0.114.0",
+          "language": "zhs",
+          "sourceLanguage": "zhs"
         }
       ]
     },
@@ -8796,6 +10101,11 @@
           "version": "0.113.1",
           "language": "zhs",
           "sourceLanguage": "zhs"
+        },
+        {
+          "version": "0.114.0",
+          "language": "zhs",
+          "sourceLanguage": "zhs"
         }
       ]
     },
@@ -8823,6 +10133,11 @@
         },
         {
           "version": "0.113.1",
+          "language": "zhs",
+          "sourceLanguage": "zhs"
+        },
+        {
+          "version": "0.114.0",
           "language": "zhs",
           "sourceLanguage": "zhs"
         }
@@ -8883,6 +10198,11 @@
           "version": "0.113.1",
           "language": "zhs",
           "sourceLanguage": "zhs"
+        },
+        {
+          "version": "0.114.0",
+          "language": "zhs",
+          "sourceLanguage": "zhs"
         }
       ]
     },
@@ -8931,6 +10251,11 @@
           "version": "0.113.1",
           "language": "zhs",
           "sourceLanguage": "zhs"
+        },
+        {
+          "version": "0.114.0",
+          "language": "zhs",
+          "sourceLanguage": "zhs"
         }
       ]
     },
@@ -8958,6 +10283,11 @@
         },
         {
           "version": "0.113.1",
+          "language": "zhs",
+          "sourceLanguage": "zhs"
+        },
+        {
+          "version": "0.114.0",
           "language": "zhs",
           "sourceLanguage": "zhs"
         }
@@ -9110,6 +10440,11 @@
           "version": "0.113.1",
           "language": "zhs",
           "sourceLanguage": "zhs"
+        },
+        {
+          "version": "0.114.0",
+          "language": "zhs",
+          "sourceLanguage": "zhs"
         }
       ]
     },
@@ -9206,6 +10541,11 @@
           "version": "0.113.1",
           "language": "zhs",
           "sourceLanguage": "zhs"
+        },
+        {
+          "version": "0.114.0",
+          "language": "zhs",
+          "sourceLanguage": "zhs"
         }
       ]
     },
@@ -9269,6 +10609,11 @@
           "version": "0.113.1",
           "language": "zhs",
           "sourceLanguage": "zhs"
+        },
+        {
+          "version": "0.114.0",
+          "language": "zhs",
+          "sourceLanguage": "zhs"
         }
       ]
     },
@@ -9291,6 +10636,11 @@
         },
         {
           "version": "0.113.1",
+          "language": "zhs",
+          "sourceLanguage": "zhs"
+        },
+        {
+          "version": "0.114.0",
           "language": "zhs",
           "sourceLanguage": "zhs"
         }
@@ -9317,6 +10667,11 @@
           "version": "0.113.1",
           "language": "zhs",
           "sourceLanguage": "zhs"
+        },
+        {
+          "version": "0.114.0",
+          "language": "zhs",
+          "sourceLanguage": "zhs"
         }
       ]
     },
@@ -9339,6 +10694,11 @@
         },
         {
           "version": "0.113.1",
+          "language": "zhs",
+          "sourceLanguage": "zhs"
+        },
+        {
+          "version": "0.114.0",
           "language": "zhs",
           "sourceLanguage": "zhs"
         }
@@ -9365,6 +10725,11 @@
           "version": "0.113.1",
           "language": "zhs",
           "sourceLanguage": "zhs"
+        },
+        {
+          "version": "0.114.0",
+          "language": "zhs",
+          "sourceLanguage": "zhs"
         }
       ]
     },
@@ -9387,6 +10752,11 @@
         },
         {
           "version": "0.113.1",
+          "language": "zhs",
+          "sourceLanguage": "zhs"
+        },
+        {
+          "version": "0.114.0",
           "language": "zhs",
           "sourceLanguage": "zhs"
         }
@@ -9413,6 +10783,11 @@
           "version": "0.113.1",
           "language": "zhs",
           "sourceLanguage": "zhs"
+        },
+        {
+          "version": "0.114.0",
+          "language": "zhs",
+          "sourceLanguage": "zhs"
         }
       ]
     },
@@ -9435,6 +10810,11 @@
         },
         {
           "version": "0.113.1",
+          "language": "zhs",
+          "sourceLanguage": "zhs"
+        },
+        {
+          "version": "0.114.0",
           "language": "zhs",
           "sourceLanguage": "zhs"
         }
@@ -9461,6 +10841,11 @@
           "version": "0.113.1",
           "language": "zhs",
           "sourceLanguage": "zhs"
+        },
+        {
+          "version": "0.114.0",
+          "language": "zhs",
+          "sourceLanguage": "zhs"
         }
       ]
     },
@@ -9483,6 +10868,11 @@
         },
         {
           "version": "0.113.1",
+          "language": "zhs",
+          "sourceLanguage": "zhs"
+        },
+        {
+          "version": "0.114.0",
           "language": "zhs",
           "sourceLanguage": "zhs"
         }
@@ -9514,6 +10904,11 @@
           "version": "0.113.1",
           "language": "zhs",
           "sourceLanguage": "zhs"
+        },
+        {
+          "version": "0.114.0",
+          "language": "zhs",
+          "sourceLanguage": "zhs"
         }
       ]
     },
@@ -9536,6 +10931,11 @@
         },
         {
           "version": "0.113.1",
+          "language": "zhs",
+          "sourceLanguage": "zhs"
+        },
+        {
+          "version": "0.114.0",
           "language": "zhs",
           "sourceLanguage": "zhs"
         }
@@ -9562,6 +10962,11 @@
           "version": "0.113.1",
           "language": "zhs",
           "sourceLanguage": "zhs"
+        },
+        {
+          "version": "0.114.0",
+          "language": "zhs",
+          "sourceLanguage": "zhs"
         }
       ]
     },
@@ -9584,6 +10989,11 @@
         },
         {
           "version": "0.113.1",
+          "language": "zhs",
+          "sourceLanguage": "zhs"
+        },
+        {
+          "version": "0.114.0",
           "language": "zhs",
           "sourceLanguage": "zhs"
         }
@@ -9610,6 +11020,11 @@
           "version": "0.113.1",
           "language": "zhs",
           "sourceLanguage": "zhs"
+        },
+        {
+          "version": "0.114.0",
+          "language": "zhs",
+          "sourceLanguage": "zhs"
         }
       ]
     },
@@ -9632,6 +11047,11 @@
         },
         {
           "version": "0.113.1",
+          "language": "zhs",
+          "sourceLanguage": "zhs"
+        },
+        {
+          "version": "0.114.0",
           "language": "zhs",
           "sourceLanguage": "zhs"
         }
@@ -9658,6 +11078,11 @@
           "version": "0.113.1",
           "language": "zhs",
           "sourceLanguage": "zhs"
+        },
+        {
+          "version": "0.114.0",
+          "language": "zhs",
+          "sourceLanguage": "zhs"
         }
       ]
     },
@@ -9682,6 +11107,11 @@
           "version": "0.113.1",
           "language": "zhs",
           "sourceLanguage": "zhs"
+        },
+        {
+          "version": "0.114.0",
+          "language": "zhs",
+          "sourceLanguage": "zhs"
         }
       ]
     },
@@ -9704,6 +11134,11 @@
         },
         {
           "version": "0.113.1",
+          "language": "zhs",
+          "sourceLanguage": "zhs"
+        },
+        {
+          "version": "0.114.0",
           "language": "zhs",
           "sourceLanguage": "zhs"
         }
@@ -9740,6 +11175,11 @@
           "version": "0.113.1",
           "language": "zhs",
           "sourceLanguage": "zhs"
+        },
+        {
+          "version": "0.114.0",
+          "language": "zhs",
+          "sourceLanguage": "zhs"
         }
       ]
     },
@@ -9769,6 +11209,11 @@
           "version": "0.113.1",
           "language": "zhs",
           "sourceLanguage": "zhs"
+        },
+        {
+          "version": "0.114.0",
+          "language": "zhs",
+          "sourceLanguage": "zhs"
         }
       ]
     },
@@ -9791,6 +11236,11 @@
         },
         {
           "version": "0.113.1",
+          "language": "zhs",
+          "sourceLanguage": "zhs"
+        },
+        {
+          "version": "0.114.0",
           "language": "zhs",
           "sourceLanguage": "zhs"
         }
@@ -9822,6 +11272,11 @@
           "version": "0.113.1",
           "language": "zhs",
           "sourceLanguage": "zhs"
+        },
+        {
+          "version": "0.114.0",
+          "language": "zhs",
+          "sourceLanguage": "zhs"
         }
       ]
     },
@@ -9844,6 +11299,11 @@
         },
         {
           "version": "0.113.1",
+          "language": "zhs",
+          "sourceLanguage": "zhs"
+        },
+        {
+          "version": "0.114.0",
           "language": "zhs",
           "sourceLanguage": "zhs"
         }
@@ -9870,6 +11330,11 @@
           "version": "0.113.1",
           "language": "zhs",
           "sourceLanguage": "zhs"
+        },
+        {
+          "version": "0.114.0",
+          "language": "zhs",
+          "sourceLanguage": "zhs"
         }
       ]
     },
@@ -9892,6 +11357,11 @@
         },
         {
           "version": "0.113.1",
+          "language": "zhs",
+          "sourceLanguage": "zhs"
+        },
+        {
+          "version": "0.114.0",
           "language": "zhs",
           "sourceLanguage": "zhs"
         }
@@ -9923,6 +11393,11 @@
           "version": "0.113.1",
           "language": "zht",
           "sourceLanguage": "zht"
+        },
+        {
+          "version": "0.114.0",
+          "language": "zht",
+          "sourceLanguage": "zht"
         }
       ]
     },
@@ -9952,6 +11427,11 @@
           "version": "0.113.1",
           "language": "zht",
           "sourceLanguage": "zht"
+        },
+        {
+          "version": "0.114.0",
+          "language": "zht",
+          "sourceLanguage": "zht"
         }
       ]
     },
@@ -9979,6 +11459,11 @@
         },
         {
           "version": "0.113.1",
+          "language": "zht",
+          "sourceLanguage": "zht"
+        },
+        {
+          "version": "0.114.0",
           "language": "zht",
           "sourceLanguage": "zht"
         }
@@ -10034,6 +11519,11 @@
           "version": "0.113.1",
           "language": "zht",
           "sourceLanguage": "zht"
+        },
+        {
+          "version": "0.114.0",
+          "language": "zht",
+          "sourceLanguage": "zht"
         }
       ]
     },
@@ -10082,6 +11572,11 @@
           "version": "0.113.1",
           "language": "zht",
           "sourceLanguage": "zht"
+        },
+        {
+          "version": "0.114.0",
+          "language": "zht",
+          "sourceLanguage": "zht"
         }
       ]
     },
@@ -10109,6 +11604,11 @@
         },
         {
           "version": "0.113.1",
+          "language": "zht",
+          "sourceLanguage": "zht"
+        },
+        {
+          "version": "0.114.0",
           "language": "zht",
           "sourceLanguage": "zht"
         }
@@ -10256,6 +11756,11 @@
           "version": "0.113.1",
           "language": "zht",
           "sourceLanguage": "zht"
+        },
+        {
+          "version": "0.114.0",
+          "language": "zht",
+          "sourceLanguage": "zht"
         }
       ]
     },
@@ -10347,6 +11852,11 @@
           "version": "0.113.1",
           "language": "zht",
           "sourceLanguage": "zht"
+        },
+        {
+          "version": "0.114.0",
+          "language": "zht",
+          "sourceLanguage": "zht"
         }
       ]
     },
@@ -10379,6 +11889,11 @@
         },
         {
           "version": "0.113.1",
+          "language": "zht",
+          "sourceLanguage": "zht"
+        },
+        {
+          "version": "0.114.0",
           "language": "zht",
           "sourceLanguage": "zht"
         }
@@ -10415,6 +11930,11 @@
           "version": "0.113.1",
           "language": "zht",
           "sourceLanguage": "zht"
+        },
+        {
+          "version": "0.114.0",
+          "language": "zht",
+          "sourceLanguage": "zht"
         }
       ]
     },
@@ -10437,6 +11957,11 @@
         },
         {
           "version": "0.113.1",
+          "language": "zht",
+          "sourceLanguage": "zht"
+        },
+        {
+          "version": "0.114.0",
           "language": "zht",
           "sourceLanguage": "zht"
         }
@@ -10463,6 +11988,11 @@
           "version": "0.113.1",
           "language": "zht",
           "sourceLanguage": "zht"
+        },
+        {
+          "version": "0.114.0",
+          "language": "zht",
+          "sourceLanguage": "zht"
         }
       ]
     },
@@ -10485,6 +12015,11 @@
         },
         {
           "version": "0.113.1",
+          "language": "zht",
+          "sourceLanguage": "zht"
+        },
+        {
+          "version": "0.114.0",
           "language": "zht",
           "sourceLanguage": "zht"
         }
@@ -10511,6 +12046,11 @@
           "version": "0.113.1",
           "language": "zht",
           "sourceLanguage": "zht"
+        },
+        {
+          "version": "0.114.0",
+          "language": "zht",
+          "sourceLanguage": "zht"
         }
       ]
     },
@@ -10533,6 +12073,11 @@
         },
         {
           "version": "0.113.1",
+          "language": "zht",
+          "sourceLanguage": "zht"
+        },
+        {
+          "version": "0.114.0",
           "language": "zht",
           "sourceLanguage": "zht"
         }
@@ -10559,6 +12104,11 @@
           "version": "0.113.1",
           "language": "zht",
           "sourceLanguage": "zht"
+        },
+        {
+          "version": "0.114.0",
+          "language": "zht",
+          "sourceLanguage": "zht"
         }
       ]
     },
@@ -10581,6 +12131,11 @@
         },
         {
           "version": "0.113.1",
+          "language": "zht",
+          "sourceLanguage": "zht"
+        },
+        {
+          "version": "0.114.0",
           "language": "zht",
           "sourceLanguage": "zht"
         }
@@ -10631,6 +12186,11 @@
           "version": "0.113.1",
           "language": "zht",
           "sourceLanguage": "zht"
+        },
+        {
+          "version": "0.114.0",
+          "language": "zht",
+          "sourceLanguage": "zht"
         }
       ]
     },
@@ -10660,6 +12220,11 @@
           "version": "0.113.1",
           "language": "zht",
           "sourceLanguage": "zht"
+        },
+        {
+          "version": "0.114.0",
+          "language": "zht",
+          "sourceLanguage": "zht"
         }
       ]
     },
@@ -10682,6 +12247,11 @@
         },
         {
           "version": "0.113.1",
+          "language": "zht",
+          "sourceLanguage": "zht"
+        },
+        {
+          "version": "0.114.0",
           "language": "zht",
           "sourceLanguage": "zht"
         }
@@ -10708,6 +12278,11 @@
           "version": "0.113.1",
           "language": "zht",
           "sourceLanguage": "zht"
+        },
+        {
+          "version": "0.114.0",
+          "language": "zht",
+          "sourceLanguage": "zht"
         }
       ]
     },
@@ -10730,6 +12305,11 @@
         },
         {
           "version": "0.113.1",
+          "language": "zht",
+          "sourceLanguage": "zht"
+        },
+        {
+          "version": "0.114.0",
           "language": "zht",
           "sourceLanguage": "zht"
         }
@@ -10756,6 +12336,11 @@
           "version": "0.113.1",
           "language": "zht",
           "sourceLanguage": "zht"
+        },
+        {
+          "version": "0.114.0",
+          "language": "zht",
+          "sourceLanguage": "zht"
         }
       ]
     },
@@ -10778,6 +12363,11 @@
         },
         {
           "version": "0.113.1",
+          "language": "zht",
+          "sourceLanguage": "zht"
+        },
+        {
+          "version": "0.114.0",
           "language": "zht",
           "sourceLanguage": "zht"
         }
@@ -10804,6 +12394,11 @@
           "version": "0.113.1",
           "language": "zht",
           "sourceLanguage": "zht"
+        },
+        {
+          "version": "0.114.0",
+          "language": "zht",
+          "sourceLanguage": "zht"
         }
       ]
     },
@@ -10828,6 +12423,11 @@
           "version": "0.113.1",
           "language": "zht",
           "sourceLanguage": "zht"
+        },
+        {
+          "version": "0.114.0",
+          "language": "zht",
+          "sourceLanguage": "zht"
         }
       ]
     },
@@ -10850,6 +12450,11 @@
         },
         {
           "version": "0.113.1",
+          "language": "zht",
+          "sourceLanguage": "zht"
+        },
+        {
+          "version": "0.114.0",
           "language": "zht",
           "sourceLanguage": "zht"
         }
@@ -10886,6 +12491,11 @@
           "version": "0.113.1",
           "language": "zht",
           "sourceLanguage": "zht"
+        },
+        {
+          "version": "0.114.0",
+          "language": "zht",
+          "sourceLanguage": "zht"
         }
       ]
     },
@@ -10915,6 +12525,11 @@
           "version": "0.113.1",
           "language": "zht",
           "sourceLanguage": "zht"
+        },
+        {
+          "version": "0.114.0",
+          "language": "zht",
+          "sourceLanguage": "zht"
         }
       ]
     },
@@ -10937,6 +12552,11 @@
         },
         {
           "version": "0.113.1",
+          "language": "zht",
+          "sourceLanguage": "zht"
+        },
+        {
+          "version": "0.114.0",
           "language": "zht",
           "sourceLanguage": "zht"
         }
@@ -10968,6 +12588,11 @@
           "version": "0.113.1",
           "language": "zht",
           "sourceLanguage": "zht"
+        },
+        {
+          "version": "0.114.0",
+          "language": "zht",
+          "sourceLanguage": "zht"
         }
       ]
     },
@@ -10990,6 +12615,11 @@
         },
         {
           "version": "0.113.1",
+          "language": "zht",
+          "sourceLanguage": "zht"
+        },
+        {
+          "version": "0.114.0",
           "language": "zht",
           "sourceLanguage": "zht"
         }
@@ -11016,6 +12646,11 @@
           "version": "0.113.1",
           "language": "zht",
           "sourceLanguage": "zht"
+        },
+        {
+          "version": "0.114.0",
+          "language": "zht",
+          "sourceLanguage": "zht"
         }
       ]
     },
@@ -11038,6 +12673,11 @@
         },
         {
           "version": "0.113.1",
+          "language": "zht",
+          "sourceLanguage": "zht"
+        },
+        {
+          "version": "0.114.0",
           "language": "zht",
           "sourceLanguage": "zht"
         }
@@ -11064,6 +12704,11 @@
           "version": "0.113.1",
           "language": "jpn",
           "sourceLanguage": "jpn"
+        },
+        {
+          "version": "0.114.0",
+          "language": "jpn",
+          "sourceLanguage": "jpn"
         }
       ]
     },
@@ -11088,6 +12733,11 @@
           "version": "0.113.1",
           "language": "jpn",
           "sourceLanguage": "jpn"
+        },
+        {
+          "version": "0.114.0",
+          "language": "jpn",
+          "sourceLanguage": "jpn"
         }
       ]
     },
@@ -11105,6 +12755,11 @@
       "origins": [
         {
           "version": "0.113.1",
+          "language": "jpn",
+          "sourceLanguage": "jpn"
+        },
+        {
+          "version": "0.114.0",
           "language": "jpn",
           "sourceLanguage": "jpn"
         }
@@ -11145,6 +12800,11 @@
           "version": "0.113.1",
           "language": "jpn",
           "sourceLanguage": "jpn"
+        },
+        {
+          "version": "0.114.0",
+          "language": "jpn",
+          "sourceLanguage": "jpn"
         }
       ]
     },
@@ -11167,6 +12827,11 @@
       "origins": [
         {
           "version": "0.113.1",
+          "language": "jpn",
+          "sourceLanguage": "jpn"
+        },
+        {
+          "version": "0.114.0",
           "language": "jpn",
           "sourceLanguage": "jpn"
         }
@@ -11205,6 +12870,11 @@
       "origins": [
         {
           "version": "0.113.1",
+          "language": "jpn",
+          "sourceLanguage": "jpn"
+        },
+        {
+          "version": "0.114.0",
           "language": "jpn",
           "sourceLanguage": "jpn"
         }
@@ -11283,6 +12953,11 @@
           "version": "0.113.1",
           "language": "jpn",
           "sourceLanguage": "jpn"
+        },
+        {
+          "version": "0.114.0",
+          "language": "jpn",
+          "sourceLanguage": "jpn"
         }
       ]
     },
@@ -11300,6 +12975,11 @@
       "origins": [
         {
           "version": "0.113.1",
+          "language": "jpn",
+          "sourceLanguage": "jpn"
+        },
+        {
+          "version": "0.114.0",
           "language": "jpn",
           "sourceLanguage": "jpn"
         }
@@ -11321,6 +13001,11 @@
           "version": "0.113.1",
           "language": "jpn",
           "sourceLanguage": "jpn"
+        },
+        {
+          "version": "0.114.0",
+          "language": "jpn",
+          "sourceLanguage": "jpn"
         }
       ]
     },
@@ -11338,6 +13023,11 @@
       "origins": [
         {
           "version": "0.113.1",
+          "language": "jpn",
+          "sourceLanguage": "jpn"
+        },
+        {
+          "version": "0.114.0",
           "language": "jpn",
           "sourceLanguage": "jpn"
         }
@@ -11407,6 +13097,11 @@
           "version": "0.113.1",
           "language": "kor",
           "sourceLanguage": "kor"
+        },
+        {
+          "version": "0.114.0",
+          "language": "kor",
+          "sourceLanguage": "kor"
         }
       ]
     },
@@ -11434,6 +13129,11 @@
       "origins": [
         {
           "version": "0.113.1",
+          "language": "zhs",
+          "sourceLanguage": "zhs"
+        },
+        {
+          "version": "0.114.0",
           "language": "zhs",
           "sourceLanguage": "zhs"
         }
@@ -11511,6 +13211,2129 @@
       "origins": [
         {
           "version": "0.113.1",
+          "language": "zht",
+          "sourceLanguage": "zht"
+        }
+      ]
+    },
+    {
+      "table": "cards",
+      "key": "KI_VERSE.description",
+      "sha256": "7ebec021c9b2a020014ce98f7155e81d53ddff3c22583c7baac02ce94605bf44",
+      "spans": [
+        {
+          "start": 43,
+          "length": 3,
+          "melody": 0
+        },
+        {
+          "start": 52,
+          "length": 3,
+          "melody": 1
+        }
+      ],
+      "origins": [
+        {
+          "version": "0.114.0",
+          "language": "eng",
+          "sourceLanguage": "eng"
+        },
+        {
+          "version": "0.114.0",
+          "language": "fra",
+          "sourceLanguage": "eng"
+        },
+        {
+          "version": "0.114.0",
+          "language": "esp",
+          "sourceLanguage": "eng"
+        }
+      ]
+    },
+    {
+      "table": "cards",
+      "key": "TUNE.description",
+      "sha256": "b7eeee0948ff65380271ebbcaf931bd4d238a9e4e2d4231f478cbf7e914a48bc",
+      "spans": [
+        {
+          "start": 26,
+          "length": 2,
+          "melody": 2
+        }
+      ],
+      "origins": [
+        {
+          "version": "0.114.0",
+          "language": "eng",
+          "sourceLanguage": "eng"
+        },
+        {
+          "version": "0.114.0",
+          "language": "esp",
+          "sourceLanguage": "eng"
+        }
+      ]
+    },
+    {
+      "table": "cards",
+      "key": "WAH_SYMPHONY.description",
+      "sha256": "bca983c90e39ccdb0c0ef4e36e5a10227730c7ae08e5dba13d0615165fabd812",
+      "spans": [
+        {
+          "start": 130,
+          "length": 3,
+          "melody": 1
+        },
+        {
+          "start": 139,
+          "length": 2,
+          "melody": 2
+        }
+      ],
+      "origins": [
+        {
+          "version": "0.114.0",
+          "language": "eng",
+          "sourceLanguage": "eng"
+        },
+        {
+          "version": "0.114.0",
+          "language": "fra",
+          "sourceLanguage": "eng"
+        },
+        {
+          "version": "0.114.0",
+          "language": "esp",
+          "sourceLanguage": "eng"
+        }
+      ]
+    },
+    {
+      "table": "powers",
+      "key": "KI_VERSE_POWER.description",
+      "sha256": "cc8155f4988750e01ec174d166afe2327c3c302ec622cc85e23e4b5f0986a209",
+      "spans": [
+        {
+          "start": 10,
+          "length": 3,
+          "melody": 0
+        },
+        {
+          "start": 19,
+          "length": 3,
+          "melody": 1
+        }
+      ],
+      "origins": [
+        {
+          "version": "0.114.0",
+          "language": "eng",
+          "sourceLanguage": "eng"
+        },
+        {
+          "version": "0.114.0",
+          "language": "fra",
+          "sourceLanguage": "eng"
+        },
+        {
+          "version": "0.114.0",
+          "language": "esp",
+          "sourceLanguage": "eng"
+        }
+      ]
+    },
+    {
+      "table": "powers",
+      "key": "KI_VERSE_POWER.smartDescription",
+      "sha256": "fde8fcb371e006a33601b373228067c418ff598536e7bd55fbdc14a398fb87f2",
+      "spans": [
+        {
+          "start": 43,
+          "length": 3,
+          "melody": 0
+        },
+        {
+          "start": 52,
+          "length": 3,
+          "melody": 1
+        }
+      ],
+      "origins": [
+        {
+          "version": "0.114.0",
+          "language": "eng",
+          "sourceLanguage": "eng"
+        },
+        {
+          "version": "0.114.0",
+          "language": "fra",
+          "sourceLanguage": "eng"
+        },
+        {
+          "version": "0.114.0",
+          "language": "esp",
+          "sourceLanguage": "eng"
+        }
+      ]
+    },
+    {
+      "table": "powers",
+      "key": "SONG_PATH_POWER.description",
+      "sha256": "d7e1a84800b876c44570ba960e35fa98eb9f8c82ae154536903a06bcf60be109",
+      "spans": [
+        {
+          "start": 26,
+          "length": 3,
+          "melody": 1
+        }
+      ],
+      "origins": [
+        {
+          "version": "0.114.0",
+          "language": "eng",
+          "sourceLanguage": "eng"
+        },
+        {
+          "version": "0.114.0",
+          "language": "esp",
+          "sourceLanguage": "eng"
+        }
+      ]
+    },
+    {
+      "table": "powers",
+      "key": "TUNE_POWER.description",
+      "sha256": "ad9f54f6e9984963997b53e62c8884f516eeec42da6c007505d7df185f8fb2cd",
+      "spans": [
+        {
+          "start": 26,
+          "length": 2,
+          "melody": 2
+        }
+      ],
+      "origins": [
+        {
+          "version": "0.114.0",
+          "language": "eng",
+          "sourceLanguage": "eng"
+        },
+        {
+          "version": "0.114.0",
+          "language": "esp",
+          "sourceLanguage": "eng"
+        }
+      ]
+    },
+    {
+      "table": "powers",
+      "key": "TUNE_POWER.smartDescription",
+      "sha256": "ab9a9cecbca7e87a99e730e4a8c13a67d368871f31a0d87a37ec3ad8070470c2",
+      "spans": [
+        {
+          "start": 26,
+          "length": 2,
+          "melody": 2
+        }
+      ],
+      "origins": [
+        {
+          "version": "0.114.0",
+          "language": "eng",
+          "sourceLanguage": "eng"
+        },
+        {
+          "version": "0.114.0",
+          "language": "esp",
+          "sourceLanguage": "eng"
+        }
+      ]
+    },
+    {
+      "table": "powers",
+      "key": "VIOLENT_CHORD_POWER.description",
+      "sha256": "6cc0184270cb885089f7e47bacffebfd48207402ab005c42fe997851bb5de9ce",
+      "spans": [
+        {
+          "start": 26,
+          "length": 3,
+          "melody": 0
+        }
+      ],
+      "origins": [
+        {
+          "version": "0.114.0",
+          "language": "eng",
+          "sourceLanguage": "eng"
+        },
+        {
+          "version": "0.114.0",
+          "language": "esp",
+          "sourceLanguage": "eng"
+        }
+      ]
+    },
+    {
+      "table": "cards",
+      "key": "KI_VERSE.description",
+      "sha256": "50b6abac25d22e306af76a812fcedece30d9eb45a146b00160b7b9a042efae16",
+      "spans": [
+        {
+          "start": 14,
+          "length": 2,
+          "melody": 0
+        },
+        {
+          "start": 19,
+          "length": 2,
+          "melody": 1
+        }
+      ],
+      "origins": [
+        {
+          "version": "0.114.0",
+          "language": "jpn",
+          "sourceLanguage": "jpn"
+        }
+      ]
+    },
+    {
+      "table": "cards",
+      "key": "TUNE.description",
+      "sha256": "c2acbf82712c1393a874e57cb5784abf0beb4b3f19784869a6294c8c4cbc00cb",
+      "spans": [
+        {
+          "start": 6,
+          "length": 1,
+          "melody": 2
+        }
+      ],
+      "origins": [
+        {
+          "version": "0.114.0",
+          "language": "jpn",
+          "sourceLanguage": "jpn"
+        }
+      ]
+    },
+    {
+      "table": "cards",
+      "key": "WAH_SYMPHONY.description",
+      "sha256": "707c34dae929a63d1a61c1c5484b1b02d4884e5663cc4ef71c7e681d6d0e8176",
+      "spans": [
+        {
+          "start": 52,
+          "length": 2,
+          "melody": 1
+        },
+        {
+          "start": 57,
+          "length": 1,
+          "melody": 2
+        }
+      ],
+      "origins": [
+        {
+          "version": "0.114.0",
+          "language": "jpn",
+          "sourceLanguage": "jpn"
+        }
+      ]
+    },
+    {
+      "table": "powers",
+      "key": "KI_VERSE_POWER.description",
+      "sha256": "7486dbb48b8b953ddd3b397abebe5d4bfef18079ea953891476abd92de4f1811",
+      "spans": [
+        {
+          "start": 14,
+          "length": 2,
+          "melody": 0
+        },
+        {
+          "start": 19,
+          "length": 2,
+          "melody": 1
+        }
+      ],
+      "origins": [
+        {
+          "version": "0.114.0",
+          "language": "jpn",
+          "sourceLanguage": "jpn"
+        }
+      ]
+    },
+    {
+      "table": "powers",
+      "key": "KI_VERSE_POWER.smartDescription",
+      "sha256": "6d7ac1fcbd2f7ba53476c57ea5bcd0cae5258a14098423c3c442915aafb51963",
+      "spans": [
+        {
+          "start": 14,
+          "length": 2,
+          "melody": 0
+        },
+        {
+          "start": 19,
+          "length": 2,
+          "melody": 1
+        }
+      ],
+      "origins": [
+        {
+          "version": "0.114.0",
+          "language": "jpn",
+          "sourceLanguage": "jpn"
+        }
+      ]
+    },
+    {
+      "table": "powers",
+      "key": "SONG_PATH_POWER.description",
+      "sha256": "f130d717af752b4bb53c04f6a067f5ecc253bb4bf1fe45ab0fb33c3685fdbe70",
+      "spans": [
+        {
+          "start": 6,
+          "length": 2,
+          "melody": 1
+        }
+      ],
+      "origins": [
+        {
+          "version": "0.114.0",
+          "language": "jpn",
+          "sourceLanguage": "jpn"
+        }
+      ]
+    },
+    {
+      "table": "powers",
+      "key": "TUNE_POWER.description",
+      "sha256": "e2130baada453c5723b6a89fa41fe059a2ad8699d66f04a9b8e35422082c6ff5",
+      "spans": [
+        {
+          "start": 6,
+          "length": 1,
+          "melody": 2
+        }
+      ],
+      "origins": [
+        {
+          "version": "0.114.0",
+          "language": "jpn",
+          "sourceLanguage": "jpn"
+        }
+      ]
+    },
+    {
+      "table": "powers",
+      "key": "TUNE_POWER.smartDescription",
+      "sha256": "63aaa6f29eed4286878df98cb52c02da0cb6e61a43ef1a250741c3a31c8ec979",
+      "spans": [
+        {
+          "start": 6,
+          "length": 1,
+          "melody": 2
+        }
+      ],
+      "origins": [
+        {
+          "version": "0.114.0",
+          "language": "jpn",
+          "sourceLanguage": "jpn"
+        }
+      ]
+    },
+    {
+      "table": "powers",
+      "key": "VIOLENT_CHORD_POWER.description",
+      "sha256": "7dcaa852a8ef0519ee6126180da843062675fbd98d5af7fe30afa85379b2baf4",
+      "spans": [
+        {
+          "start": 6,
+          "length": 2,
+          "melody": 0
+        }
+      ],
+      "origins": [
+        {
+          "version": "0.114.0",
+          "language": "jpn",
+          "sourceLanguage": "jpn"
+        }
+      ]
+    },
+    {
+      "table": "cards",
+      "key": "KI_VERSE.description",
+      "sha256": "109962707f7f310b2acb0a454769d6897842464c1eeee7b1263df9d74cd4a9b9",
+      "spans": [
+        {
+          "start": 54,
+          "length": 2,
+          "melody": 0
+        },
+        {
+          "start": 65,
+          "length": 3,
+          "melody": 1
+        }
+      ],
+      "origins": [
+        {
+          "version": "0.114.0",
+          "language": "deu",
+          "sourceLanguage": "deu"
+        }
+      ]
+    },
+    {
+      "table": "cards",
+      "key": "TUNE.description",
+      "sha256": "3dd80fe043d699d1dc21a88a2478addf32197a845ff6d5ce39deddf56e53e7ac",
+      "spans": [
+        {
+          "start": 25,
+          "length": 2,
+          "melody": 2
+        }
+      ],
+      "origins": [
+        {
+          "version": "0.114.0",
+          "language": "deu",
+          "sourceLanguage": "deu"
+        }
+      ]
+    },
+    {
+      "table": "cards",
+      "key": "WAH_SYMPHONY.description",
+      "sha256": "517c7f76c76763a741147d5e79e5d25e7b44e6a781e2f0003848707049af3b6e",
+      "spans": [
+        {
+          "start": 127,
+          "length": 3,
+          "melody": 1
+        },
+        {
+          "start": 138,
+          "length": 2,
+          "melody": 2
+        }
+      ],
+      "origins": [
+        {
+          "version": "0.114.0",
+          "language": "deu",
+          "sourceLanguage": "deu"
+        }
+      ]
+    },
+    {
+      "table": "powers",
+      "key": "KI_VERSE_POWER.description",
+      "sha256": "19ac208da711aecefd9bc97adb092f86e2627a76876ced74c81f10b41d359561",
+      "spans": [
+        {
+          "start": 13,
+          "length": 2,
+          "melody": 0
+        },
+        {
+          "start": 24,
+          "length": 3,
+          "melody": 1
+        }
+      ],
+      "origins": [
+        {
+          "version": "0.114.0",
+          "language": "deu",
+          "sourceLanguage": "deu"
+        }
+      ]
+    },
+    {
+      "table": "powers",
+      "key": "KI_VERSE_POWER.smartDescription",
+      "sha256": "11baba2f8b0dba1428e8eb56abd7099ff22b0acce651af9e17acbb9efda9a720",
+      "spans": [
+        {
+          "start": 55,
+          "length": 2,
+          "melody": 0
+        },
+        {
+          "start": 66,
+          "length": 3,
+          "melody": 1
+        }
+      ],
+      "origins": [
+        {
+          "version": "0.114.0",
+          "language": "deu",
+          "sourceLanguage": "deu"
+        }
+      ]
+    },
+    {
+      "table": "powers",
+      "key": "SONG_PATH_POWER.description",
+      "sha256": "b910b38e50e64fe957ddc3a67f868a5288d44d1c6b2201183f801a8193e52cf9",
+      "spans": [
+        {
+          "start": 25,
+          "length": 3,
+          "melody": 1
+        }
+      ],
+      "origins": [
+        {
+          "version": "0.114.0",
+          "language": "deu",
+          "sourceLanguage": "deu"
+        }
+      ]
+    },
+    {
+      "table": "powers",
+      "key": "TUNE_POWER.description",
+      "sha256": "8bd23b1776f1b73f8adcc4ce54acef23097f5a51506755bd1c98e98b2f00877c",
+      "spans": [
+        {
+          "start": 25,
+          "length": 2,
+          "melody": 2
+        }
+      ],
+      "origins": [
+        {
+          "version": "0.114.0",
+          "language": "deu",
+          "sourceLanguage": "deu"
+        }
+      ]
+    },
+    {
+      "table": "powers",
+      "key": "TUNE_POWER.smartDescription",
+      "sha256": "5be19b8624f1f7657107f92e9f4cf6d4870760d63e13f449d199d51dc8a906a9",
+      "spans": [
+        {
+          "start": 25,
+          "length": 2,
+          "melody": 2
+        }
+      ],
+      "origins": [
+        {
+          "version": "0.114.0",
+          "language": "deu",
+          "sourceLanguage": "deu"
+        }
+      ]
+    },
+    {
+      "table": "powers",
+      "key": "VIOLENT_CHORD_POWER.description",
+      "sha256": "09895d9771a3452e43397867b7d46fe154f16086e39fa50b2c300d5e6efb9094",
+      "spans": [
+        {
+          "start": 25,
+          "length": 2,
+          "melody": 0
+        }
+      ],
+      "origins": [
+        {
+          "version": "0.114.0",
+          "language": "deu",
+          "sourceLanguage": "deu"
+        }
+      ]
+    },
+    {
+      "table": "cards",
+      "key": "CHO_CHORUS.title",
+      "sha256": "2b907dc7df555780cf2107abc0b733607fb84b8247d4c7963e614df633990ac2",
+      "spans": [
+        {
+          "start": 0,
+          "length": 3,
+          "melody": 1
+        }
+      ],
+      "origins": [
+        {
+          "version": "0.114.0",
+          "language": "deu",
+          "sourceLanguage": "deu"
+        }
+      ]
+    },
+    {
+      "table": "cards",
+      "key": "CHO_READY.title",
+      "sha256": "44e9b4604a658741e8f4a29f84d44225fac8622968c168354506afc4fd5b50aa",
+      "spans": [
+        {
+          "start": 0,
+          "length": 3,
+          "melody": 1
+        }
+      ],
+      "origins": [
+        {
+          "version": "0.114.0",
+          "language": "deu",
+          "sourceLanguage": "deu"
+        }
+      ]
+    },
+    {
+      "table": "cards",
+      "key": "KI_HOP.title",
+      "sha256": "bf4475e735a88757ed9a110f2f16c62f2e3af93929e7864e4cf77c407b186f63",
+      "spans": [
+        {
+          "start": 0,
+          "length": 2,
+          "melody": 2
+        }
+      ],
+      "origins": [
+        {
+          "version": "0.114.0",
+          "language": "deu",
+          "sourceLanguage": "deu"
+        }
+      ]
+    },
+    {
+      "table": "cards",
+      "key": "TUNE.description",
+      "sha256": "e430272a43b7c0729983e612807642eafa39cf9f7efead589c1bd85bda089ba3",
+      "spans": [
+        {
+          "start": 38,
+          "length": 2,
+          "melody": 2
+        }
+      ],
+      "origins": [
+        {
+          "version": "0.114.0",
+          "language": "fra",
+          "sourceLanguage": "fra"
+        }
+      ]
+    },
+    {
+      "table": "powers",
+      "key": "SONG_PATH_POWER.description",
+      "sha256": "20ec4530dccba0c308ee2e45baba796a40613d9bcf2ac685d043e7ac90e0fa7f",
+      "spans": [
+        {
+          "start": 38,
+          "length": 3,
+          "melody": 1
+        }
+      ],
+      "origins": [
+        {
+          "version": "0.114.0",
+          "language": "fra",
+          "sourceLanguage": "fra"
+        }
+      ]
+    },
+    {
+      "table": "powers",
+      "key": "TUNE_POWER.description",
+      "sha256": "d3c95b2d6f5dd8f949be00f3b0a6a86e7115abfd5b962856c6b8bb7f46c91b42",
+      "spans": [
+        {
+          "start": 38,
+          "length": 2,
+          "melody": 2
+        }
+      ],
+      "origins": [
+        {
+          "version": "0.114.0",
+          "language": "fra",
+          "sourceLanguage": "fra"
+        }
+      ]
+    },
+    {
+      "table": "powers",
+      "key": "TUNE_POWER.smartDescription",
+      "sha256": "3a320cf3caccb54cec1fefda15c053466041ed1bd3444387caf19c27ce97181b",
+      "spans": [
+        {
+          "start": 38,
+          "length": 2,
+          "melody": 2
+        }
+      ],
+      "origins": [
+        {
+          "version": "0.114.0",
+          "language": "fra",
+          "sourceLanguage": "fra"
+        }
+      ]
+    },
+    {
+      "table": "powers",
+      "key": "VIOLENT_CHORD_POWER.description",
+      "sha256": "ababc2856872a0c6bc9e4eeb9cb0ca70a984c395c255b32578ccb903ce9e28b0",
+      "spans": [
+        {
+          "start": 38,
+          "length": 3,
+          "melody": 0
+        }
+      ],
+      "origins": [
+        {
+          "version": "0.114.0",
+          "language": "fra",
+          "sourceLanguage": "fra"
+        }
+      ]
+    },
+    {
+      "table": "cards",
+      "key": "KI_REST.description",
+      "sha256": "88557bf62cf489eed440aee1068c16ca9beff8b4eaf6ffc6d0706e6bbe5cce7e",
+      "spans": [
+        {
+          "start": 82,
+          "length": 3,
+          "melody": 0
+        },
+        {
+          "start": 113,
+          "length": 3,
+          "melody": 1
+        }
+      ],
+      "origins": [
+        {
+          "version": "0.114.0",
+          "language": "esp",
+          "sourceLanguage": "esp"
+        }
+      ]
+    },
+    {
+      "table": "cards",
+      "key": "SONG_PATH.description",
+      "sha256": "de02f271469d01cbbdc0626ac2dcc089f6a60463dc262d0e3ee447873d5e91a8",
+      "spans": [
+        {
+          "start": 49,
+          "length": 3,
+          "melody": 1
+        }
+      ],
+      "origins": [
+        {
+          "version": "0.114.0",
+          "language": "esp",
+          "sourceLanguage": "esp"
+        }
+      ]
+    },
+    {
+      "table": "cards",
+      "key": "VIOLENT_CHORD.description",
+      "sha256": "d336efe5ef12f126928e6439100a4f751619b2c145c885dbae32bbee76d925da",
+      "spans": [
+        {
+          "start": 40,
+          "length": 3,
+          "melody": 0
+        }
+      ],
+      "origins": [
+        {
+          "version": "0.114.0",
+          "language": "esp",
+          "sourceLanguage": "esp"
+        }
+      ]
+    },
+    {
+      "table": "powers",
+      "key": "SONG_PATH_POWER.smartDescription",
+      "sha256": "aa50bf1b0504d8fb9c7385fb287c4c17e89ff79ebf46b4e32f9044965273ac63",
+      "spans": [
+        {
+          "start": 40,
+          "length": 3,
+          "melody": 1
+        }
+      ],
+      "origins": [
+        {
+          "version": "0.114.0",
+          "language": "esp",
+          "sourceLanguage": "esp"
+        }
+      ]
+    },
+    {
+      "table": "powers",
+      "key": "VIOLENT_CHORD_POWER.smartDescription",
+      "sha256": "0f0c9a8ce39519b39f27dbb66b601e0cf860f223c81b4b03eba6d51404910af8",
+      "spans": [
+        {
+          "start": 40,
+          "length": 3,
+          "melody": 0
+        }
+      ],
+      "origins": [
+        {
+          "version": "0.114.0",
+          "language": "esp",
+          "sourceLanguage": "esp"
+        }
+      ]
+    },
+    {
+      "table": "potions",
+      "key": "BOTTLED_SONG.description",
+      "sha256": "e05a910b8fb3f1f4ff44fc1707192f237abe9aa7e4dc3511f38fca5e397153b2",
+      "spans": [
+        {
+          "start": 19,
+          "length": 3,
+          "melody": 0
+        },
+        {
+          "start": 26,
+          "length": 3,
+          "melody": 1
+        },
+        {
+          "start": 34,
+          "length": 2,
+          "melody": 2
+        }
+      ],
+      "origins": [
+        {
+          "version": "0.114.0",
+          "language": "esp",
+          "sourceLanguage": "esp"
+        }
+      ]
+    },
+    {
+      "table": "cards",
+      "key": "CHO_READY.title",
+      "sha256": "c7a9d5eaaf60b13c00e22d263585dcab1b7d0493ef69c13710760c81c90632b9",
+      "spans": [
+        {
+          "start": 9,
+          "length": 3,
+          "melody": 1
+        }
+      ],
+      "origins": [
+        {
+          "version": "0.114.0",
+          "language": "esp",
+          "sourceLanguage": "esp"
+        }
+      ]
+    },
+    {
+      "table": "cards",
+      "key": "CHO_CHORUS.description",
+      "sha256": "d816040a8077022f1998e213b7849b39c29c425ddbdef5aa9e3049e4ddc37660",
+      "spans": [
+        {
+          "start": 68,
+          "length": 2,
+          "melody": 0
+        },
+        {
+          "start": 75,
+          "length": 2,
+          "melody": 2
+        }
+      ],
+      "origins": [
+        {
+          "version": "0.114.0",
+          "language": "rus",
+          "sourceLanguage": "rus"
+        }
+      ]
+    },
+    {
+      "table": "cards",
+      "key": "CHO_LIMBS.description",
+      "sha256": "070c35ce3c25003f3d2c07f26103d26bc933ef5e7ee0f0d0c5cbc8e4d6bd1ad9",
+      "spans": [
+        {
+          "start": 129,
+          "length": 2,
+          "melody": 0
+        },
+        {
+          "start": 157,
+          "length": 2,
+          "melody": 2
+        }
+      ],
+      "origins": [
+        {
+          "version": "0.114.0",
+          "language": "rus",
+          "sourceLanguage": "rus"
+        }
+      ]
+    },
+    {
+      "table": "cards",
+      "key": "KI_REST.description",
+      "sha256": "e5918c090f77893a457dee0afc7cd130e12a7cfd02a3599e1ed8135a6bb48ba8",
+      "spans": [
+        {
+          "start": 150,
+          "length": 2,
+          "melody": 0
+        },
+        {
+          "start": 178,
+          "length": 2,
+          "melody": 1
+        }
+      ],
+      "origins": [
+        {
+          "version": "0.114.0",
+          "language": "rus",
+          "sourceLanguage": "rus"
+        }
+      ]
+    },
+    {
+      "table": "cards",
+      "key": "KI_VERSE.description",
+      "sha256": "72fd32854103765b72ed741929a235c747a44712444e7a71b7ba6d9240e2f180",
+      "spans": [
+        {
+          "start": 106,
+          "length": 2,
+          "melody": 0
+        },
+        {
+          "start": 115,
+          "length": 2,
+          "melody": 1
+        }
+      ],
+      "origins": [
+        {
+          "version": "0.114.0",
+          "language": "rus",
+          "sourceLanguage": "rus"
+        }
+      ]
+    },
+    {
+      "table": "cards",
+      "key": "TUNE.description",
+      "sha256": "244d0f99e7a8152fd18f0a24552a105988cfa0b87852b8036c0fe16f6bc54f07",
+      "spans": [
+        {
+          "start": 33,
+          "length": 2,
+          "melody": 2
+        }
+      ],
+      "origins": [
+        {
+          "version": "0.114.0",
+          "language": "rus",
+          "sourceLanguage": "rus"
+        }
+      ]
+    },
+    {
+      "table": "cards",
+      "key": "VIOLENT_CHORD.description",
+      "sha256": "c68e26b9bda68b49aa77e3061f07ca117c4244a1f8454ec596d8c66ac50bd74b",
+      "spans": [
+        {
+          "start": 87,
+          "length": 2,
+          "melody": 0
+        }
+      ],
+      "origins": [
+        {
+          "version": "0.114.0",
+          "language": "rus",
+          "sourceLanguage": "rus"
+        }
+      ]
+    },
+    {
+      "table": "cards",
+      "key": "WAH_SYMPHONY.description",
+      "sha256": "02b5ab885a2520c451feaede102329c20945abb02b356f2c550e817284342802",
+      "spans": [
+        {
+          "start": 122,
+          "length": 2,
+          "melody": 1
+        },
+        {
+          "start": 131,
+          "length": 2,
+          "melody": 2
+        }
+      ],
+      "origins": [
+        {
+          "version": "0.114.0",
+          "language": "rus",
+          "sourceLanguage": "rus"
+        }
+      ]
+    },
+    {
+      "table": "powers",
+      "key": "KI_VERSE_POWER.description",
+      "sha256": "9c516c90ace8ad7ee75964dade8dd40cfe31f22e406e3dd3e508e666e0d7be02",
+      "spans": [
+        {
+          "start": 17,
+          "length": 2,
+          "melody": 0
+        },
+        {
+          "start": 26,
+          "length": 2,
+          "melody": 1
+        }
+      ],
+      "origins": [
+        {
+          "version": "0.114.0",
+          "language": "rus",
+          "sourceLanguage": "rus"
+        }
+      ]
+    },
+    {
+      "table": "powers",
+      "key": "KI_VERSE_POWER.smartDescription",
+      "sha256": "fd256b8a03f748fd207ea3ee32cc8c26a6ee0855337a559ab2ef5defeecb96d7",
+      "spans": [
+        {
+          "start": 100,
+          "length": 2,
+          "melody": 0
+        },
+        {
+          "start": 109,
+          "length": 2,
+          "melody": 1
+        }
+      ],
+      "origins": [
+        {
+          "version": "0.114.0",
+          "language": "rus",
+          "sourceLanguage": "rus"
+        }
+      ]
+    },
+    {
+      "table": "powers",
+      "key": "SONG_PATH_POWER.description",
+      "sha256": "66d0298b6f3116ce520371bc2b8467f44a459a6d20cf99669de00f64126cfb43",
+      "spans": [
+        {
+          "start": 74,
+          "length": 2,
+          "melody": 1
+        }
+      ],
+      "origins": [
+        {
+          "version": "0.114.0",
+          "language": "rus",
+          "sourceLanguage": "rus"
+        }
+      ]
+    },
+    {
+      "table": "powers",
+      "key": "TUNE_POWER.description",
+      "sha256": "7125ae55c2007d18f00cf94297f0e9b2ed129232a037b5776d5f96c2126ed272",
+      "spans": [
+        {
+          "start": 33,
+          "length": 2,
+          "melody": 2
+        }
+      ],
+      "origins": [
+        {
+          "version": "0.114.0",
+          "language": "rus",
+          "sourceLanguage": "rus"
+        }
+      ]
+    },
+    {
+      "table": "powers",
+      "key": "TUNE_POWER.smartDescription",
+      "sha256": "8cacaae5d39faecf56f13904b1211eec5a893ef48b45d17e5d14577f78035ffd",
+      "spans": [
+        {
+          "start": 33,
+          "length": 2,
+          "melody": 2
+        }
+      ],
+      "origins": [
+        {
+          "version": "0.114.0",
+          "language": "rus",
+          "sourceLanguage": "rus"
+        }
+      ]
+    },
+    {
+      "table": "powers",
+      "key": "VIOLENT_CHORD_POWER.description",
+      "sha256": "d6383600a78e269d3ff1e0c5f77bb5758d02a5e0e2dda1549f6fc2b1c6aa0f73",
+      "spans": [
+        {
+          "start": 75,
+          "length": 2,
+          "melody": 0
+        }
+      ],
+      "origins": [
+        {
+          "version": "0.114.0",
+          "language": "rus",
+          "sourceLanguage": "rus"
+        }
+      ]
+    },
+    {
+      "table": "powers",
+      "key": "VIOLENT_CHORD_POWER.smartDescription",
+      "sha256": "efe68c2c37c182958c973ab50d3b4a5adb9f9b806d0ab3aa147e9e125aecf690",
+      "spans": [
+        {
+          "start": 82,
+          "length": 2,
+          "melody": 0
+        }
+      ],
+      "origins": [
+        {
+          "version": "0.114.0",
+          "language": "rus",
+          "sourceLanguage": "rus"
+        }
+      ]
+    },
+    {
+      "table": "relics",
+      "key": "OCARINA.description",
+      "sha256": "6acad9c41b8cb4fca492eb53870a338fb9c2da656724b7775bea59ed3422cd42",
+      "spans": [
+        {
+          "start": 47,
+          "length": 2,
+          "melody": 0
+        },
+        {
+          "start": 53,
+          "length": 2,
+          "melody": 1
+        },
+        {
+          "start": 62,
+          "length": 2,
+          "melody": 2
+        }
+      ],
+      "origins": [
+        {
+          "version": "0.114.0",
+          "language": "rus",
+          "sourceLanguage": "rus"
+        }
+      ]
+    },
+    {
+      "table": "potions",
+      "key": "BOTTLED_SONG.description",
+      "sha256": "8bfd48ad9f1776a1f9359257e31e8971c65a1d5b1504194d428ab71734cd8835",
+      "spans": [
+        {
+          "start": 47,
+          "length": 2,
+          "melody": 0
+        },
+        {
+          "start": 53,
+          "length": 2,
+          "melody": 1
+        },
+        {
+          "start": 60,
+          "length": 2,
+          "melody": 2
+        }
+      ],
+      "origins": [
+        {
+          "version": "0.114.0",
+          "language": "rus",
+          "sourceLanguage": "rus"
+        }
+      ]
+    },
+    {
+      "table": "static_hover_tips",
+      "key": "WAH_MELODY.title",
+      "sha256": "cb41bf570fad3b7d45189aa3dfddbb12bbaf06d48f4e750326211feb22ebd96e",
+      "spans": [
+        {
+          "start": 8,
+          "length": 2,
+          "melody": 0
+        }
+      ],
+      "origins": [
+        {
+          "version": "0.114.0",
+          "language": "rus",
+          "sourceLanguage": "rus"
+        }
+      ]
+    },
+    {
+      "table": "static_hover_tips",
+      "key": "WAH_MELODY.description",
+      "sha256": "7870ae761a17d8a510e3fd66e2e59e5e4f41a9b0d7fbb9f0eccf5f14743cab13",
+      "spans": [
+        {
+          "start": 50,
+          "length": 2,
+          "melody": 0
+        }
+      ],
+      "origins": [
+        {
+          "version": "0.114.0",
+          "language": "rus",
+          "sourceLanguage": "rus"
+        }
+      ]
+    },
+    {
+      "table": "cards",
+      "key": "WAH_BLAST.title",
+      "sha256": "be6003c77cd6ab4b36d68e9af668872c6ab487991ea8449dde98440047892489",
+      "spans": [
+        {
+          "start": 0,
+          "length": 2,
+          "melody": 0
+        }
+      ],
+      "origins": [
+        {
+          "version": "0.114.0",
+          "language": "rus",
+          "sourceLanguage": "rus"
+        }
+      ]
+    },
+    {
+      "table": "cards",
+      "key": "WAH_CHO_KI.title",
+      "sha256": "46ad9dba3ac05a73eebc157d01cf121bf6f4cb5a19b5e0eff7006ad629587eda",
+      "spans": [
+        {
+          "start": 0,
+          "length": 2,
+          "melody": 0
+        },
+        {
+          "start": 3,
+          "length": 2,
+          "melody": 1
+        },
+        {
+          "start": 6,
+          "length": 2,
+          "melody": 2
+        }
+      ],
+      "origins": [
+        {
+          "version": "0.114.0",
+          "language": "rus",
+          "sourceLanguage": "rus"
+        }
+      ]
+    },
+    {
+      "table": "cards",
+      "key": "WAH_CHO.title",
+      "sha256": "3f311e3f4acfcf0da17875c50e3ff12a3265190588e5284c6ddebd9b835c48a3",
+      "spans": [
+        {
+          "start": 0,
+          "length": 2,
+          "melody": 0
+        },
+        {
+          "start": 3,
+          "length": 2,
+          "melody": 1
+        }
+      ],
+      "origins": [
+        {
+          "version": "0.114.0",
+          "language": "rus",
+          "sourceLanguage": "rus"
+        }
+      ]
+    },
+    {
+      "table": "cards",
+      "key": "WAH_HAMMER.title",
+      "sha256": "885b218fdf78a370c76fbf42236bba4b081e46325d15d048009c3d18836d4ea1",
+      "spans": [
+        {
+          "start": 0,
+          "length": 2,
+          "melody": 0
+        }
+      ],
+      "origins": [
+        {
+          "version": "0.114.0",
+          "language": "rus",
+          "sourceLanguage": "rus"
+        }
+      ]
+    },
+    {
+      "table": "cards",
+      "key": "WAH_KI.title",
+      "sha256": "85fa47186c007a44f446e9b0d96c29aa99142a83f564f33f322323ede97728c6",
+      "spans": [
+        {
+          "start": 0,
+          "length": 2,
+          "melody": 0
+        },
+        {
+          "start": 3,
+          "length": 2,
+          "melody": 2
+        }
+      ],
+      "origins": [
+        {
+          "version": "0.114.0",
+          "language": "rus",
+          "sourceLanguage": "rus"
+        }
+      ]
+    },
+    {
+      "table": "cards",
+      "key": "WAH_SWEEP.title",
+      "sha256": "6f94fbb520621baaa11ef2c78ae0b15ad414b76859af5dfa5e225ac843eb494a",
+      "spans": [
+        {
+          "start": 0,
+          "length": 2,
+          "melody": 0
+        }
+      ],
+      "origins": [
+        {
+          "version": "0.114.0",
+          "language": "rus",
+          "sourceLanguage": "rus"
+        }
+      ]
+    },
+    {
+      "table": "cards",
+      "key": "WAH_SYMPHONY.title",
+      "sha256": "419a76a40ba40ef8702b40af48bf6b98d9b9ddb68524d937e39ac2daefa00ac5",
+      "spans": [
+        {
+          "start": 0,
+          "length": 2,
+          "melody": 0
+        }
+      ],
+      "origins": [
+        {
+          "version": "0.114.0",
+          "language": "rus",
+          "sourceLanguage": "rus"
+        }
+      ]
+    },
+    {
+      "table": "cards",
+      "key": "WAH_TOUCH.title",
+      "sha256": "b0ca1c7f1cf8abca758b1a9c92be9f0a0eb4e3863743dede6997969c2f89cb81",
+      "spans": [
+        {
+          "start": 0,
+          "length": 2,
+          "melody": 0
+        }
+      ],
+      "origins": [
+        {
+          "version": "0.114.0",
+          "language": "rus",
+          "sourceLanguage": "rus"
+        }
+      ]
+    },
+    {
+      "table": "cards",
+      "key": "KI_REST.description",
+      "sha256": "ac0a9d5a87e1f8900df73692f615de92e28576c53ffd4ff06482d90a986650b5",
+      "spans": [
+        {
+          "start": 43,
+          "length": 1,
+          "melody": 0
+        },
+        {
+          "start": 63,
+          "length": 1,
+          "melody": 1
+        }
+      ],
+      "origins": [
+        {
+          "version": "0.114.0",
+          "language": "kor",
+          "sourceLanguage": "kor"
+        }
+      ]
+    },
+    {
+      "table": "cards",
+      "key": "KI_VERSE.description",
+      "sha256": "05f6f81c88fce334ef6a2b439907bc3246382a8b1eb8a77633559305ef6e8e74",
+      "spans": [
+        {
+          "start": 18,
+          "length": 1,
+          "melody": 0
+        },
+        {
+          "start": 23,
+          "length": 1,
+          "melody": 1
+        }
+      ],
+      "origins": [
+        {
+          "version": "0.114.0",
+          "language": "kor",
+          "sourceLanguage": "kor"
+        }
+      ]
+    },
+    {
+      "table": "cards",
+      "key": "TUNE.description",
+      "sha256": "5c43d0db375195cdb91b49da2bab96aebf880271fc198fd229fe661b6ec219c4",
+      "spans": [
+        {
+          "start": 6,
+          "length": 1,
+          "melody": 2
+        }
+      ],
+      "origins": [
+        {
+          "version": "0.114.0",
+          "language": "kor",
+          "sourceLanguage": "kor"
+        }
+      ]
+    },
+    {
+      "table": "cards",
+      "key": "WAH_SYMPHONY.description",
+      "sha256": "2bd163f1d90610267e35a4022d12d98829ee49c731fadbd070c1511f4f63c557",
+      "spans": [
+        {
+          "start": 56,
+          "length": 1,
+          "melody": 1
+        },
+        {
+          "start": 61,
+          "length": 1,
+          "melody": 2
+        }
+      ],
+      "origins": [
+        {
+          "version": "0.114.0",
+          "language": "kor",
+          "sourceLanguage": "kor"
+        }
+      ]
+    },
+    {
+      "table": "powers",
+      "key": "KI_VERSE_POWER.description",
+      "sha256": "af55d20ea0969b18961ab3dac8e2e0e54906ba19f737d274ea0601f67f9e3499",
+      "spans": [
+        {
+          "start": 18,
+          "length": 1,
+          "melody": 0
+        },
+        {
+          "start": 23,
+          "length": 1,
+          "melody": 1
+        }
+      ],
+      "origins": [
+        {
+          "version": "0.114.0",
+          "language": "kor",
+          "sourceLanguage": "kor"
+        }
+      ]
+    },
+    {
+      "table": "powers",
+      "key": "KI_VERSE_POWER.smartDescription",
+      "sha256": "d1e23b936b89d942ac882863b391bcf1d6d1614f08cdc97d0912fad7cf512eb8",
+      "spans": [
+        {
+          "start": 18,
+          "length": 1,
+          "melody": 0
+        },
+        {
+          "start": 23,
+          "length": 1,
+          "melody": 1
+        }
+      ],
+      "origins": [
+        {
+          "version": "0.114.0",
+          "language": "kor",
+          "sourceLanguage": "kor"
+        }
+      ]
+    },
+    {
+      "table": "powers",
+      "key": "SONG_PATH_POWER.description",
+      "sha256": "ebc4f77bc470ccc42cf3002737bac99a904ca39349fce85a950c6caee87f83f0",
+      "spans": [
+        {
+          "start": 6,
+          "length": 1,
+          "melody": 1
+        }
+      ],
+      "origins": [
+        {
+          "version": "0.114.0",
+          "language": "kor",
+          "sourceLanguage": "kor"
+        }
+      ]
+    },
+    {
+      "table": "powers",
+      "key": "TUNE_POWER.description",
+      "sha256": "0668ea256d3f81ff0cbb4d9cee90bb55a0955744ca92238fea243769b2a84e82",
+      "spans": [
+        {
+          "start": 6,
+          "length": 1,
+          "melody": 2
+        }
+      ],
+      "origins": [
+        {
+          "version": "0.114.0",
+          "language": "kor",
+          "sourceLanguage": "kor"
+        }
+      ]
+    },
+    {
+      "table": "powers",
+      "key": "TUNE_POWER.smartDescription",
+      "sha256": "e14c2dc1d1e914377dd8b193951eb8d5b8305e3e0fed6d31a1e821b4d2d495fa",
+      "spans": [
+        {
+          "start": 6,
+          "length": 1,
+          "melody": 2
+        }
+      ],
+      "origins": [
+        {
+          "version": "0.114.0",
+          "language": "kor",
+          "sourceLanguage": "kor"
+        }
+      ]
+    },
+    {
+      "table": "powers",
+      "key": "VIOLENT_CHORD_POWER.description",
+      "sha256": "0845fa8fa7e3489b8d23768fcea5f01476943ed956117e738e592350454e4809",
+      "spans": [
+        {
+          "start": 6,
+          "length": 1,
+          "melody": 0
+        }
+      ],
+      "origins": [
+        {
+          "version": "0.114.0",
+          "language": "kor",
+          "sourceLanguage": "kor"
+        }
+      ]
+    },
+    {
+      "table": "cards",
+      "key": "KI_VERSE.description",
+      "sha256": "d6fcb7d41d6363d91ed929a127db81eaf1967ce2333c1626ae50ac366fd564b6",
+      "spans": [
+        {
+          "start": 46,
+          "length": 1,
+          "melody": 0
+        },
+        {
+          "start": 50,
+          "length": 1,
+          "melody": 1
+        }
+      ],
+      "origins": [
+        {
+          "version": "0.114.0",
+          "language": "zhs",
+          "sourceLanguage": "zhs"
+        }
+      ]
+    },
+    {
+      "table": "cards",
+      "key": "TUNE.description",
+      "sha256": "8736dc839a554dbaf79c2ae05be31d57e55898a7553eebb40a221fd35ccd31c8",
+      "spans": [
+        {
+          "start": 11,
+          "length": 1,
+          "melody": 2
+        }
+      ],
+      "origins": [
+        {
+          "version": "0.114.0",
+          "language": "zhs",
+          "sourceLanguage": "zhs"
+        }
+      ]
+    },
+    {
+      "table": "cards",
+      "key": "WAH_SYMPHONY.description",
+      "sha256": "26bbd47203c56f8bb98addc6df3dcedbdf96a09bf7f94ad6dfbc753de44a87b4",
+      "spans": [
+        {
+          "start": 44,
+          "length": 1,
+          "melody": 1
+        },
+        {
+          "start": 48,
+          "length": 1,
+          "melody": 2
+        }
+      ],
+      "origins": [
+        {
+          "version": "0.114.0",
+          "language": "zhs",
+          "sourceLanguage": "zhs"
+        }
+      ]
+    },
+    {
+      "table": "powers",
+      "key": "KI_VERSE_POWER.description",
+      "sha256": "ef7172d6e9b60b772125ebf67fee4cfd38693f0370f18538036e335d39031bbd",
+      "spans": [
+        {
+          "start": 11,
+          "length": 1,
+          "melody": 0
+        },
+        {
+          "start": 15,
+          "length": 1,
+          "melody": 1
+        }
+      ],
+      "origins": [
+        {
+          "version": "0.114.0",
+          "language": "zhs",
+          "sourceLanguage": "zhs"
+        }
+      ]
+    },
+    {
+      "table": "powers",
+      "key": "KI_VERSE_POWER.smartDescription",
+      "sha256": "bb4f1e0c184ee87790394bd9e63173496b0263134d1c4f9f6408c72bca933c83",
+      "spans": [
+        {
+          "start": 47,
+          "length": 1,
+          "melody": 0
+        },
+        {
+          "start": 51,
+          "length": 1,
+          "melody": 1
+        }
+      ],
+      "origins": [
+        {
+          "version": "0.114.0",
+          "language": "zhs",
+          "sourceLanguage": "zhs"
+        }
+      ]
+    },
+    {
+      "table": "powers",
+      "key": "SONG_PATH_POWER.description",
+      "sha256": "82926da4fb269052a1fd7df46b56d67396688b650db95a37fc2a3d16b3956696",
+      "spans": [
+        {
+          "start": 11,
+          "length": 1,
+          "melody": 1
+        }
+      ],
+      "origins": [
+        {
+          "version": "0.114.0",
+          "language": "zhs",
+          "sourceLanguage": "zhs"
+        }
+      ]
+    },
+    {
+      "table": "powers",
+      "key": "TUNE_POWER.description",
+      "sha256": "381882c85df44e9dd2b066289964b6aa8dffbe07f3c53b17b8c5edca7baeb1a3",
+      "spans": [
+        {
+          "start": 11,
+          "length": 1,
+          "melody": 2
+        }
+      ],
+      "origins": [
+        {
+          "version": "0.114.0",
+          "language": "zhs",
+          "sourceLanguage": "zhs"
+        }
+      ]
+    },
+    {
+      "table": "powers",
+      "key": "TUNE_POWER.smartDescription",
+      "sha256": "ac32ccb5bbd344a129c15285bf8fe77811d9331c4fac742d94b7d2e9339a155a",
+      "spans": [
+        {
+          "start": 11,
+          "length": 1,
+          "melody": 2
+        }
+      ],
+      "origins": [
+        {
+          "version": "0.114.0",
+          "language": "zhs",
+          "sourceLanguage": "zhs"
+        }
+      ]
+    },
+    {
+      "table": "powers",
+      "key": "VIOLENT_CHORD_POWER.description",
+      "sha256": "b85624854a4aefdea07bf2da2b7ce4831df7ba10d48e32d8401cb75ee5203121",
+      "spans": [
+        {
+          "start": 11,
+          "length": 1,
+          "melody": 0
+        }
+      ],
+      "origins": [
+        {
+          "version": "0.114.0",
+          "language": "zhs",
+          "sourceLanguage": "zhs"
+        }
+      ]
+    },
+    {
+      "table": "cards",
+      "key": "KI_VERSE.description",
+      "sha256": "f2e29dcb3c68bbe831446e064f693dc56d403ae87eb6f24d0439c4a631f918a3",
+      "spans": [
+        {
+          "start": 50,
+          "length": 1,
+          "melody": 0
+        },
+        {
+          "start": 54,
+          "length": 1,
+          "melody": 1
+        }
+      ],
+      "origins": [
+        {
+          "version": "0.114.0",
+          "language": "zht",
+          "sourceLanguage": "zht"
+        }
+      ]
+    },
+    {
+      "table": "cards",
+      "key": "TUNE.description",
+      "sha256": "dc22727343b35aa1b6fec48965ed2a8792dc4b5374c7bc29670ea0a344380951",
+      "spans": [
+        {
+          "start": 11,
+          "length": 1,
+          "melody": 2
+        }
+      ],
+      "origins": [
+        {
+          "version": "0.114.0",
+          "language": "zht",
+          "sourceLanguage": "zht"
+        }
+      ]
+    },
+    {
+      "table": "cards",
+      "key": "WAH_SYMPHONY.description",
+      "sha256": "474d8e268a7c6d1dc4ec6022ad8ce66e88df5d1574600642a5d509652ac9909f",
+      "spans": [
+        {
+          "start": 49,
+          "length": 1,
+          "melody": 1
+        },
+        {
+          "start": 53,
+          "length": 1,
+          "melody": 2
+        }
+      ],
+      "origins": [
+        {
+          "version": "0.114.0",
+          "language": "zht",
+          "sourceLanguage": "zht"
+        }
+      ]
+    },
+    {
+      "table": "powers",
+      "key": "KI_VERSE_POWER.description",
+      "sha256": "fe92a00f5bab57fa15a0021c1704d7fcae55144004012d361ae063e368666105",
+      "spans": [
+        {
+          "start": 11,
+          "length": 1,
+          "melody": 0
+        },
+        {
+          "start": 15,
+          "length": 1,
+          "melody": 1
+        }
+      ],
+      "origins": [
+        {
+          "version": "0.114.0",
+          "language": "zht",
+          "sourceLanguage": "zht"
+        }
+      ]
+    },
+    {
+      "table": "powers",
+      "key": "KI_VERSE_POWER.smartDescription",
+      "sha256": "e94d1b402536f2c803a3fe503d4cb9b4193af8541152c750348331b53304536d",
+      "spans": [
+        {
+          "start": 50,
+          "length": 1,
+          "melody": 0
+        },
+        {
+          "start": 54,
+          "length": 1,
+          "melody": 1
+        }
+      ],
+      "origins": [
+        {
+          "version": "0.114.0",
+          "language": "zht",
+          "sourceLanguage": "zht"
+        }
+      ]
+    },
+    {
+      "table": "powers",
+      "key": "SONG_PATH_POWER.description",
+      "sha256": "a7eb5432c81300003c4aeaa4f572dca07935e89a52ced70cf308d8c86b50010b",
+      "spans": [
+        {
+          "start": 10,
+          "length": 1,
+          "melody": 1
+        }
+      ],
+      "origins": [
+        {
+          "version": "0.114.0",
+          "language": "zht",
+          "sourceLanguage": "zht"
+        }
+      ]
+    },
+    {
+      "table": "powers",
+      "key": "TUNE_POWER.description",
+      "sha256": "c5663c846732a25ab8444950bacc25ecf71779a064bec75e353b11aa7e265bba",
+      "spans": [
+        {
+          "start": 11,
+          "length": 1,
+          "melody": 2
+        }
+      ],
+      "origins": [
+        {
+          "version": "0.114.0",
+          "language": "zht",
+          "sourceLanguage": "zht"
+        }
+      ]
+    },
+    {
+      "table": "powers",
+      "key": "TUNE_POWER.smartDescription",
+      "sha256": "9e79970e2561c3a93c55e014bc0635053d3b032f6e56ee3b49a3a843b94cc99e",
+      "spans": [
+        {
+          "start": 11,
+          "length": 1,
+          "melody": 2
+        }
+      ],
+      "origins": [
+        {
+          "version": "0.114.0",
+          "language": "zht",
+          "sourceLanguage": "zht"
+        }
+      ]
+    },
+    {
+      "table": "powers",
+      "key": "VIOLENT_CHORD_POWER.description",
+      "sha256": "dd394c06f3d32c448d0ab8c08d8aa9082d09ecc60b81036aa0e3a550ed3b7523",
+      "spans": [
+        {
+          "start": 10,
+          "length": 1,
+          "melody": 0
+        }
+      ],
+      "origins": [
+        {
+          "version": "0.114.0",
+          "language": "zht",
+          "sourceLanguage": "zht"
+        }
+      ]
+    },
+    {
+      "table": "cards",
+      "key": "CHO_CHORUS.title",
+      "sha256": "94bd54682f5809d8f66238f12043a9b894ca8999528c32a5722d02e399566d3e",
+      "spans": [
+        {
+          "start": 0,
+          "length": 1,
+          "melody": 1
+        }
+      ],
+      "origins": [
+        {
+          "version": "0.114.0",
           "language": "zht",
           "sourceLanguage": "zht"
         }

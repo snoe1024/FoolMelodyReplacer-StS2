@@ -87,8 +87,10 @@ public static class MelodyCatalog
         return Config.MelodyDisplayConfig.DisplayMode == Config.MelodyDisplayMode.Alongside ? image + text : image;
     }
 
-    public static int MelodyFromId(string id)
+    public static int MelodyFromId(string? id)
     {
+        // Anonymous hover tips are valid in the base game and used by other mods.
+        if (string.IsNullOrEmpty(id)) return -1;
         for (var i = 0; i < Tags.Length; i++)
             if (id.Contains("static_hover_tips." + Tags[i] + "_MELODY.", StringComparison.Ordinal)) return i;
         return -1;

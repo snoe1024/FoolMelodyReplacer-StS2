@@ -13,3 +13,27 @@ docs/handoff-status.md
 FoolMelodyReplacer/images/generated/
 FoolMelodyReplacer/images/previews/
 FoolMelodyReplacer/images/alphabet-backups/
+
+# Private notes, editor preferences and machine-specific build configuration.
+docs/
+workshop/
+*.md
+*.markdown
+Directory.Build.props
+local.props
+*.DotSettings
+*.user
+*.suo
+.vs/
+.vscode/
+.env
+.env.*
+
+# Release files are attached separately, never committed with the source.
+*.dll
+*.pdb
+*.pck
+*.zip
+*.dmp
+*.core
+core.*

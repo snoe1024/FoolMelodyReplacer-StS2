@@ -1,0 +1,16 @@
+Asset notices
+
+The added monochrome symbol candidates are derived from [Lucide](https://github.com/lucide-icons/lucide/tree/55782beff3a0133df79c417eb68f96e8f19e2404).
+Lucide uses the ISC license, with MIT notices for Feather-derived icons. The complete upstream notice is preserved in
+[Lucide-LICENSE.txt](FoolMelodyReplacer/licenses/Lucide-LICENSE.txt) and included in the game resource pack.
+Selected SVGs are retained under `tools/candidate-vectors/`. Modifications: stroke color changed to white,
+transparent margins cropped, visible artwork fitted to 480px, rasterized onto a transparent 512×512 canvas.
+
+The 12 added character images were rasterized from Noto Sans SC/TC/KR/JP Bold, using the regional subsets from
+[Noto CJK](https://github.com/notofonts/noto-cjk/tree/f8d157532fbfaeda587e826d4cd5b21a49186f7c).
+The fonts are licensed under SIL OFL 1.1. The notice is preserved in
+[Noto-LICENSE.txt](FoolMelodyReplacer/licenses/Noto-LICENSE.txt).
+The font binaries are development inputs and are not bundled in the game resource pack.
+Pinned download URLs and SHA-256 hashes are recorded in `tools/candidate-sources.json`.
+
+These notices apply to the newly added candidates; they do not change the ownership of original game artwork or user-provided assets.
